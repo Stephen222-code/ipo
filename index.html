@@ -1,480 +1,775 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>IPO 追踪库 · 持续累计</title>
+<title>IPO CLUB · 官方 IPO 追踪库</title>
 <style>
-  :root {
-    --paper: #fff1e5;
-    --paper-card: #fffaf5;
-    --paper-alt: #f6e7d8;
-    --ink: #262a33;
-    --ink-muted: #5a5e66;
-    --ink-light: #7c8087;
-    --rule: #dcd0c4;
-    --rule-strong: #262a33;
-    --claret: #990f3d;
-    --oxford: #0f5499;
-    --teal: #0d7680;
-    --amber: #8a5a00;
-    --green: #0b6e4f;
-    --slate: #4a5568;
-    --serif: "Georgia", "Noto Serif SC", "Songti SC", "STSong", serif;
-    --sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", Arial, sans-serif;
+  :root, [data-theme="light"] {
+    --paper: #f6f6ef;
+    --ink: #171410;
+    --ink-2: #5c574d;
+    --ink-3: #8a857a;
+    --body-subdued: #48433b;
+    --summary-ink: color-mix(in srgb, #48433b 60%, #171410);
+    --rule: rgba(23, 20, 16, 0.14);
+    --rule-soft: rgba(23, 20, 16, 0.07);
+    --accent: #d96c00;
+    --accent-tint: rgba(217, 108, 0, 0.06);
+    --tag-hkex: #397565;
+    --tag-sse: #946318;
+    --tag-szse: #786294;
+    --tag-other: #5e7486;
   }
+  [data-theme="dark"] {
+    --paper: #0e1116;
+    --ink: #e8e5df;
+    --ink-2: #a9a499;
+    --ink-3: #6e6a61;
+    --body-subdued: #948f85;
+    --summary-ink: color-mix(in srgb, #948f85 60%, #e8e5df);
+    --rule: rgba(232, 229, 223, 0.16);
+    --rule-soft: rgba(232, 229, 223, 0.07);
+    --accent: #ff8a1e;
+    --accent-tint: rgba(255, 138, 30, 0.07);
+    --tag-hkex: #79b5a2;
+    --tag-sse: #cba36c;
+    --tag-szse: #b49bca;
+    --tag-other: #92a9ba;
+  }
+
   * { box-sizing: border-box; }
+  html { font-size: 16px; }
+  html[data-size="lg"] { font-size: 18px; }
   body {
     margin: 0;
     background: var(--paper);
     color: var(--ink);
-    font-family: var(--sans);
-    line-height: 1.55;
+    font-family: "Source Serif 4", Georgia, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Source Han Sans SC", "Noto Sans CJK SC", serif;
+    font-feature-settings: "kern";
+    line-height: 1.8;
     -webkit-font-smoothing: antialiased;
   }
-  a { color: var(--oxford); text-decoration: none; }
-  a:hover { text-decoration: underline; }
-  .container { max-width: 1240px; margin: 0 auto; padding: 0 20px; }
+  .mono {
+    font-family: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  }
+  a { color: inherit; text-decoration: none; }
+  button, input, select { font: inherit; color: inherit; }
 
-  /* Masthead */
-  header.masthead {
-    border-bottom: 3px double var(--rule-strong);
-    padding: 20px 0 14px;
-    background: var(--paper);
-  }
-  .mast-top {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 12px;
-    flex-wrap: wrap;
-    font-size: 12px;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--ink-muted);
-    margin-bottom: 8px;
-  }
-  .mast-top .brand-tag { color: var(--claret); font-weight: 700; }
-  .nav-cross {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    font-size: 12px;
-    letter-spacing: 0;
-    text-transform: none;
-  }
-  .nav-cross a {
-    padding: 4px 10px;
-    border: 1px solid var(--rule-strong);
-    color: var(--ink);
-    font-weight: 600;
-    background: var(--paper-card);
-  }
-  .nav-cross a:hover { background: var(--ink); color: #fff; text-decoration: none; }
-  h1.mast-title {
-    margin: 0;
-    font-family: var(--serif);
-    font-size: clamp(24px, 3.2vw, 36px);
-    font-weight: 700;
-    letter-spacing: -0.01em;
-    line-height: 1.2;
-  }
-  .mast-sub {
-    margin-top: 6px;
-    font-size: 13px;
-    color: var(--ink-muted);
-    display: flex;
-    flex-wrap: wrap;
-    gap: 16px;
-  }
-
-  /* KPI & Snapshot Strip */
-  .kpi-strip {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-    gap: 10px;
-    padding: 14px 0;
-    border-bottom: 1px solid var(--rule);
-  }
-  .kpi-card {
-    background: var(--paper-card);
-    border: 1px solid var(--rule);
-    border-top: 3px solid var(--ink);
-    padding: 10px 12px;
-  }
-  .kpi-card.accent { border-top-color: var(--claret); }
-  .kpi-card.oxford { border-top-color: var(--oxford); }
-  .kpi-card.teal { border-top-color: var(--teal); }
-  .kpi-label { font-size: 11px; color: var(--ink-muted); letter-spacing: 0.04em; }
-  .kpi-value { font-family: var(--serif); font-size: 24px; font-weight: 700; margin-top: 2px; }
-
-  .snapshot-bar {
-    background: var(--paper-alt);
-    border-left: 3px solid var(--teal);
-    padding: 10px 14px;
-    margin: 14px 0;
-    font-size: 13px;
-    color: var(--ink);
-  }
-  .snapshot-bar strong { color: var(--teal); }
-  .snapshot-items { display: flex; flex-wrap: wrap; gap: 6px 20px; margin-top: 4px; color: var(--ink-muted); }
-
-  /* Controls */
-  .controls {
+  /* Sticky Header */
+  header.sitehead {
     position: sticky;
     top: 0;
-    z-index: 20;
-    background: rgba(255, 241, 229, 0.96);
-    backdrop-filter: blur(6px);
-    border-bottom: 1px solid var(--rule);
-    padding: 12px 0;
+    z-index: 40;
+    background: var(--paper);
+    border-bottom: 1px solid var(--rule-soft);
+    padding: 14px 20px;
   }
-  .controls-row {
+  .sitehead-inner {
+    max-width: 1088px;
+    margin: 0 auto;
     display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
     align-items: center;
     justify-content: space-between;
+    gap: 16px;
   }
-  .filter-group {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 6px;
-    align-items: center;
-  }
-  .pill {
-    border: 1px solid var(--rule);
-    background: var(--paper-card);
-    color: var(--ink-muted);
-    padding: 5px 11px;
-    font-size: 12px;
-    cursor: pointer;
-    border-radius: 2px;
-    transition: all 0.15s;
-  }
-  .pill:hover { border-color: var(--ink); color: var(--ink); }
-  .pill.active {
-    background: var(--ink);
-    color: #fff;
-    border-color: var(--ink);
-    font-weight: 600;
-  }
-  .search-actions {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    align-items: center;
-  }
-  input.search-input, select.sort-select {
-    border: 1px solid var(--rule);
-    background: var(--paper-card);
-    color: var(--ink);
-    padding: 6px 10px;
+  .wordmark {
     font-size: 13px;
-    border-radius: 2px;
-  }
-  input.search-input { width: 240px; }
-  .btn-action {
-    border: 1px solid var(--oxford);
-    background: var(--oxford);
-    color: #fff;
-    padding: 6px 12px;
-    font-size: 12px;
-    font-weight: 600;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--ink-2);
     cursor: pointer;
-    border-radius: 2px;
+    white-space: nowrap;
   }
-  .btn-action.secondary {
-    background: var(--paper-card);
-    color: var(--ink);
-    border-color: var(--rule-strong);
-  }
-  .btn-action:hover { opacity: 0.9; }
-
-  .status-bar {
-    margin-top: 8px;
+  .wordmark .u { color: var(--accent); font-weight: 700; }
+  .head-right {
     display: flex;
+    align-items: center;
+    gap: 18px;
     flex-wrap: wrap;
-    gap: 6px;
-    align-items: center;
   }
-  .result-meta {
-    margin: 14px 0 10px;
-    font-size: 13px;
-    color: var(--ink-muted);
+  .navtabs {
     display: flex;
-    justify-content: space-between;
     align-items: center;
-  }
-
-  /* Badges */
-  .badge {
-    display: inline-block;
-    padding: 2px 7px;
-    font-size: 11px;
-    font-weight: 600;
-    border-radius: 2px;
-    letter-spacing: 0.02em;
-  }
-  .b-hkex { background: #e8eef7; color: #0f5499; }
-  .b-sse { background: #f9e8ee; color: #990f3d; }
-  .b-szse { background: #e6f4f1; color: #0d7680; }
-  .s-phip, .s-pass, .s-reg { background: #e4f3ec; color: #0b6e4f; }
-  .s-inq, .s-acc { background: #fff4db; color: #8a5a00; }
-  .s-resign { background: #f0ece6; color: #5a5e66; }
-  .s-term { background: #fde8e8; color: #9b1c1c; }
-
-  /* Card Grid */
-  .card-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
     gap: 14px;
-    padding-bottom: 48px;
+    font-size: 12px;
+    line-height: 1;
   }
-  .ipo-card {
-    background: var(--paper-card);
+  .navtabs .tab {
+    color: var(--ink-2);
+    white-space: nowrap;
+    cursor: pointer;
+  }
+  .navtabs .tab:hover, .navtabs .tab.active { color: var(--ink); }
+  .navtabs .tab .u { color: var(--accent); }
+  .icon-btn {
+    width: 24px;
+    height: 24px;
+    padding: 0;
+    border: 1px solid var(--rule-soft);
+    background: transparent;
+    color: var(--ink-2);
+    font-size: 11px;
+    line-height: 1;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0;
+  }
+  .icon-btn:hover { border-color: var(--rule); color: var(--ink); }
+
+  /* 3-Column Feed Layout (.PodLayout) */
+  .PodLayout {
+    max-width: 1088px;
+    margin: 0 auto;
+    padding: 18px 20px 90px;
+    display: grid;
+    grid-template-columns: 170px minmax(0, 1fr) 170px;
+    gap: 24px;
+    align-items: start;
+  }
+  .rail-left, .rail-right {
+    position: sticky;
+    top: 71px;
+    font-size: 10px;
+    color: var(--ink-2);
+  }
+  .railhead {
+    min-height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--rule);
+    font-size: 10px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--ink-3);
+    margin-bottom: 10px;
+  }
+  .railhead .u { color: var(--accent); }
+  .rail-dl {
+    margin: 0 0 18px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--rule);
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 5px 10px;
+  }
+  .rail-dl dt {
+    color: var(--ink-2);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .rail-dl dd {
+    margin: 0;
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+    color: var(--ink);
+  }
+  .rail-dl dd.accent { color: var(--accent); font-weight: 600; }
+
+  .MemberPanel {
     border: 1px solid var(--rule);
-    padding: 16px;
+    padding: 12px;
+    font-size: 11px;
+    border-radius: 0;
+  }
+  .MemberPanel-title {
+    font-size: 10px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--ink-3);
+    margin-bottom: 8px;
+  }
+  .MemberPanel-title .u { color: var(--accent); }
+  .btn-panel {
+    width: 100%;
+    padding: 7px 8px;
+    border: 1px solid var(--rule);
+    background: var(--accent-tint);
+    color: var(--accent);
+    font-size: 11px;
+    cursor: pointer;
+    border-radius: 0;
+    text-align: center;
+    display: block;
+    margin-bottom: 8px;
+  }
+  .btn-panel:hover { border-color: var(--accent); }
+  .btn-panel.muted {
+    background: transparent;
+    color: var(--ink-2);
+  }
+  .btn-panel.muted:hover { color: var(--ink); }
+  .date-list {
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px solid var(--rule-soft);
     display: flex;
     flex-direction: column;
-    gap: 10px;
+    gap: 4px;
   }
-  .ipo-card-head {
+  .date-item {
     display: flex;
     justify-content: space-between;
-    align-items: flex-start;
-    gap: 8px;
+    font-size: 10px;
+    color: var(--ink-3);
+    cursor: pointer;
+    padding: 2px 0;
+  }
+  .date-item:hover, .date-item.active { color: var(--accent); }
+
+  /* Center Column Filters */
+  .filters {
     border-bottom: 1px solid var(--rule);
-    padding-bottom: 8px;
-  }
-  .ipo-name {
-    margin: 0;
-    font-family: var(--serif);
-    font-size: 18px;
-    font-weight: 700;
-    line-height: 1.3;
-  }
-  .ipo-date { font-size: 12px; color: var(--ink-light); white-space: nowrap; }
-  .ipo-badges { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
-  .ipo-meta-line { font-size: 12px; color: var(--ink-muted); }
-  .ipo-block { font-size: 13px; color: var(--ink); }
-  .ipo-block-label {
+    padding: 8px 0 10px;
     font-size: 11px;
-    font-weight: 700;
-    color: var(--ink-muted);
-    letter-spacing: 0.04em;
-    margin-bottom: 2px;
   }
-  .timeline {
-    border-top: 1px dashed var(--rule);
-    padding-top: 8px;
-    font-size: 12px;
-    color: var(--ink-muted);
+  .filter-row1 {
+    display: grid;
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr) minmax(112px, 0.62fr);
+    gap: 8px 12px;
+    margin-bottom: 8px;
   }
-  .timeline-item { display: flex; gap: 8px; margin-top: 4px; }
-  .timeline-date { font-family: monospace; color: var(--ink); white-space: nowrap; }
-  .ipo-links {
-    margin-top: auto;
-    padding-top: 8px;
-    border-top: 1px solid var(--rule);
+  .filters input, .filters select {
+    height: 34px;
+    border: 1px solid var(--rule-soft);
+    background: transparent;
+    padding: 0 10px;
+    border-radius: 0;
+    font-size: 11px;
+    outline: none;
+    width: 100%;
+  }
+  .filters input:focus, .filters select:focus { border-color: var(--accent); }
+  .filter-subrow {
     display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
     flex-wrap: wrap;
+  }
+  .fseg {
+    display: inline-flex;
+    border: 1px solid var(--rule-soft);
+  }
+  .fseg button {
+    border: 0;
+    border-right: 1px solid var(--rule-soft);
+    background: transparent;
+    padding: 4px 10px;
+    font-size: 11px;
+    color: var(--ink-2);
+    cursor: pointer;
+    border-radius: 0;
+  }
+  .fseg button:last-child { border-right: 0; }
+  .fseg button.active {
+    color: var(--accent);
+    background: var(--accent-tint);
+  }
+  .filter-right {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--ink-3);
+  }
+  .view-link {
+    cursor: pointer;
+    color: var(--ink-2);
+    border: 0;
+    background: transparent;
+    padding: 0;
+    font-size: 11px;
+  }
+  .view-link:hover { color: var(--accent); }
+
+  /* Feed Rows (.row) */
+  .row {
+    padding: 22px 0 24px;
+    border-bottom: 1px solid var(--rule-soft);
+  }
+  .rtop {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 6px;
+  }
+  .rmeta {
+    font-size: 11px;
+    letter-spacing: 0.04em;
+    color: var(--ink-3);
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .rmeta .ex-name { text-transform: uppercase; color: var(--ink-2); font-weight: 600; }
+  .lang-tag { color: var(--accent); font-weight: 600; }
+  .rdate-new {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    color: var(--accent);
+  }
+  .rdate-new::before {
+    content: "";
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: var(--accent);
+    display: inline-block;
+  }
+  .ractions {
+    display: flex;
+    align-items: center;
     gap: 10px;
     font-size: 12px;
-    font-weight: 600;
+    color: var(--ink-3);
   }
+  .ractions a, .ractions button {
+    border: 0;
+    background: transparent;
+    padding: 0;
+    cursor: pointer;
+    color: var(--ink-3);
+    font-size: 12px;
+  }
+  .ractions a:hover, .ractions button:hover { color: var(--accent); }
 
-  /* Table View */
+  .rt {
+    margin: 0 0 4px;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.45;
+    cursor: pointer;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .rt:hover {
+    text-decoration: underline;
+    text-decoration-color: var(--accent);
+    text-underline-offset: 4px;
+  }
+  .rt-orig {
+    font-size: 13px;
+    color: var(--ink-2);
+    margin-bottom: 8px;
+  }
+  .rdek-inline {
+    font-size: 13px;
+    line-height: 1.65;
+    color: var(--summary-ink);
+    margin-bottom: 10px;
+  }
+  .rdek-inline .lead { font-weight: 600; color: var(--ink); }
+  .rdek-inline .sep { color: var(--accent); margin: 0 6px; }
+  .row-tags {
+    font-size: 10px;
+    color: color-mix(in srgb, var(--ink-3) 65%, var(--ink-2));
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 6px;
+    align-items: center;
+  }
+  .tag-hkex { color: var(--tag-hkex); font-weight: 600; }
+  .tag-sse { color: var(--tag-sse); font-weight: 600; }
+  .tag-szse { color: var(--tag-szse); font-weight: 600; }
+  .tag-other { color: var(--tag-other); font-weight: 600; }
+
+  /* Compact Table Mode */
   .table-wrap {
     overflow-x: auto;
-    background: var(--paper-card);
-    border: 1px solid var(--rule);
-    margin-bottom: 48px;
+    margin-top: 10px;
+    border-top: 1px solid var(--rule);
   }
   table.ipo-table {
     width: 100%;
     border-collapse: collapse;
-    font-size: 13px;
+    font-size: 12px;
+    line-height: 1.5;
   }
   table.ipo-table th, table.ipo-table td {
-    padding: 10px 12px;
-    border-bottom: 1px solid var(--rule);
+    padding: 10px 8px;
+    border-bottom: 1px solid var(--rule-soft);
     text-align: left;
     vertical-align: top;
   }
   table.ipo-table th {
-    background: var(--paper-alt);
-    font-size: 12px;
-    font-weight: 700;
-    color: var(--ink);
-    white-space: nowrap;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--ink-3);
+    border-bottom: 1px solid var(--rule);
   }
-  table.ipo-table tr:hover td { background: #fdf3e8; }
+  table.ipo-table tr:hover td { background: var(--accent-tint); }
+  table.ipo-table .tlink { font-weight: 700; cursor: pointer; }
+  table.ipo-table .tlink:hover { color: var(--accent); text-decoration: underline; }
+
+  /* 2-Column Detail View (.epgrid) */
+  .epgrid {
+    max-width: 1060px;
+    margin: 0 auto;
+    padding: 18px 20px 90px;
+    display: grid;
+    grid-template-columns: 180px minmax(0, 576px);
+    gap: 56px;
+    align-items: start;
+  }
+  .rail {
+    position: sticky;
+    top: 74px;
+    font-size: 10px;
+    color: var(--ink-2);
+  }
+  .toc-title {
+    font-size: 9.5px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--ink-3);
+    margin-bottom: 8px;
+  }
+  .toc {
+    list-style: none;
+    margin: 0 0 18px;
+    padding: 0;
+  }
+  .toc li a {
+    display: block;
+    padding: 4px 0 4px 10px;
+    border-left: 2px solid transparent;
+    color: var(--ink-2);
+  }
+  .toc li a:hover, .toc li a.here {
+    border-left-color: var(--accent);
+    color: var(--ink);
+  }
+  .railfoot {
+    border-top: 1px solid var(--rule-soft);
+    padding-top: 12px;
+  }
+  .railfoot-dl {
+    margin: 8px 0 0;
+    display: grid;
+    grid-template-columns: 5.5em minmax(0, 1fr);
+    gap: 4px 8px;
+  }
+  .railfoot-dl dt { font-size: 9px; color: var(--ink-3); text-transform: uppercase; }
+  .railfoot-dl dd { margin: 0; font-size: 10px; color: var(--ink); word-break: break-word; }
+
+  .ephead .crumbs {
+    font-size: 11px;
+    color: var(--ink-3);
+    letter-spacing: 0.04em;
+    margin-bottom: 8px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    align-items: center;
+  }
+  .crumbs .back-btn {
+    color: var(--accent);
+    cursor: pointer;
+    border: 0;
+    background: transparent;
+    padding: 0;
+    font-size: 11px;
+  }
+  .ept {
+    margin: 0 0 8px;
+    font-size: 27px;
+    font-weight: 700;
+    line-height: 1.28;
+    letter-spacing: -0.01em;
+  }
+  .ept-orig {
+    font-size: 14px;
+    color: var(--ink-2);
+    margin-bottom: 14px;
+  }
+  .videmb-bar {
+    border-top: 1px solid var(--rule-soft);
+    border-bottom: 1px solid var(--rule-soft);
+    padding: 9px 0;
+    margin-bottom: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    font-size: 11px;
+  }
+  .videmb-bar a { color: var(--accent); }
+  .videmb-bar a:hover { text-decoration: underline; }
+  .tldr {
+    background: var(--accent-tint);
+    border: 1px solid var(--rule-soft);
+    padding: 22px 26px;
+    border-radius: 0;
+    margin-bottom: 24px;
+  }
+  .tldr-label {
+    font-size: 10px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 10px;
+    font-weight: 700;
+  }
+  .tldr ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    font-size: 14px;
+    line-height: 1.65;
+  }
+  .tldr li {
+    position: relative;
+    padding-left: 16px;
+    margin-bottom: 8px;
+  }
+  .tldr li:last-child { margin-bottom: 0; }
+  .tldr li::before {
+    content: "▸";
+    position: absolute;
+    left: 0;
+    color: var(--accent);
+  }
+  .digest h3 {
+    font-size: 19px;
+    font-weight: 700;
+    line-height: 1.35;
+    margin: 34px 0 12px;
+  }
+  .digest ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    font-size: 14px;
+    line-height: 1.65;
+    color: var(--body-subdued);
+  }
+  .digest li {
+    position: relative;
+    padding-left: 16px;
+    margin-bottom: 8px;
+  }
+  .digest li::before {
+    content: "–";
+    position: absolute;
+    left: 0;
+    color: var(--accent);
+  }
+  .digest p {
+    font-size: 14px;
+    line-height: 1.75;
+    color: var(--body-subdued);
+    margin: 0 0 12px;
+  }
+  .digest a {
+    color: var(--ink);
+    text-decoration: underline;
+    text-decoration-color: var(--rule);
+    text-underline-offset: 3px;
+  }
+  .digest a:hover { text-decoration-color: var(--accent); }
 
   .hidden { display: none !important; }
   .empty {
-    padding: 40px 20px;
-    text-align: center;
-    color: var(--ink-muted);
-    border: 1px dashed var(--rule);
-    background: var(--paper-card);
+    padding: 36px 0;
+    color: var(--ink-3);
+    font-size: 13px;
+    border-bottom: 1px solid var(--rule-soft);
   }
-  footer {
-    border-top: 1px solid var(--rule);
-    padding: 18px 0 32px;
-    font-size: 12px;
-    color: var(--ink-light);
-    text-align: center;
+
+  @media (max-width: 1100px) {
+    .PodLayout {
+      display: flex;
+      flex-direction: column;
+      max-width: 700px;
+    }
+    .rail-left, .rail-right {
+      position: static;
+      width: 100%;
+    }
+    .rail-right { order: 3; }
+    .epgrid {
+      grid-template-columns: 1fr;
+      max-width: 660px;
+      gap: 24px;
+    }
+    .rail { position: static; }
+  }
+  @media (max-width: 640px) {
+    .filter-row1 { grid-template-columns: 1fr; }
   }
 </style>
 </head>
 <body>
-<header class="masthead">
-  <div class="container">
-    <div class="mast-top">
-      <span class="brand-tag">OFFICIAL EXCHANGE TRACKER · HKEX · SSE · SZSE</span>
-      <div class="nav-cross">
-        <a href="https://stephen222-code.github.io/report/" target="_blank" rel="noopener">每日晨报（新闻+日报）↗</a>
-        <a href="data/ipo-database.json" target="_blank" rel="noopener">JSON 原始库 ↗</a>
-      </div>
+<header class="sitehead">
+  <div class="sitehead-inner">
+    <div class="wordmark mono" id="brandHome">[ IPO CLUB <span class="u">_</span> ]</div>
+    <div class="head-right">
+      <nav class="navtabs mono">
+        <a class="tab active" id="navFeed">[ 累计库 <span class="u">_</span> ]</a>
+        <a class="tab" href="https://stephen222-code.github.io/report/" target="_blank" rel="noopener">[ 每日晨报 <span class="u">_</span> ]</a>
+        <a class="tab" href="data/ipo-database.json" target="_blank" rel="noopener">[ JSON <span class="u">_</span> ]</a>
+      </nav>
+      <button class="icon-btn mono" id="sizeToggle" title="切换字号">A</button>
+      <button class="icon-btn mono" id="themeToggle" title="切换明暗主题">◐</button>
     </div>
-    <h1 class="mast-title">IPO 追踪库 · 持续累计</h1>
-    <div class="mast-sub" id="mastSub"></div>
   </div>
 </header>
 
-<div class="container">
-  <section class="kpi-strip" id="kpiStrip"></section>
-  <section class="snapshot-bar" id="snapshotBar"></section>
+<div id="feedView" class="PodLayout">
+  <aside class="rail-left mono">
+    <div class="railhead"><span>[ COVERAGE <span class="u">_</span> ]</span></div>
+    <dl class="rail-dl" id="coverageDl"></dl>
+    <div class="railhead"><span>PIPELINE</span></div>
+    <dl class="rail-dl" id="pipelineDl"></dl>
+  </aside>
+
+  <main>
+    <section class="filters mono">
+      <div class="filter-row1">
+        <input type="search" id="searchInput" placeholder="搜索公司、主营业务、财务、保荐人…">
+        <select id="statusSelect"></select>
+        <select id="sortSelect">
+          <option value="date_desc">最近更新</option>
+          <option value="exchange">按交易所</option>
+          <option value="name">按名称</option>
+        </select>
+      </div>
+      <div class="filter-subrow">
+        <div class="fseg" id="exchangeTabs"></div>
+        <div class="filter-right">
+          <button class="view-link" id="viewToggle">[ 表格视图 ]</button>
+          <span id="countLabel"></span>
+        </div>
+      </div>
+    </section>
+
+    <div id="feedList"></div>
+    <div id="tableWrap" class="table-wrap hidden">
+      <table class="ipo-table">
+        <thead>
+          <tr>
+            <th>公司</th>
+            <th>板块</th>
+            <th>状态</th>
+            <th>日期</th>
+            <th>保荐 / 募资</th>
+            <th>摘要</th>
+            <th>文件</th>
+          </tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+      </table>
+    </div>
+    <div id="emptyState" class="empty mono hidden">没有匹配的 IPO 公司，请调整筛选条件。</div>
+  </main>
+
+  <aside class="rail-right mono">
+    <div class="MemberPanel">
+      <div class="MemberPanel-title">[ TOOLS <span class="u">_</span> ]</div>
+      <button class="btn-panel" id="exportCsv">[ 导出 CSV _ ]</button>
+      <a class="btn-panel muted" href="https://stephen222-code.github.io/report/" target="_blank" rel="noopener">每日晨报 ↗</a>
+      <div class="date-list" id="dateFilterList"></div>
+    </div>
+  </aside>
 </div>
 
-<nav class="controls">
-  <div class="container">
-    <div class="controls-row">
-      <div class="filter-group" id="exchangeFilters"></div>
-      <div class="search-actions">
-        <input type="search" id="searchInput" class="search-input" placeholder="搜索公司、主营业务、财务、保荐人…">
-        <select id="sortSelect" class="sort-select">
-          <option value="date_desc">按最近更新</option>
-          <option value="exchange">按交易所</option>
-          <option value="name">按公司名称</option>
-        </select>
-        <button class="btn-action secondary" id="viewToggle">切换表格视图</button>
-        <button class="btn-action" id="exportCsv">导出 CSV</button>
-      </div>
-    </div>
-    <div class="status-bar" id="statusFilters"></div>
-  </div>
-</nav>
+<div id="detailView" class="epgrid hidden">
+  <aside class="rail mono" id="detailRail"></aside>
+  <article id="detailArticle"></article>
+</div>
 
-<main class="container">
-  <div class="result-meta" id="resultMeta"></div>
-  <div class="card-grid" id="cardGrid"></div>
-  <div class="table-wrap hidden" id="tableWrap">
-    <table class="ipo-table">
-      <thead>
-        <tr>
-          <th>公司</th>
-          <th>交易所 / 板块</th>
-          <th>最新状态</th>
-          <th>更新日期</th>
-          <th>保荐 / 拟募资</th>
-          <th>主营业务与财务摘要</th>
-          <th>官方文件</th>
-        </tr>
-      </thead>
-      <tbody id="tableBody"></tbody>
-    </table>
-  </div>
-  <div class="empty hidden" id="emptyState">没有匹配的 IPO 公司，请调整筛选条件或清空搜索词。</div>
-</main>
-
-<footer>
-  数据仅采自港交所、上交所、深交所官方披露文件 · 每日 07:00 自动增量累计更新
-</footer>
-
-<script id="ipo-db" type="application/json">{"updated_at": "2026-12-18 13:15:01", "snapshot_date": "2026-12-18", "snapshot": ["港交所主板：AP 304 家 / PHIP 17 家（数据截至 2026-12-18）；港交所 GEM：AP 10 家 / PHIP 0 家（数据截至 2026-11-10）。", "上交所：科创板 1050 家 / 主板 235 家（合计 1285 家）。", "深交所：在审项目池 1465 家。"], "companies": [{"id": "hkex:108733", "company": "芯天下技术股份有限公司", "exchange": "港交所", "board": "主板", "status": "聆讯后 PHIP", "latest_date": "2026-12-18", "sponsor": "", "plan_raise": "", "business": "无晶圆厂（Fabless）代码型闪存芯片设计企业，核心产品包括 NOR Flash、SLC NAND Flash 及 MCP（容量覆盖 1Mbit 至 8Gbit），并布局 8-bit/32-bit MCU，产品应用于网络通讯、人工智能、工业医疗及汽车电子领域；按 2025 年收入计，在全球无晶圆厂代码型闪存芯片公司中排名第九（SLC NAND Flash 全球第五、NOR Flash 全球第十）。", "financials": "2023 年营业收入 6.63 亿元、年内亏损 1,402.6 万元、毛利率 15.5%；2024 年营业收入 4.42 亿元、年内亏损 3,713.6 万元、毛利率 14.0%；2025 年营业收入 5.19 亿元、年内利润 2,721.6 万元（扭亏为盈）、毛利率 22.8%；2026 年 1-6 月营业收入 5.29 亿元（超 2025 年全年）、年内利润 1.98 亿元、毛利率 59.0%。", "links": [{"label": "聆讯后资料集全文 PDF", "url": "https://www1.hkexnews.hk/app/sehk/2026/108733/documents/sehk26121800033_c.pdf"}], "events": [{"date": "2026-12-18", "status": "聆讯后 PHIP", "detail": "2026-12-18 刊发聆讯后资料集（第一次呈交），聆讯后资料集全文 PDF", "report_date": "2026-12-18", "url": "https://www1.hkexnews.hk/app/sehk/2026/108733/documents/sehk26121800033_c.pdf"}]}, {"id": "szse:1004590", "company": "江苏点夺技术股份有限公司", "exchange": "深交所", "board": "创业板", "status": "上市委过会", "latest_date": "2026-12-17", "sponsor": "兴业证券", "plan_raise": "9.87 亿元", "business": "专注于半导体工艺排气系统（洁净厂房耐腐管网、工艺排气设备及配件）研发、设计与交付，90% 以上收入来自半导体晶圆制造行业，2023–2025 年按订单计中国大陆半导体工艺排气系统市场占有率分别为 17.64%、19.72% 和 17.27%。", "financials": "2023 年营业收入 4.46 亿元（44,583.49 万元）、归母净利润 7,606.03 万元（扣非 7,742.42 万元）、主营业务毛利率 37.88%；2024 年营业收入 5.28 亿元（52,758.13 万元）、归母净利润 1.03 亿元（10,268.33 万元，扣非 10,281.03 万元）、毛利率 40.92%；2025 年营业收入 6.77 亿元（67,670.05 万元）、归母净利润 1.18 亿元（11,771.22 万元，扣非 12,601.92 万元）、毛利率 36.53%；2026 年 1-6 月营业收入 5.25 亿元（52,466.22 万元）、归母净利润 1.15 亿元（11,455.54 万元，扣非 11,395.84 万元）、毛利率 38.95%。", "links": [{"label": "1-1 招股说明书 PDF", "url": "https://reportdocs.szse.cn/UpFiles/rasinfodisc1/202612/RAS_202612_1022253EDE999563914EDB8737BFF812B645C1.pdf"}, {"label": "项目详情页", "url": "https://listing.szse.cn/projectdynamic/ipo/detail/index.html?id=1004590"}], "events": [{"date": "2026-12-17", "status": "上市委过会", "detail": "2026-12-17 深交所创业板上市委会议通过（拟募资 9.87 亿元，保荐机构：兴业证券），1-1 招股说明书 PDF ｜ 项目详情页", "report_date": "2026-12-18", "url": "https://reportdocs.szse.cn/UpFiles/rasinfodisc1/202612/RAS_202612_1022253EDE999563914EDB8737BFF812B645C1.pdf"}]}, {"id": "szse:1004736", "company": "厦门松元电子股份有限公司", "exchange": "深交所", "board": "创业板", "status": "已受理", "latest_date": "2026-12-17", "sponsor": "中信建投", "plan_raise": "6.81 亿元", "business": "专业从事电子功能陶瓷材料（MLCC 介质材料、圆板电容材料、压敏电阻材料、微波介质陶瓷材料）及微波介质陶瓷元器件（介质滤波器、介质天线、介质谐振器）研发、生产和销售，产品进入富士康、立讯精密、华新科技、国巨股份等供应链，终端覆盖思科、亚马逊及主流车企。", "financials": "2023 年营业收入 2.30 亿元（22,977.76 万元）、归母净利润 1,322.10 万元、毛利率 26.44%；2024 年营业收入 2.97 亿元（29,671.78 万元）、归母净利润 3,542.39 万元、毛利率 31.93%；2025 年营业收入 4.29 亿元（42,893.31 万元）、归母净利润 6,133.30 万元、毛利率 31.55%；2026 年 1-6 月营业收入 2.92 亿元（29,150.41 万元）、归母净利润 4,436.58 万元、毛利率 32.10%。", "links": [{"label": "1-1 招股说明书（申报稿）PDF", "url": "https://reportdocs.szse.cn/UpFiles/rasinfodisc1/202612/RAS_202612_17220529F243F8AEAF4967AA198F2ADDA9825E.pdf"}, {"label": "项目详情页", "url": "https://listing.szse.cn/projectdynamic/ipo/detail/index.html?id=1004736"}], "events": [{"date": "2026-12-17", "status": "已受理", "detail": "2026-12-17 获深交所创业板受理（拟募资 6.81 亿元，保荐机构：中信建投），1-1 招股说明书（申报稿）PDF ｜ 项目详情页", "report_date": "2026-12-18", "url": "https://reportdocs.szse.cn/UpFiles/rasinfodisc1/202612/RAS_202612_17220529F243F8AEAF4967AA198F2ADDA9825E.pdf"}]}, {"id": "sse:2208", "company": "珠海云洲智能科技股份有限公司", "exchange": "上交所", "board": "科创板", "status": "已问询", "latest_date": "2026-12-16", "sponsor": "中信证券", "plan_raise": "18.1839 亿元", "business": "国内无人船艇行业开创者与领军企业，专注无人艇研发生产及「无人船艇+」水上智能化整体解决方案，应用于国防及公共安全（巡逻执法、应急救援）、海洋工程与调查（海上风电运维、测绘）及智慧水域环境监测。", "financials": "营收 2023 年 1.31 亿元 / 2024 年 1.96 亿元 / 2025 年 2.44 亿元 / 2026H1 4366.43 万元；归母净利润（亏损）2023 年 -2.22 亿元 / 2024 年 -1.71 亿元 / 2025 年 -1.88 亿元 / 2026H1 -1.63 亿元；毛利率 26.00% → 25.17% → 23.82%。", "links": [{"label": "上交所项目详情及招股书", "url": "https://listing.sse.com.cn/projectdynamic/ipo/detail/index.html?auditId=2208"}], "events": [{"date": "2026-12-16", "status": "已问询", "detail": "2026-12-16 15:55 状态更新为已问询（2026-06-24 受理），拟募资 18.1839 亿元，中信证券保荐；上交所项目详情及招股书 ↗", "report_date": "2026-12-16", "url": "https://listing.sse.com.cn/projectdynamic/ipo/detail/index.html?auditId=2208"}]}, {"id": "sse:2199", "company": "浙江胜华波电器股份有限公司", "exchange": "上交所", "board": "主板", "status": "上市委过会", "latest_date": "2026-12-16", "sponsor": "国泰海通", "plan_raise": "26 亿元", "business": "汽车微电机及车身零部件龙头，核心产品为汽车雨刮器总成（销量连续多年国内第一）和汽车座椅电机（销量连续多年全球第一，含按摩、通风、零重力电机）。客户覆盖吉利、比亚迪、上汽、大众、丰田、蔚来、小鹏及麦格纳、安道拓等。", "financials": "营收 2024 年 52.88 亿元 / 2025 年 65.67 亿元 / 2026H1 33.89 亿元（预计 2026 全年 75–77 亿元）；归母净利润 2024 年 8.81 亿元 / 2025 年 10.23 亿元（预计 2026 全年 9.16–9.58 亿元，受补助退坡及原材料涨价小幅回落）；毛利率 28.86% → 26.32% → 24.21%。", "links": [{"label": "上交所项目详情及招股书", "url": "https://listing.sse.com.cn/projectdynamic/ipo/detail/index.html?auditId=2199"}], "events": [{"date": "2026-12-16", "status": "上市委过会", "detail": "2026-12-16 15:37 更新至上市委会议（当日成功过会，2026-06-08 受理），拟募资 26 亿元，国泰海通保荐；上交所项目详情及招股书 ↗", "report_date": "2026-12-16", "url": "https://listing.sse.com.cn/projectdynamic/ipo/detail/index.html?auditId=2199"}]}, {"id": "sse:2193", "company": "广东龙行天下科技股份有限公司", "exchange": "上交所", "board": "主板", "status": "注册生效", "latest_date": "2026-12-15", "sponsor": "招商证券", "plan_raise": "11.09 亿元", "business": "全球大型运动鞋履专业制造商（中国大陆市场销量第一、全球第七），以 OEM 为主、ODM 为辅，具备模具、鞋底到整鞋纵向一体化能力，长期客户包括安德玛、李宁、迪卡侬、阿迪达斯、安踏、HOKA、New Balance 等。", "financials": "营收 2024 年 55.88 亿元 / 2025 年 58.34 亿元 / 2026Q1-Q3 45.20 亿元（预计 2026 全年 59–61 亿元）；归母净利润 2024 年 2.82 亿元 / 2025 年 2.58 亿元 / 2026Q1-Q3 1.98 亿元（预计 2026 全年 2.85–3.15 亿元）；毛利率 17.61% → 18.48% → 19.33%（2026H1）。", "links": [{"label": "上交所项目详情及招股书", "url": "https://listing.sse.com.cn/projectdynamic/ipo/detail/index.html?auditId=2193"}], "events": [{"date": "2026-12-15", "status": "注册生效", "detail": "2026-12-15 11:16 更新为注册结果（证监会已同意注册，2026-05-29 受理），拟募资 11.09 亿元，招商证券保荐；上交所项目详情及招股书 ↗", "report_date": "2026-12-16", "url": "https://listing.sse.com.cn/projectdynamic/ipo/detail/index.html?auditId=2193"}]}, {"id": "hkex:108449", "company": "珠海精實測控技術股份有限公司", "exchange": "港交所", "board": "主板", "status": "聆讯后 PHIP", "latest_date": "2026-12-14", "sponsor": "中金公司、浦银国际", "plan_raise": "", "business": "工业级与消费级柔性制造综合解决方案商，核心以 ODM 模式为消费电子、汽车及家电客户提供定制化智能测试、测量与控制（TMC）装备（覆盖声学、振动、力学与可靠性测试，在中国消费电子 PCBA 功能性能测试装备市场位居前列），2025 年 Q4 起推出「WowNow」消费级数字化制造装备切入 C2M 柔性制造。", "financials": "营收 2023 年 6.98 亿元 / 2024 年 8.63 亿元 / 2025 年 10.48 亿元 / 2026H1 3.87 亿元（同比 +90.88%）；净利润 2023 年 1806.8 万元 / 2024 年 5958.3 万元 / 2025 年 8344.5 万元 / 2026H1 亏损 7434.8 万元（经调整净利 2023–2025 年分别为 4191 万、6331 万、8846 万元）；毛利率 42.0% → 43.2% → 48.8%。", "links": [{"label": "聆讯后资料集全文 PDF", "url": "https://www1.hkexnews.hk/app/sehk/2026/108449/documents/sehk26121401511_c.pdf"}], "events": [{"date": "2026-12-14", "status": "聆讯后 PHIP", "detail": "2026-12-14 披露聆讯后资料集（第一次呈交），中金公司、浦银国际联席保荐；聆讯后资料集全文 PDF ↗", "report_date": "2026-12-16", "url": "https://www1.hkexnews.hk/app/sehk/2026/108449/documents/sehk26121401511_c.pdf"}]}, {"id": "hkex:108616", "company": "深圳曦華科技股份有限公司", "exchange": "港交所", "board": "主板", "status": "聆讯后 PHIP", "latest_date": "2026-12-14", "sponsor": "农银国际", "plan_raise": "", "business": "Fabless 模式端侧 AI 芯片与解决方案提供商，产品应用于智能电动汽车、消费电子及具身智能。核心为智能显示芯片（全球首款 ASIC 架构 AI Scaler，出货量居全球第一，及集成 STDI 芯片）与智能感控芯片（智能座舱控制单元 SCCU、车规级 TMCU 及通用 MCU）。", "financials": "营收 2024 年 2.44 亿元 / 2025 年 3.46 亿元 / 2026H1 2.32 亿元（同比 +73.4%）；期内亏损 2024 年 8082 万元 / 2025 年 9455 万元 / 2026H1 3657 万元（经调整净亏损逐年收窄：6874 万 → 5107 万 → 3340 万元）；毛利率 28.4% → 21.0% → 18.6%。", "links": [{"label": "聆讯后资料集全文 PDF", "url": "https://www1.hkexnews.hk/app/sehk/2026/108616/documents/sehk26121401687_c.pdf"}], "events": [{"date": "2026-12-14", "status": "聆讯后 PHIP", "detail": "2026-12-14 披露聆讯后资料集（第一次呈交），按 18C 特专科技规则申请，农银国际独家保荐；聆讯后资料集全文 PDF ↗", "report_date": "2026-12-16", "url": "https://www1.hkexnews.hk/app/sehk/2026/108616/documents/sehk26121401687_c.pdf"}]}, {"id": "hkex:108410", "company": "武漢濱會生物科技股份有限公司 - B", "exchange": "港交所", "board": "主板", "status": "协调人退任", "latest_date": "2026-12-14", "sponsor": "华泰国际、招银国际、中银国际", "plan_raise": "", "business": "专注溶瘤病毒疗法及癌症免疫疗法的生物医药企业。核心在研产品 BS001（OH2 注射液）是全球首款进入 III 期关键临床的 HSV-2 骨架溶瘤病毒药物，用于黑色素瘤、结直肠癌、胶质母细胞瘤等实体瘤，另有新一代 BS006 在中美开展临床。", "financials": "尚无药品商业化上市，营收主要来自研发服务及试剂销售（2023 年 98.1 万元 / 2024 年 172.5 万元 / 2025H1 14 万元）；净亏损 2023 年 1.10 亿元 / 2024 年 1.13 亿元 / 2025H1 4421.5 万元；研发开支 2023 年 1.07 亿元 / 2024 年 1.03 亿元 / 2025H1 3889.4 万元（未商业化，毛利率不适用）。", "links": [{"label": "整体协调人退任公告", "url": "https://www1.hkexnews.hk/app/sehk/2026/108410/documents/sehk26121401397_c.pdf"}, {"label": "申请版本招股书全文 PDF", "url": "https://www1.hkexnews.hk/app/sehk/2026/108410/documents/sehk26040203644_c.pdf"}], "events": [{"date": "2026-12-14", "status": "协调人退任", "detail": "2026-12-14 刊发整体协调人退任公告 ↗，按 18A 生物科技规则申请，华泰国际、招银国际、中银国际联席保荐；申请版本招股书全文 PDF ↗", "report_date": "2026-12-16", "url": "https://www1.hkexnews.hk/app/sehk/2026/108410/documents/sehk26121401397_c.pdf"}]}, {"id": "hkex:108811", "company": "昆侖新能源材料技術（宜昌）股份有限公司", "exchange": "港交所", "board": "主板", "status": "聆讯后 PHIP", "latest_date": "2026-12-14", "sponsor": "香港）", "plan_raise": "", "business": "国内最早布局动力电池电解液的头部材料企业之一，核心产品锂电池电解液广泛用于动力、储能及消费电子电池（全球及中国电解液收入排名前列）；同步布局钠离子电池电解液、凝胶电解质及固态/固液混合电解质等新材料。", "financials": "营收 2023 年 15.77 亿元 / 2024 年 10.21 亿元 / 2025 年 17.46 亿元 / 2026H1 19.72 亿元（半年已超 2025 全年）；净利润 2023 年 8617 万元 / 2024 年 -2761 万元 / 2025 年 3606 万元 / 2026H1 1.48 亿元；毛利率 11.0% → 4.4% → 9.4% → 14.2%。", "links": [{"label": "整体协调人退任公告", "url": "https://www1.hkexnews.hk/app/sehk/2026/108811/documents/sehk26121401413_c.pdf"}, {"label": "聆讯后资料集全文 PDF", "url": "https://www1.hkexnews.hk/app/sehk/2026/108811/documents/sehk26112200037_c.pdf"}], "events": [{"date": "2026-12-14", "status": "聆讯后 PHIP", "detail": "2026-12-14 刊发整体协调人退任公告 ↗（已于 2026-11-22 过聆讯），中信建投国际、平安证券（香港）联席保荐；聆讯后资料集全文 PDF ↗", "report_date": "2026-12-16", "url": "https://www1.hkexnews.hk/app/sehk/2026/108811/documents/sehk26121401413_c.pdf"}]}, {"id": "hkex:108707", "company": "廣州豪特節能環保科技股份有限公司", "exchange": "港交所", "board": "主板", "status": "协调人退任", "latest_date": "2026-12-14", "sponsor": "广发证券、申万宏源香港", "plan_raise": "", "business": "数据中心及建筑节能环保能源管理解决方案提供商，提供从设计、设备集成到运维的一站式服务，核心聚焦 AI 算力数据中心、边缘数据中心及智能工业园区（按 2024 年收入计为中国第五大运营商中立型数据中心能源管理服务商）。", "financials": "营收 2024 年 10.18 亿元 / 2025 年 11.79 亿元（+15.8%）；净利润 2024 年 7586.9 万元 / 2025 年 6552.2 万元（-13.6%，受新项目硬件交付占比高及原材料涨价影响增收不增利）；毛利率 2024 年 17.9% → 2025 年 12.3%。", "links": [{"label": "整体协调人退任公告", "url": "https://www1.hkexnews.hk/app/sehk/2026/108707/documents/sehk26121401609_c.pdf"}, {"label": "申请版本招股书全文 PDF", "url": "https://www1.hkexnews.hk/app/sehk/2026/108707/documents/sehk26063003595_c.pdf"}], "events": [{"date": "2026-12-14", "status": "协调人退任", "detail": "2026-12-14 刊发整体协调人退任公告 ↗，广发证券、申万宏源香港联席保荐；申请版本招股书全文 PDF ↗", "report_date": "2026-12-16", "url": "https://www1.hkexnews.hk/app/sehk/2026/108707/documents/sehk26121401609_c.pdf"}]}, {"id": "sse:2185", "company": "上海海和药物研究开发股份有限公司", "exchange": "上交所", "board": "科创板", "status": "已问询", "latest_date": "2026-12-14", "sponsor": "国金证券", "plan_raise": "29 亿元", "business": "专注抗肿瘤及代谢疾病创新药研发与商业化的生物技术企业。代表产品包括已在中日获批并纳入医保的 c-MET 抑制剂谷美替尼片（占 2025 年营收约 84.83%）、紫杉醇口服溶液及 PI3K 抑制剂甲磺酸瑞索利塞片等。", "financials": "营收 2023 年 3383.16 万元 / 2024 年 4.14 亿元 / 2025 年 3.89 亿元 / 2026H1 1.80 亿元；归母净亏损 2023 年 -5.37 亿元 / 2024 年 -2.44 亿元 / 2025 年 -2.67 亿元（注：因谷美替尼与紫杉醇等产品结构差异，综合毛利率随授权收入及药品放量存在较大波动，2025 年紫杉醇口服溶液曾录得负毛利）。", "links": [{"label": "上交所项目详情及招股书", "url": "https://listing.sse.com.cn/projectdynamic/ipo/detail/index.html?auditId=2185"}], "events": [{"date": "2026-12-14", "status": "已问询", "detail": "2026-12-14 18:00 状态更新为已问询（2026-05-28 受理），拟募资 29 亿元，国金证券保荐；上交所项目详情及招股书 ↗", "report_date": "2026-12-16", "url": "https://listing.sse.com.cn/projectdynamic/ipo/detail/index.html?auditId=2185"}]}, {"id": "sse:2171", "company": "中国盐业股份有限公司", "exchange": "上交所", "board": "主板", "status": "终止", "latest_date": "2025-12-30", "sponsor": "中信建投", "plan_raise": "16.02 亿元", "business": "国有大型盐业企业，主要从事食用盐、工业盐及盐化工相关产品的生产与销售。", "financials": "受食用盐及工业盐市场价格下行影响，2023–2025 年业绩连续两年下滑——2023 年营业收入约 76.91 亿元、归母净利润约 4.47 亿元；2024 年营业收入约 70.61 亿元、归母净利润约 4.25 亿元；2025 年营业收入约 61.69 亿元、归母净利润约 2.06 亿元（扣非约 1.84 亿元）。", "links": [{"label": "上交所项目详情页", "url": "https://listing.sse.com.cn/projectdynamic/ipo/detail/index.html?auditId=2171"}], "events": [{"date": "2025-12-30", "status": "终止", "detail": "2025-12-30 受理，原拟募资 16.02 亿元（保荐机构：中信建投）；2026-12-17 发行人及保荐人主动撤回申请，上交所终止审核，上交所项目详情页", "report_date": "2026-12-18", "url": "https://listing.sse.com.cn/projectdynamic/ipo/detail/index.html?auditId=2171"}]}]}</script>
+<script id="ipo-db" type="application/json">{"updated_at": "2026-12-18 13:20:24", "snapshot_date": "2026-12-18", "snapshot": ["港交所主板：AP 304 家 / PHIP 17 家（数据截至 2026-12-18）；港交所 GEM：AP 10 家 / PHIP 0 家（数据截至 2026-11-10）。", "上交所：科创板 1050 家 / 主板 235 家（合计 1285 家）。", "深交所：在审项目池 1465 家。"], "companies": [{"id": "hkex:108733", "company": "芯天下技术股份有限公司", "exchange": "港交所", "board": "主板", "status": "聆讯后 PHIP", "latest_date": "2026-12-18", "sponsor": "", "plan_raise": "", "business": "无晶圆厂（Fabless）代码型闪存芯片设计企业，核心产品包括 NOR Flash、SLC NAND Flash 及 MCP（容量覆盖 1Mbit 至 8Gbit），并布局 8-bit/32-bit MCU，产品应用于网络通讯、人工智能、工业医疗及汽车电子领域；按 2025 年收入计，在全球无晶圆厂代码型闪存芯片公司中排名第九（SLC NAND Flash 全球第五、NOR Flash 全球第十）。", "financials": "2023 年营业收入 6.63 亿元、年内亏损 1,402.6 万元、毛利率 15.5%；2024 年营业收入 4.42 亿元、年内亏损 3,713.6 万元、毛利率 14.0%；2025 年营业收入 5.19 亿元、年内利润 2,721.6 万元（扭亏为盈）、毛利率 22.8%；2026 年 1-6 月营业收入 5.29 亿元（超 2025 年全年）、年内利润 1.98 亿元、毛利率 59.0%。", "links": [{"label": "聆讯后资料集全文 PDF", "url": "https://www1.hkexnews.hk/app/sehk/2026/108733/documents/sehk26121800033_c.pdf"}], "events": [{"date": "2026-12-18", "status": "聆讯后 PHIP", "detail": "2026-12-18 刊发聆讯后资料集（第一次呈交），聆讯后资料集全文 PDF", "report_date": "2026-12-18", "url": "https://www1.hkexnews.hk/app/sehk/2026/108733/documents/sehk26121800033_c.pdf"}]}, {"id": "szse:1004590", "company": "江苏点夺技术股份有限公司", "exchange": "深交所", "board": "创业板", "status": "上市委过会", "latest_date": "2026-12-17", "sponsor": "兴业证券", "plan_raise": "9.87 亿元", "business": "专注于半导体工艺排气系统（洁净厂房耐腐管网、工艺排气设备及配件）研发、设计与交付，90% 以上收入来自半导体晶圆制造行业，2023–2025 年按订单计中国大陆半导体工艺排气系统市场占有率分别为 17.64%、19.72% 和 17.27%。", "financials": "2023 年营业收入 4.46 亿元（44,583.49 万元）、归母净利润 7,606.03 万元（扣非 7,742.42 万元）、主营业务毛利率 37.88%；2024 年营业收入 5.28 亿元（52,758.13 万元）、归母净利润 1.03 亿元（10,268.33 万元，扣非 10,281.03 万元）、毛利率 40.92%；2025 年营业收入 6.77 亿元（67,670.05 万元）、归母净利润 1.18 亿元（11,771.22 万元，扣非 12,601.92 万元）、毛利率 36.53%；2026 年 1-6 月营业收入 5.25 亿元（52,466.22 万元）、归母净利润 1.15 亿元（11,455.54 万元，扣非 11,395.84 万元）、毛利率 38.95%。", "links": [{"label": "1-1 招股说明书 PDF", "url": "https://reportdocs.szse.cn/UpFiles/rasinfodisc1/202612/RAS_202612_1022253EDE999563914EDB8737BFF812B645C1.pdf"}, {"label": "项目详情页", "url": "https://listing.szse.cn/projectdynamic/ipo/detail/index.html?id=1004590"}], "events": [{"date": "2026-12-17", "status": "上市委过会", "detail": "2026-12-17 深交所创业板上市委会议通过（拟募资 9.87 亿元，保荐机构：兴业证券），1-1 招股说明书 PDF ｜ 项目详情页", "report_date": "2026-12-18", "url": "https://reportdocs.szse.cn/UpFiles/rasinfodisc1/202612/RAS_202612_1022253EDE999563914EDB8737BFF812B645C1.pdf"}]}, {"id": "szse:1004736", "company": "厦门松元电子股份有限公司", "exchange": "深交所", "board": "创业板", "status": "已受理", "latest_date": "2026-12-17", "sponsor": "中信建投", "plan_raise": "6.81 亿元", "business": "专业从事电子功能陶瓷材料（MLCC 介质材料、圆板电容材料、压敏电阻材料、微波介质陶瓷材料）及微波介质陶瓷元器件（介质滤波器、介质天线、介质谐振器）研发、生产和销售，产品进入富士康、立讯精密、华新科技、国巨股份等供应链，终端覆盖思科、亚马逊及主流车企。", "financials": "2023 年营业收入 2.30 亿元（22,977.76 万元）、归母净利润 1,322.10 万元、毛利率 26.44%；2024 年营业收入 2.97 亿元（29,671.78 万元）、归母净利润 3,542.39 万元、毛利率 31.93%；2025 年营业收入 4.29 亿元（42,893.31 万元）、归母净利润 6,133.30 万元、毛利率 31.55%；2026 年 1-6 月营业收入 2.92 亿元（29,150.41 万元）、归母净利润 4,436.58 万元、毛利率 32.10%。", "links": [{"label": "1-1 招股说明书（申报稿）PDF", "url": "https://reportdocs.szse.cn/UpFiles/rasinfodisc1/202612/RAS_202612_17220529F243F8AEAF4967AA198F2ADDA9825E.pdf"}, {"label": "项目详情页", "url": "https://listing.szse.cn/projectdynamic/ipo/detail/index.html?id=1004736"}], "events": [{"date": "2026-12-17", "status": "已受理", "detail": "2026-12-17 获深交所创业板受理（拟募资 6.81 亿元，保荐机构：中信建投），1-1 招股说明书（申报稿）PDF ｜ 项目详情页", "report_date": "2026-12-18", "url": "https://reportdocs.szse.cn/UpFiles/rasinfodisc1/202612/RAS_202612_17220529F243F8AEAF4967AA198F2ADDA9825E.pdf"}]}, {"id": "sse:2208", "company": "珠海云洲智能科技股份有限公司", "exchange": "上交所", "board": "科创板", "status": "已问询", "latest_date": "2026-12-16", "sponsor": "中信证券", "plan_raise": "18.1839 亿元", "business": "国内无人船艇行业开创者与领军企业，专注无人艇研发生产及「无人船艇+」水上智能化整体解决方案，应用于国防及公共安全（巡逻执法、应急救援）、海洋工程与调查（海上风电运维、测绘）及智慧水域环境监测。", "financials": "营收 2023 年 1.31 亿元 / 2024 年 1.96 亿元 / 2025 年 2.44 亿元 / 2026H1 4366.43 万元；归母净利润（亏损）2023 年 -2.22 亿元 / 2024 年 -1.71 亿元 / 2025 年 -1.88 亿元 / 2026H1 -1.63 亿元；毛利率 26.00% → 25.17% → 23.82%。", "links": [{"label": "上交所项目详情及招股书", "url": "https://listing.sse.com.cn/projectdynamic/ipo/detail/index.html?auditId=2208"}], "events": [{"date": "2026-12-16", "status": "已问询", "detail": "2026-12-16 15:55 状态更新为已问询（2026-06-24 受理），拟募资 18.1839 亿元，中信证券保荐；上交所项目详情及招股书 ↗", "report_date": "2026-12-16", "url": "https://listing.sse.com.cn/projectdynamic/ipo/detail/index.html?auditId=2208"}]}, {"id": "sse:2199", "company": "浙江胜华波电器股份有限公司", "exchange": "上交所", "board": "主板", "status": "上市委过会", "latest_date": "2026-12-16", "sponsor": "国泰海通", "plan_raise": "26 亿元", "business": "汽车微电机及车身零部件龙头，核心产品为汽车雨刮器总成（销量连续多年国内第一）和汽车座椅电机（销量连续多年全球第一，含按摩、通风、零重力电机）。客户覆盖吉利、比亚迪、上汽、大众、丰田、蔚来、小鹏及麦格纳、安道拓等。", "financials": "营收 2024 年 52.88 亿元 / 2025 年 65.67 亿元 / 2026H1 33.89 亿元（预计 2026 全年 75–77 亿元）；归母净利润 2024 年 8.81 亿元 / 2025 年 10.23 亿元（预计 2026 全年 9.16–9.58 亿元，受补助退坡及原材料涨价小幅回落）；毛利率 28.86% → 26.32% → 24.21%。", "links": [{"label": "上交所项目详情及招股书", "url": "https://listing.sse.com.cn/projectdynamic/ipo/detail/index.html?auditId=2199"}], "events": [{"date": "2026-12-16", "status": "上市委过会", "detail": "2026-12-16 15:37 更新至上市委会议（当日成功过会，2026-06-08 受理），拟募资 26 亿元，国泰海通保荐；上交所项目详情及招股书 ↗", "report_date": "2026-12-16", "url": "https://listing.sse.com.cn/projectdynamic/ipo/detail/index.html?auditId=2199"}]}, {"id": "sse:2193", "company": "广东龙行天下科技股份有限公司", "exchange": "上交所", "board": "主板", "status": "注册生效", "latest_date": "2026-12-15", "sponsor": "招商证券", "plan_raise": "11.09 亿元", "business": "全球大型运动鞋履专业制造商（中国大陆市场销量第一、全球第七），以 OEM 为主、ODM 为辅，具备模具、鞋底到整鞋纵向一体化能力，长期客户包括安德玛、李宁、迪卡侬、阿迪达斯、安踏、HOKA、New Balance 等。", "financials": "营收 2024 年 55.88 亿元 / 2025 年 58.34 亿元 / 2026Q1-Q3 45.20 亿元（预计 2026 全年 59–61 亿元）；归母净利润 2024 年 2.82 亿元 / 2025 年 2.58 亿元 / 2026Q1-Q3 1.98 亿元（预计 2026 全年 2.85–3.15 亿元）；毛利率 17.61% → 18.48% → 19.33%（2026H1）。", "links": [{"label": "上交所项目详情及招股书", "url": "https://listing.sse.com.cn/projectdynamic/ipo/detail/index.html?auditId=2193"}], "events": [{"date": "2026-12-15", "status": "注册生效", "detail": "2026-12-15 11:16 更新为注册结果（证监会已同意注册，2026-05-29 受理），拟募资 11.09 亿元，招商证券保荐；上交所项目详情及招股书 ↗", "report_date": "2026-12-16", "url": "https://listing.sse.com.cn/projectdynamic/ipo/detail/index.html?auditId=2193"}]}, {"id": "hkex:108449", "company": "珠海精實測控技術股份有限公司", "exchange": "港交所", "board": "主板", "status": "聆讯后 PHIP", "latest_date": "2026-12-14", "sponsor": "中金公司、浦银国际", "plan_raise": "", "business": "工业级与消费级柔性制造综合解决方案商，核心以 ODM 模式为消费电子、汽车及家电客户提供定制化智能测试、测量与控制（TMC）装备（覆盖声学、振动、力学与可靠性测试，在中国消费电子 PCBA 功能性能测试装备市场位居前列），2025 年 Q4 起推出「WowNow」消费级数字化制造装备切入 C2M 柔性制造。", "financials": "营收 2023 年 6.98 亿元 / 2024 年 8.63 亿元 / 2025 年 10.48 亿元 / 2026H1 3.87 亿元（同比 +90.88%）；净利润 2023 年 1806.8 万元 / 2024 年 5958.3 万元 / 2025 年 8344.5 万元 / 2026H1 亏损 7434.8 万元（经调整净利 2023–2025 年分别为 4191 万、6331 万、8846 万元）；毛利率 42.0% → 43.2% → 48.8%。", "links": [{"label": "聆讯后资料集全文 PDF", "url": "https://www1.hkexnews.hk/app/sehk/2026/108449/documents/sehk26121401511_c.pdf"}], "events": [{"date": "2026-12-14", "status": "聆讯后 PHIP", "detail": "2026-12-14 披露聆讯后资料集（第一次呈交），中金公司、浦银国际联席保荐；聆讯后资料集全文 PDF ↗", "report_date": "2026-12-16", "url": "https://www1.hkexnews.hk/app/sehk/2026/108449/documents/sehk26121401511_c.pdf"}]}, {"id": "hkex:108616", "company": "深圳曦華科技股份有限公司", "exchange": "港交所", "board": "主板", "status": "聆讯后 PHIP", "latest_date": "2026-12-14", "sponsor": "农银国际", "plan_raise": "", "business": "Fabless 模式端侧 AI 芯片与解决方案提供商，产品应用于智能电动汽车、消费电子及具身智能。核心为智能显示芯片（全球首款 ASIC 架构 AI Scaler，出货量居全球第一，及集成 STDI 芯片）与智能感控芯片（智能座舱控制单元 SCCU、车规级 TMCU 及通用 MCU）。", "financials": "营收 2024 年 2.44 亿元 / 2025 年 3.46 亿元 / 2026H1 2.32 亿元（同比 +73.4%）；期内亏损 2024 年 8082 万元 / 2025 年 9455 万元 / 2026H1 3657 万元（经调整净亏损逐年收窄：6874 万 → 5107 万 → 3340 万元）；毛利率 28.4% → 21.0% → 18.6%。", "links": [{"label": "聆讯后资料集全文 PDF", "url": "https://www1.hkexnews.hk/app/sehk/2026/108616/documents/sehk26121401687_c.pdf"}], "events": [{"date": "2026-12-14", "status": "聆讯后 PHIP", "detail": "2026-12-14 披露聆讯后资料集（第一次呈交），按 18C 特专科技规则申请，农银国际独家保荐；聆讯后资料集全文 PDF ↗", "report_date": "2026-12-16", "url": "https://www1.hkexnews.hk/app/sehk/2026/108616/documents/sehk26121401687_c.pdf"}]}, {"id": "hkex:108410", "company": "武漢濱會生物科技股份有限公司 - B", "exchange": "港交所", "board": "主板", "status": "协调人退任", "latest_date": "2026-12-14", "sponsor": "华泰国际、招银国际、中银国际", "plan_raise": "", "business": "专注溶瘤病毒疗法及癌症免疫疗法的生物医药企业。核心在研产品 BS001（OH2 注射液）是全球首款进入 III 期关键临床的 HSV-2 骨架溶瘤病毒药物，用于黑色素瘤、结直肠癌、胶质母细胞瘤等实体瘤，另有新一代 BS006 在中美开展临床。", "financials": "尚无药品商业化上市，营收主要来自研发服务及试剂销售（2023 年 98.1 万元 / 2024 年 172.5 万元 / 2025H1 14 万元）；净亏损 2023 年 1.10 亿元 / 2024 年 1.13 亿元 / 2025H1 4421.5 万元；研发开支 2023 年 1.07 亿元 / 2024 年 1.03 亿元 / 2025H1 3889.4 万元（未商业化，毛利率不适用）。", "links": [{"label": "整体协调人退任公告", "url": "https://www1.hkexnews.hk/app/sehk/2026/108410/documents/sehk26121401397_c.pdf"}, {"label": "申请版本招股书全文 PDF", "url": "https://www1.hkexnews.hk/app/sehk/2026/108410/documents/sehk26040203644_c.pdf"}], "events": [{"date": "2026-12-14", "status": "协调人退任", "detail": "2026-12-14 刊发整体协调人退任公告 ↗，按 18A 生物科技规则申请，华泰国际、招银国际、中银国际联席保荐；申请版本招股书全文 PDF ↗", "report_date": "2026-12-16", "url": "https://www1.hkexnews.hk/app/sehk/2026/108410/documents/sehk26121401397_c.pdf"}]}, {"id": "hkex:108811", "company": "昆侖新能源材料技術（宜昌）股份有限公司", "exchange": "港交所", "board": "主板", "status": "聆讯后 PHIP", "latest_date": "2026-12-14", "sponsor": "香港）", "plan_raise": "", "business": "国内最早布局动力电池电解液的头部材料企业之一，核心产品锂电池电解液广泛用于动力、储能及消费电子电池（全球及中国电解液收入排名前列）；同步布局钠离子电池电解液、凝胶电解质及固态/固液混合电解质等新材料。", "financials": "营收 2023 年 15.77 亿元 / 2024 年 10.21 亿元 / 2025 年 17.46 亿元 / 2026H1 19.72 亿元（半年已超 2025 全年）；净利润 2023 年 8617 万元 / 2024 年 -2761 万元 / 2025 年 3606 万元 / 2026H1 1.48 亿元；毛利率 11.0% → 4.4% → 9.4% → 14.2%。", "links": [{"label": "整体协调人退任公告", "url": "https://www1.hkexnews.hk/app/sehk/2026/108811/documents/sehk26121401413_c.pdf"}, {"label": "聆讯后资料集全文 PDF", "url": "https://www1.hkexnews.hk/app/sehk/2026/108811/documents/sehk26112200037_c.pdf"}], "events": [{"date": "2026-12-14", "status": "聆讯后 PHIP", "detail": "2026-12-14 刊发整体协调人退任公告 ↗（已于 2026-11-22 过聆讯），中信建投国际、平安证券（香港）联席保荐；聆讯后资料集全文 PDF ↗", "report_date": "2026-12-16", "url": "https://www1.hkexnews.hk/app/sehk/2026/108811/documents/sehk26121401413_c.pdf"}]}, {"id": "hkex:108707", "company": "廣州豪特節能環保科技股份有限公司", "exchange": "港交所", "board": "主板", "status": "协调人退任", "latest_date": "2026-12-14", "sponsor": "广发证券、申万宏源香港", "plan_raise": "", "business": "数据中心及建筑节能环保能源管理解决方案提供商，提供从设计、设备集成到运维的一站式服务，核心聚焦 AI 算力数据中心、边缘数据中心及智能工业园区（按 2024 年收入计为中国第五大运营商中立型数据中心能源管理服务商）。", "financials": "营收 2024 年 10.18 亿元 / 2025 年 11.79 亿元（+15.8%）；净利润 2024 年 7586.9 万元 / 2025 年 6552.2 万元（-13.6%，受新项目硬件交付占比高及原材料涨价影响增收不增利）；毛利率 2024 年 17.9% → 2025 年 12.3%。", "links": [{"label": "整体协调人退任公告", "url": "https://www1.hkexnews.hk/app/sehk/2026/108707/documents/sehk26121401609_c.pdf"}, {"label": "申请版本招股书全文 PDF", "url": "https://www1.hkexnews.hk/app/sehk/2026/108707/documents/sehk26063003595_c.pdf"}], "events": [{"date": "2026-12-14", "status": "协调人退任", "detail": "2026-12-14 刊发整体协调人退任公告 ↗，广发证券、申万宏源香港联席保荐；申请版本招股书全文 PDF ↗", "report_date": "2026-12-16", "url": "https://www1.hkexnews.hk/app/sehk/2026/108707/documents/sehk26121401609_c.pdf"}]}, {"id": "sse:2185", "company": "上海海和药物研究开发股份有限公司", "exchange": "上交所", "board": "科创板", "status": "已问询", "latest_date": "2026-12-14", "sponsor": "国金证券", "plan_raise": "29 亿元", "business": "专注抗肿瘤及代谢疾病创新药研发与商业化的生物技术企业。代表产品包括已在中日获批并纳入医保的 c-MET 抑制剂谷美替尼片（占 2025 年营收约 84.83%）、紫杉醇口服溶液及 PI3K 抑制剂甲磺酸瑞索利塞片等。", "financials": "营收 2023 年 3383.16 万元 / 2024 年 4.14 亿元 / 2025 年 3.89 亿元 / 2026H1 1.80 亿元；归母净亏损 2023 年 -5.37 亿元 / 2024 年 -2.44 亿元 / 2025 年 -2.67 亿元（注：因谷美替尼与紫杉醇等产品结构差异，综合毛利率随授权收入及药品放量存在较大波动，2025 年紫杉醇口服溶液曾录得负毛利）。", "links": [{"label": "上交所项目详情及招股书", "url": "https://listing.sse.com.cn/projectdynamic/ipo/detail/index.html?auditId=2185"}], "events": [{"date": "2026-12-14", "status": "已问询", "detail": "2026-12-14 18:00 状态更新为已问询（2026-05-28 受理），拟募资 29 亿元，国金证券保荐；上交所项目详情及招股书 ↗", "report_date": "2026-12-16", "url": "https://listing.sse.com.cn/projectdynamic/ipo/detail/index.html?auditId=2185"}]}, {"id": "sse:2171", "company": "中国盐业股份有限公司", "exchange": "上交所", "board": "主板", "status": "终止", "latest_date": "2025-12-30", "sponsor": "中信建投", "plan_raise": "16.02 亿元", "business": "国有大型盐业企业，主要从事食用盐、工业盐及盐化工相关产品的生产与销售。", "financials": "受食用盐及工业盐市场价格下行影响，2023–2025 年业绩连续两年下滑——2023 年营业收入约 76.91 亿元、归母净利润约 4.47 亿元；2024 年营业收入约 70.61 亿元、归母净利润约 4.25 亿元；2025 年营业收入约 61.69 亿元、归母净利润约 2.06 亿元（扣非约 1.84 亿元）。", "links": [{"label": "上交所项目详情页", "url": "https://listing.sse.com.cn/projectdynamic/ipo/detail/index.html?auditId=2171"}], "events": [{"date": "2025-12-30", "status": "终止", "detail": "2025-12-30 受理，原拟募资 16.02 亿元（保荐机构：中信建投）；2026-12-17 发行人及保荐人主动撤回申请，上交所终止审核，上交所项目详情页", "report_date": "2026-12-18", "url": "https://listing.sse.com.cn/projectdynamic/ipo/detail/index.html?auditId=2171"}]}]}</script>
 <script>
 (function() {
   const DB = JSON.parse(document.getElementById("ipo-db").textContent);
   const COMPANIES = DB.companies || [];
   const EXCHANGES = ["全部", "港交所", "上交所", "深交所"];
   const STATUSES = ["全部", "聆讯后 PHIP", "上市委过会", "注册生效", "已问询", "已受理", "协调人退任", "终止"];
+  const LATEST_DATE = COMPANIES.reduce((mx, c) => (c.latest_date > mx ? c.latest_date : mx), "");
 
   let state = {
     exchange: "全部",
     status: "全部",
+    dateFilter: "",
     query: "",
     sort: "date_desc",
-    view: "card"
+    view: "feed"
   };
 
   function esc(s) {
     return (s || "").replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   }
 
-  function exBadgeClass(ex) {
-    if (ex === "港交所") return "b-hkex";
-    if (ex === "上交所") return "b-sse";
-    if (ex === "深交所") return "b-szse";
-    return "";
+  function exTagClass(ex) {
+    if (ex === "港交所") return "tag-hkex";
+    if (ex === "上交所") return "tag-sse";
+    if (ex === "深交所") return "tag-szse";
+    return "tag-other";
   }
 
-  function stBadgeClass(st) {
-    if (st === "聆讯后 PHIP" || st === "上市委过会" || st === "注册生效") return "s-phip";
-    if (st === "已问询" || st === "已受理") return "s-inq";
-    if (st === "协调人退任") return "s-resign";
-    if (st === "终止") return "s-term";
-    return "s-resign";
-  }
-
-  function renderHeader() {
-    document.getElementById("mastSub").innerHTML =
-      `<span>累计收录 <strong>${COMPANIES.length}</strong> 家公司</span>` +
-      `<span>最近同步：<strong>${esc(DB.updated_at || "-")}</strong></span>` +
-      `<span>全市场快照日期：<strong>${esc(DB.snapshot_date || "-")}</strong></span>`;
-
-    const countByEx = { "港交所": 0, "上交所": 0, "深交所": 0 };
-    let activeAdvance = 0;
-    let terminated = 0;
+  function renderRails() {
+    const byEx = { "港交所": 0, "上交所": 0, "深交所": 0 };
+    let adv = 0, inq = 0, term = 0;
     COMPANIES.forEach(c => {
-      if (countByEx[c.exchange] !== undefined) countByEx[c.exchange]++;
-      if (["聆讯后 PHIP", "上市委过会", "注册生效"].includes(c.status)) activeAdvance++;
-      if (c.status === "终止") terminated++;
+      if (byEx[c.exchange] !== undefined) byEx[c.exchange]++;
+      if (["聆讯后 PHIP", "上市委过会", "注册生效"].includes(c.status)) adv++;
+      if (["已问询", "已受理"].includes(c.status)) inq++;
+      if (c.status === "终止") term++;
     });
 
-    document.getElementById("kpiStrip").innerHTML = `
-      <div class="kpi-card accent"><div class="kpi-label">累计追踪公司</div><div class="kpi-value">${COMPANIES.length}</div></div>
-      <div class="kpi-card oxford"><div class="kpi-label">港交所</div><div class="kpi-value">${countByEx["港交所"]}</div></div>
-      <div class="kpi-card"><div class="kpi-label">上交所</div><div class="kpi-value">${countByEx["上交所"]}</div></div>
-      <div class="kpi-card teal"><div class="kpi-label">深交所</div><div class="kpi-value">${countByEx["深交所"]}</div></div>
-      <div class="kpi-card"><div class="kpi-label">聆讯 / 过会 / 注册</div><div class="kpi-value">${activeAdvance}</div></div>
-      <div class="kpi-card"><div class="kpi-label">撤回 / 终止</div><div class="kpi-value">${terminated}</div></div>
+    document.getElementById("coverageDl").innerHTML = `
+      <dt>累计公司</dt><dd class="accent">${COMPANIES.length}</dd>
+      <dt>港交所</dt><dd>${byEx["港交所"]}</dd>
+      <dt>上交所</dt><dd>${byEx["上交所"]}</dd>
+      <dt>深交所</dt><dd>${byEx["深交所"]}</dd>
+      <dt>聆讯/过会/注册</dt><dd>${adv}</dd>
+      <dt>问询/受理</dt><dd>${inq}</dd>
+      <dt>撤回/终止</dt><dd>${term}</dd>
     `;
 
     const snap = DB.snapshot || [];
-    const bar = document.getElementById("snapshotBar");
-    if (snap.length) {
-      bar.innerHTML = `<strong>全市场在审规模快照（${esc(DB.snapshot_date || "")}）</strong><div class="snapshot-items">` +
-        snap.map(s => `<span>• ${esc(s)}</span>`).join("") + `</div>`;
-    } else {
-      bar.classList.add("hidden");
-    }
+    document.getElementById("pipelineDl").innerHTML = snap.length
+      ? snap.map(s => {
+          const parts = s.split("：");
+          return `<dt title="${esc(s)}">${esc(parts[0])}</dt><dd>${esc((parts[1] || "").slice(0, 14))}</dd>`;
+        }).join("") + `<dt>同步日期</dt><dd>${esc(DB.snapshot_date || "-")}</dd>`
+      : `<dt>同步时间</dt><dd>${esc((DB.updated_at || "").slice(0, 10))}</dd>`;
+
+    const dateCounts = {};
+    COMPANIES.forEach(c => {
+      const d = c.latest_date || "未知";
+      dateCounts[d] = (dateCounts[d] || 0) + 1;
+    });
+    const dates = Object.keys(dateCounts).sort().reverse();
+    document.getElementById("dateFilterList").innerHTML =
+      `<div style="font-size:9px;letter-spacing:0.14em;color:var(--ink-3);margin-bottom:2px;">BY DATE</div>` +
+      `<div class="date-item ${state.dateFilter === "" ? "active" : ""}" data-date=""><span>全部日期</span><span>${COMPANIES.length}</span></div>` +
+      dates.map(d =>
+        `<div class="date-item ${state.dateFilter === d ? "active" : ""}" data-date="${esc(d)}"><span>${esc(d)}</span><span>${dateCounts[d]}</span></div>`
+      ).join("");
   }
 
-  function renderFilterPills() {
-    document.getElementById("exchangeFilters").innerHTML = EXCHANGES.map(ex => {
+  function renderFilterControls() {
+    document.getElementById("exchangeTabs").innerHTML = EXCHANGES.map(ex => {
       const cnt = ex === "全部" ? COMPANIES.length : COMPANIES.filter(c => c.exchange === ex).length;
-      return `<button class="pill ${state.exchange === ex ? "active" : ""}" data-ex="${esc(ex)}">${esc(ex)} (${cnt})</button>`;
+      return `<button class="${state.exchange === ex ? "active" : ""}" data-ex="${esc(ex)}">${esc(ex)} (${cnt})</button>`;
     }).join("");
 
-    document.getElementById("statusFilters").innerHTML =
-      `<span style="font-size:12px;color:var(--ink-muted);margin-right:4px;">状态：</span>` +
-      STATUSES.map(st => {
-        const cnt = st === "全部" ? COMPANIES.length : COMPANIES.filter(c => c.status === st).length;
-        if (st !== "全部" && cnt === 0) return "";
-        return `<button class="pill ${state.status === st ? "active" : ""}" data-st="${esc(st)}">${esc(st)} (${cnt})</button>`;
-      }).join("");
+    document.getElementById("statusSelect").innerHTML = STATUSES.map(st => {
+      const cnt = st === "全部" ? COMPANIES.length : COMPANIES.filter(c => c.status === st).length;
+      return `<option value="${esc(st)}" ${state.status === st ? "selected" : ""}>状态：${esc(st)} (${cnt})</option>`;
+    }).join("");
   }
 
   function getFiltered() {
@@ -482,13 +777,13 @@
     let list = COMPANIES.filter(c => {
       if (state.exchange !== "全部" && c.exchange !== state.exchange) return false;
       if (state.status !== "全部" && c.status !== state.status) return false;
+      if (state.dateFilter && c.latest_date !== state.dateFilter) return false;
       if (q) {
         const hay = `${c.company} ${c.exchange} ${c.board} ${c.status} ${c.sponsor} ${c.business} ${c.financials}`.toLowerCase();
         if (!hay.includes(q)) return false;
       }
       return true;
     });
-
     if (state.sort === "date_desc") {
       list.sort((a, b) => (b.latest_date || "").localeCompare(a.latest_date || "") || a.company.localeCompare(b.company, "zh-CN"));
     } else if (state.sort === "exchange") {
@@ -499,91 +794,209 @@
     return list;
   }
 
-  function renderResults() {
+  function openCompany(id) {
+    location.hash = "#/company/" + encodeURIComponent(id);
+  }
+
+  function copyText(txt, btn) {
+    if (navigator.clipboard) navigator.clipboard.writeText(txt).catch(() => {});
+    if (btn) {
+      const old = btn.textContent;
+      btn.textContent = "已复制";
+      setTimeout(() => { btn.textContent = old; }, 1200);
+    }
+  }
+
+  function renderFeed() {
     const list = getFiltered();
-    document.getElementById("resultMeta").innerHTML =
-      `<span>当前显示 <strong>${list.length}</strong> / ${COMPANIES.length} 家公司</span>` +
-      `<span>点击文件链接可直接打开交易所官方 PDF / 项目页</span>`;
+    document.getElementById("countLabel").textContent = `${list.length} 家`;
 
     const empty = document.getElementById("emptyState");
-    const grid = document.getElementById("cardGrid");
+    const feed = document.getElementById("feedList");
     const wrap = document.getElementById("tableWrap");
 
     if (!list.length) {
       empty.classList.remove("hidden");
-      grid.classList.add("hidden");
+      feed.classList.add("hidden");
       wrap.classList.add("hidden");
       return;
     }
     empty.classList.add("hidden");
 
-    if (state.view === "card") {
-      grid.classList.remove("hidden");
+    if (state.view === "feed") {
+      feed.classList.remove("hidden");
       wrap.classList.add("hidden");
-      grid.innerHTML = list.map(c => {
-        const linksHtml = (c.links || []).map(l =>
-          `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)} ↗</a>`
-        ).join("");
-        const metaParts = [];
-        if (c.sponsor) metaParts.push(`保荐：${esc(c.sponsor)}`);
-        if (c.plan_raise) metaParts.push(`拟募资：${esc(c.plan_raise)}`);
-        const eventsHtml = (c.events || []).map(e =>
-          `<div class="timeline-item"><span class="timeline-date">${esc(e.date)}</span><span><strong>${esc(e.status)}</strong> · ${esc(e.detail)}</span></div>`
-        ).join("");
+      feed.innerHTML = list.map(c => {
+        const primaryUrl = (c.links && c.links[0]) ? c.links[0].url : "";
+        const isNew = c.latest_date === LATEST_DATE;
+        const byline = [c.sponsor ? `保荐：${c.sponsor}` : "", c.plan_raise ? `拟募资 ${c.plan_raise}` : ""].filter(Boolean).join(" × ");
+        const shareUrl = location.origin + location.pathname + "#/company/" + encodeURIComponent(c.id);
 
         return `
-        <article class="ipo-card">
-          <div class="ipo-card-head">
-            <h2 class="ipo-name">${esc(c.company)}</h2>
-            <span class="ipo-date">${esc(c.latest_date)}</span>
+        <article class="row">
+          <div class="rtop">
+            <div class="rmeta mono">
+              <span class="ex-name">${esc(c.exchange)} · ${esc(c.board)}</span>
+              <span class="lang-tag">${esc(c.status)}</span>
+              <span class="${isNew ? "rdate-new" : ""}">${esc(c.latest_date)}</span>
+            </div>
+            <div class="ractions mono">
+              ${primaryUrl ? `<a href="${esc(primaryUrl)}" target="_blank" rel="noopener" title="官方文件">↗</a>` : ""}
+              <button class="copy-btn" data-url="${esc(shareUrl)}" title="复制公司链接">⎘</button>
+            </div>
           </div>
-          <div class="ipo-badges">
-            <span class="badge ${exBadgeClass(c.exchange)}">${esc(c.exchange)} · ${esc(c.board)}</span>
-            <span class="badge ${stBadgeClass(c.status)}">${esc(c.status)}</span>
+          <h2 class="rt" data-cid="${esc(c.id)}">${esc(c.company)}</h2>
+          ${byline ? `<div class="rt-orig">${esc(byline)}</div>` : ""}
+          <div class="rdek-inline">
+            <span class="lead">${esc(c.business || "暂无业务摘要")}</span>
+            <span class="sep mono">—</span>
+            <span>${esc(c.financials || "暂无财务数据")}</span>
           </div>
-          ${metaParts.length ? `<div class="ipo-meta-line">${metaParts.join(" ｜ ")}</div>` : ""}
-          <div class="ipo-block"><div class="ipo-block-label">主营业务</div>${esc(c.business || "暂无")}</div>
-          <div class="ipo-block"><div class="ipo-block-label">基础财务</div>${esc(c.financials || "暂无")}</div>
-          <div class="timeline"><div class="ipo-block-label">审核时间线（${(c.events || []).length}）</div>${eventsHtml}</div>
-          <div class="ipo-links">${linksHtml}</div>
+          <div class="row-tags mono">
+            <span class="${exTagClass(c.exchange)}">${esc(c.exchange)}</span>
+            <span>·</span>
+            <span>${esc(c.board)}</span>
+            <span>·</span>
+            <span>${esc(c.status)}</span>
+            <span>·</span>
+            <span>节点 ${(c.events || []).length}</span>
+          </div>
         </article>`;
       }).join("");
     } else {
-      grid.classList.add("hidden");
+      feed.classList.add("hidden");
       wrap.classList.remove("hidden");
       document.getElementById("tableBody").innerHTML = list.map(c => {
-        const linksHtml = (c.links || []).map(l =>
-          `<div><a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)} ↗</a></div>`
-        ).join("");
-        const metaParts = [c.sponsor, c.plan_raise ? `拟募资 ${c.plan_raise}` : ""].filter(Boolean).join("<br>");
+        const primaryUrl = (c.links && c.links[0]) ? c.links[0].url : "";
+        const meta = [c.sponsor, c.plan_raise ? `拟募资 ${c.plan_raise}` : ""].filter(Boolean).join(" / ");
         return `
         <tr>
-          <td><strong>${esc(c.company)}</strong></td>
-          <td><span class="badge ${exBadgeClass(c.exchange)}">${esc(c.exchange)} · ${esc(c.board)}</span></td>
-          <td><span class="badge ${stBadgeClass(c.status)}">${esc(c.status)}</span></td>
-          <td style="white-space:nowrap;">${esc(c.latest_date)}</td>
-          <td>${metaParts || "-"}</td>
-          <td>
-            <div><strong>业务：</strong>${esc(c.business || "-")}</div>
-            <div style="margin-top:4px;color:var(--ink-muted);"><strong>财务：</strong>${esc(c.financials || "-")}</div>
-          </td>
-          <td style="white-space:nowrap;">${linksHtml}</td>
+          <td><span class="tlink" data-cid="${esc(c.id)}">${esc(c.company)}</span></td>
+          <td class="mono">${esc(c.exchange)}·${esc(c.board)}</td>
+          <td class="mono lang-tag">${esc(c.status)}</td>
+          <td class="mono" style="white-space:nowrap;">${esc(c.latest_date)}</td>
+          <td>${esc(meta || "-")}</td>
+          <td>${esc(c.business || "-")}</td>
+          <td class="mono">${primaryUrl ? `<a href="${esc(primaryUrl)}" target="_blank" rel="noopener">PDF/详情 ↗</a>` : "-"}</td>
         </tr>`;
       }).join("");
+    }
+  }
+
+  function renderDetail(id) {
+    const c = COMPANIES.find(x => x.id === id);
+    if (!c) {
+      location.hash = "";
+      return;
+    }
+    document.getElementById("feedView").classList.add("hidden");
+    document.getElementById("detailView").classList.remove("hidden");
+
+    const primaryUrl = (c.links && c.links[0]) ? c.links[0].url : "";
+    const shareUrl = location.href;
+    const byline = [c.sponsor ? `保荐机构：${c.sponsor}` : "", c.plan_raise ? `拟募资：${c.plan_raise}` : ""].filter(Boolean).join(" × ");
+
+    document.getElementById("detailRail").innerHTML = `
+      <div class="toc-title">SECTIONS</div>
+      <ol class="toc">
+        <li><a href="#sec-tldr" class="here">01 核心概览</a></li>
+        <li><a href="#sec-biz">02 主营业务</a></li>
+        <li><a href="#sec-fin">03 基础财务</a></li>
+        <li><a href="#sec-timeline">04 审核时间线</a></li>
+        <li><a href="#sec-docs">05 官方文件</a></li>
+      </ol>
+      <div class="railfoot">
+        <div class="toc-title">FILING DETAILS</div>
+        <dl class="railfoot-dl">
+          <dt>交易所</dt><dd>${esc(c.exchange)}</dd>
+          <dt>板块</dt><dd>${esc(c.board)}</dd>
+          <dt>状态</dt><dd>${esc(c.status)}</dd>
+          <dt>更新</dt><dd>${esc(c.latest_date)}</dd>
+          <dt>保荐</dt><dd>${esc(c.sponsor || "-")}</dd>
+          <dt>募资</dt><dd>${esc(c.plan_raise || "-")}</dd>
+          <dt>ID</dt><dd>${esc(c.id)}</dd>
+        </dl>
+      </div>
+    `;
+
+    const eventsHtml = (c.events || []).map(e =>
+      `<li><strong>${esc(e.date)} · ${esc(e.status)}</strong>：${esc(e.detail)}</li>`
+    ).join("");
+    const linksHtml = (c.links || []).map(l =>
+      `<li><a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)} ↗</a></li>`
+    ).join("");
+
+    document.getElementById("detailArticle").innerHTML = `
+      <div class="ephead">
+        <div class="crumbs mono">
+          <button class="back-btn" id="backToFeed">← 返回列表</button>
+          <span>·</span>
+          <span>${esc(c.exchange)} · ${esc(c.board)}</span>
+          <span>·</span>
+          <span class="lang-tag">${esc(c.status)}</span>
+          <span>·</span>
+          <span>${esc(c.latest_date)}</span>
+        </div>
+        <h1 class="ept">${esc(c.company)}</h1>
+        ${byline ? `<div class="ept-orig">${esc(byline)}</div>` : ""}
+        <div class="videmb-bar mono">
+          <div>${primaryUrl ? `<a href="${esc(primaryUrl)}" target="_blank" rel="noopener">▸ 打开官方招股书 / 详情页 ↗</a>` : "<span>暂无直链</span>"}</div>
+          <div><button class="view-link" id="copyDetailUrl">[ 复制本页链接 _ ]</button></div>
+        </div>
+      </div>
+
+      <section id="sec-tldr" class="tldr">
+        <div class="tldr-label mono">TL;DR · 核心摘要</div>
+        <ul>
+          <li><strong>当前节点</strong>：${esc(c.latest_date)} 更新为「${esc(c.status)}」${c.plan_raise ? `，拟募资 ${esc(c.plan_raise)}` : ""}。</li>
+          <li><strong>主营业务</strong>：${esc(c.business || "暂无")}</li>
+          <li><strong>财务表现</strong>：${esc(c.financials || "暂无")}</li>
+        </ul>
+      </section>
+
+      <div class="digest">
+        <h3 id="sec-biz">01 · 主营业务与行业定位</h3>
+        <p>${esc(c.business || "暂无主营业务披露。")}</p>
+
+        <h3 id="sec-fin">02 · 基础财务数据</h3>
+        <p>${esc(c.financials || "暂无财务数据披露。")}</p>
+
+        <h3 id="sec-timeline">03 · 审核节点时间线（${(c.events || []).length} 条）</h3>
+        <ul>${eventsHtml || "<li>暂无历史节点记录</li>"}</ul>
+
+        <h3 id="sec-docs">04 · 官方披露文件</h3>
+        <ul>${linksHtml || "<li>暂无文件链接</li>"}</ul>
+      </div>
+    `;
+
+    document.getElementById("backToFeed").addEventListener("click", () => {
+      location.hash = "";
+    });
+    document.getElementById("copyDetailUrl").addEventListener("click", e => {
+      copyText(shareUrl, e.target);
+    });
+    window.scrollTo({ top: 0, behavior: "instant" });
+  }
+
+  function route() {
+    const h = location.hash || "";
+    if (h.startsWith("#/company/")) {
+      const id = decodeURIComponent(h.slice("#/company/".length));
+      renderDetail(id);
+    } else {
+      document.getElementById("detailView").classList.add("hidden");
+      document.getElementById("feedView").classList.remove("hidden");
     }
   }
 
   function exportCsv() {
     const list = getFiltered();
     const headers = ["公司名称", "交易所", "板块", "最新状态", "更新日期", "保荐机构", "拟募资", "主营业务", "基础财务", "官方链接"];
-    const csvCell = v => '"' + String(v || "").replace(/"/g, '""') + '"';
-    const rows = [headers.map(csvCell).join(",")];
+    const cell = v => '"' + String(v || "").replace(/"/g, '""') + '"';
+    const rows = [headers.map(cell).join(",")];
     list.forEach(c => {
       const urls = (c.links || []).map(l => l.url).join(" | ");
-      rows.push([
-        c.company, c.exchange, c.board, c.status, c.latest_date,
-        c.sponsor, c.plan_raise, c.business, c.financials, urls
-      ].map(csvCell).join(","));
+      rows.push([c.company, c.exchange, c.board, c.status, c.latest_date, c.sponsor, c.plan_raise, c.business, c.financials, urls].map(cell).join(","));
     });
     const blob = new Blob(["\uFEFF" + rows.join("\n")], { type: "text/csv;charset=utf-8;" });
     const a = document.createElement("a");
@@ -592,43 +1005,76 @@
     a.click();
   }
 
-  document.getElementById("exchangeFilters").addEventListener("click", e => {
+  // Event bindings
+  document.getElementById("brandHome").addEventListener("click", () => { location.hash = ""; });
+  document.getElementById("navFeed").addEventListener("click", () => { location.hash = ""; });
+
+  document.getElementById("themeToggle").addEventListener("click", () => {
+    const cur = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+    document.documentElement.setAttribute("data-theme", cur);
+    try { localStorage.setItem("ipo_club_theme", cur); } catch (e) {}
+  });
+  document.getElementById("sizeToggle").addEventListener("click", () => {
+    const cur = document.documentElement.getAttribute("data-size") === "lg" ? "" : "lg";
+    if (cur) document.documentElement.setAttribute("data-size", "lg");
+    else document.documentElement.removeAttribute("data-size");
+  });
+
+  document.getElementById("exchangeTabs").addEventListener("click", e => {
     const btn = e.target.closest("button[data-ex]");
     if (!btn) return;
     state.exchange = btn.dataset.ex;
-    renderFilterPills();
-    renderResults();
+    renderFilterControls();
+    renderFeed();
   });
-
-  document.getElementById("statusFilters").addEventListener("click", e => {
-    const btn = e.target.closest("button[data-st]");
-    if (!btn) return;
-    state.status = btn.dataset.st;
-    renderFilterPills();
-    renderResults();
+  document.getElementById("statusSelect").addEventListener("change", e => {
+    state.status = e.target.value;
+    renderFeed();
   });
-
-  document.getElementById("searchInput").addEventListener("input", e => {
-    state.query = e.target.value;
-    renderResults();
-  });
-
   document.getElementById("sortSelect").addEventListener("change", e => {
     state.sort = e.target.value;
-    renderResults();
+    renderFeed();
   });
-
+  document.getElementById("searchInput").addEventListener("input", e => {
+    state.query = e.target.value;
+    renderFeed();
+  });
   document.getElementById("viewToggle").addEventListener("click", () => {
-    state.view = state.view === "card" ? "table" : "card";
-    document.getElementById("viewToggle").textContent = state.view === "card" ? "切换表格视图" : "切换卡片视图";
-    renderResults();
+    state.view = state.view === "feed" ? "table" : "feed";
+    document.getElementById("viewToggle").textContent = state.view === "feed" ? "[ 表格视图 ]" : "[ 列表视图 ]";
+    renderFeed();
   });
-
+  document.getElementById("dateFilterList").addEventListener("click", e => {
+    const item = e.target.closest("[data-date]");
+    if (!item) return;
+    state.dateFilter = item.dataset.date;
+    renderRails();
+    renderFeed();
+  });
+  document.getElementById("feedList").addEventListener("click", e => {
+    const rt = e.target.closest(".rt[data-cid]");
+    if (rt) { openCompany(rt.dataset.cid); return; }
+    const cp = e.target.closest(".copy-btn[data-url]");
+    if (cp) { copyText(cp.dataset.url, cp); }
+  });
+  document.getElementById("tableBody").addEventListener("click", e => {
+    const tl = e.target.closest(".tlink[data-cid]");
+    if (tl) openCompany(tl.dataset.cid);
+  });
   document.getElementById("exportCsv").addEventListener("click", exportCsv);
+  window.addEventListener("hashchange", route);
 
-  renderHeader();
-  renderFilterPills();
-  renderResults();
+  try {
+    const savedTheme = localStorage.getItem("ipo_club_theme");
+    if (savedTheme === "dark" || savedTheme === "light") {
+      document.documentElement.setAttribute("data-theme", savedTheme);
+    }
+  } catch (e) {}
+
+  renderRails();
+  renderFilterControls();
+  renderFeed();
+  route();
 })();
 </script>
 </body>
