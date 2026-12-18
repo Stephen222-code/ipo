@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 17:18:08",
+  "updated_at": "2026-12-18 17:35:54",
   "snapshot_date": "2026-12-18",
   "snapshot": [
     "港交所主板：AP 304 家 / PHIP 17 家（数据截至 2026-12-18）；港交所 GEM：AP 10 家 / PHIP 0 家（数据截至 2026-11-10）。",
@@ -4304,6 +4304,4584 @@
           "url": "https://listing.sse.com.cn/projectdynamic/ipo/detail/index.html?auditId=2185"
         }
       ]
+    },
+    {
+      "id": "hkex:108381",
+      "company": "瑤芯微（上海）電子科技股份有限公司",
+      "exchange": "港交所",
+      "board": "主板",
+      "rule": "主板",
+      "status": "聆讯后 PHIP",
+      "latest_date": "2026-12-07",
+      "sponsor": "瑞银",
+      "plan_raise": "",
+      "business": "We are a provider of power devices and audio ICs in China, and have established an integrated business structure covering design, production process development and sales, spanning across various end markets. Leveraging which, we focus on providing automotive,",
+      "financials": "见 人民币千元 综合损益表",
+      "links": [
+        {
+          "label": "港交所 PHIP 中文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108381/documents/sehk26120701667_c.pdf"
+        },
+        {
+          "label": "港交所 PHIP 英文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108381/documents/sehk26120701668.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-12-07",
+          "status": "聆讯后 PHIP",
+          "detail": "来源于历史飞书日报追踪并核对港交所官方索引（AP: 2026-03-31，PHIP: 2026-12-07）",
+          "report_date": "2026-12-07",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108381/documents/sehk26120701667_c.pdf"
+        }
+      ],
+      "tldr": "聆讯后 PHIP（最新日期 2026-12-07）；保荐：瑞银；We are a provider of power devices and audio ICs in China, and have established an integrated business structure covering design, production process development and sales, spanning across various end markets. Leveraging which, we focus on providing automotive,",
+      "chapters": {
+        "deal": {
+          "sponsors": "瑞银",
+          "offering": "当前处于聆讯后 PHIP阶段（递表 AP：2026-03-31，聆讯后 PHIP：2026-12-07）。",
+          "use_of_proceeds": "待进入招股阶段后公布最终募资额及具体分配比例。",
+          "ap_date": "2026-03-31",
+          "phip_date": "2026-12-07",
+          "offer_period": "",
+          "listing_date": "",
+          "stock_code": ""
+        },
+        "business": {
+          "summary": "We are a provider of power devices and audio ICs in China, and have established an integrated business structure covering design, production process development and sales, spanning across various end markets. Leveraging which, we focus on providing automotive,",
+          "terms": [],
+          "tables": [],
+          "explanations": []
+        },
+        "financials": {
+          "tables": [
+            {
+              "title": "综合损益表摘要",
+              "unit": "人民币千元",
+              "columns": [
+                "期间",
+                "营业收入",
+                "毛利",
+                "毛利率",
+                "研发开支",
+                "净利润",
+                "经调整净利"
+              ],
+              "rows": [
+                [
+                  "2023年",
+                  "432,734",
+                  "36,778",
+                  "8.5%",
+                  "(68,475)",
+                  "(151,364)",
+                  "—"
+                ],
+                [
+                  "2024年",
+                  "383,166",
+                  "12,850",
+                  "3.4%",
+                  "(59,175)",
+                  "(183,914)",
+                  "—"
+                ],
+                [
+                  "2025年",
+                  "541,473",
+                  "14,271",
+                  "2.6%",
+                  "(72,121)",
+                  "(206,885)",
+                  "—"
+                ],
+                [
+                  "2025H1",
+                  "237,107",
+                  "419",
+                  "0.2%",
+                  "(29,013)",
+                  "(99,497)",
+                  "—"
+                ],
+                [
+                  "2026H1",
+                  "376,886",
+                  "48,977",
+                  "13.0%",
+                  "(34,186)",
+                  "(48,246)",
+                  "—"
+                ]
+              ]
+            }
+          ],
+          "explanations": []
+        },
+        "shareholders_valuation": {
+          "controlling_shareholder": "见官方文件「历史、发展及公司架构」章节",
+          "key_investors": "见官方文件「首次公开发售前投资」章节",
+          "offering_price": "尚未进入招股定价",
+          "history_milestones": [],
+          "financing_rounds": []
+        }
+      }
+    },
+    {
+      "id": "hkex:108376",
+      "company": "合肥優艾智合機器人股份有限公司",
+      "exchange": "港交所",
+      "board": "主板",
+      "rule": "18C",
+      "status": "聆讯后 PHIP",
+      "latest_date": "2026-11-29",
+      "sponsor": "瑞银",
+      "plan_raise": "",
+      "business": "We are a mobile manipulation robotic solution provider. We develop and sell mobile manipulation robots and related software, primarily serving customers in the industrial intralogistics and inspection and maintenance scenarios.",
+      "financials": "官方文件已归档（点击查看 PDF 详情）",
+      "links": [
+        {
+          "label": "港交所 PHIP 中文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108376/documents/sehk26112900027_c.pdf"
+        },
+        {
+          "label": "港交所 PHIP 英文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108376/documents/sehk26112900028.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-11-29",
+          "status": "聆讯后 PHIP",
+          "detail": "来源于历史飞书日报追踪并核对港交所官方索引（AP: 2026-03-31，PHIP: 2026-11-29）",
+          "report_date": "2026-11-29",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108376/documents/sehk26112900027_c.pdf"
+        }
+      ],
+      "tldr": "聆讯后 PHIP（最新日期 2026-11-29）；We are a mobile manipulation robotic solution provider. We develop and sell mobile manipulation robots and related software, primarily serving customers in the industrial intralogistics and inspection and maintenance scenarios.",
+      "chapters": {
+        "deal": {
+          "sponsors": "瑞银",
+          "offering": "当前处于聆讯后 PHIP阶段（递表 AP：2026-03-31，聆讯后 PHIP：2026-11-29）。",
+          "use_of_proceeds": "待进入招股阶段后公布最终募资额及具体分配比例。",
+          "ap_date": "2026-03-31",
+          "phip_date": "2026-11-29",
+          "offer_period": "",
+          "listing_date": "",
+          "stock_code": ""
+        },
+        "business": {
+          "summary": "We are a mobile manipulation robotic solution provider. We develop and sell mobile manipulation robots and related software, primarily serving customers in the industrial intralogistics and inspection and maintenance scenarios.",
+          "terms": [],
+          "tables": [],
+          "explanations": []
+        },
+        "financials": {
+          "tables": [],
+          "explanations": []
+        },
+        "shareholders_valuation": {
+          "controlling_shareholder": "见官方文件「历史、发展及公司架构」章节",
+          "key_investors": "见官方文件「首次公开发售前投资」章节",
+          "offering_price": "尚未进入招股定价",
+          "history_milestones": [],
+          "financing_rounds": []
+        }
+      }
+    },
+    {
+      "id": "hkex:108262",
+      "company": "上海哥瑞利軟件股份有限公司",
+      "exchange": "港交所",
+      "board": "主板",
+      "rule": "18C",
+      "status": "聆讯后 PHIP",
+      "latest_date": "2026-11-19",
+      "sponsor": "瑞银、国泰君安国际、民银资本",
+      "plan_raise": "",
+      "business": "We are a provider of intelligent manufacturing software solutions (“IMSS”) in the pan- semiconductor industry in China. According to the Frost & Sullivan Report, we ranked the third in China’s pan-semiconductor IMSS market in 2025, in terms of revenue generate",
+      "financials": "见 人民币千元 综合损益表",
+      "links": [
+        {
+          "label": "港交所 PHIP 中文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108262/documents/sehk26062301713_c.pdf"
+        },
+        {
+          "label": "港交所 PHIP 英文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108262/documents/sehk26062301714.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-11-19",
+          "status": "聆讯后 PHIP",
+          "detail": "来源于历史飞书日报追踪并核对港交所官方索引（AP: 2026-03-02，PHIP: 2026-06-23）",
+          "report_date": "2026-11-19",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108262/documents/sehk26062301713_c.pdf"
+        }
+      ],
+      "tldr": "聆讯后 PHIP（最新日期 2026-11-19）；We are a provider of intelligent manufacturing software solutions (“IMSS”) in the pan- semiconductor industry in China. According to the Frost & Sullivan Report, we ranked the third in China’s pan-semiconductor IMSS market in 2025, in terms of revenue generate",
+      "chapters": {
+        "deal": {
+          "sponsors": "瑞银、国泰君安国际、民银资本",
+          "offering": "当前处于聆讯后 PHIP阶段（递表 AP：2026-03-02，聆讯后 PHIP：2026-06-23）。",
+          "use_of_proceeds": "待进入招股阶段后公布最终募资额及具体分配比例。",
+          "ap_date": "2026-03-02",
+          "phip_date": "2026-06-23",
+          "offer_period": "",
+          "listing_date": "",
+          "stock_code": ""
+        },
+        "business": {
+          "summary": "We are a provider of intelligent manufacturing software solutions (“IMSS”) in the pan- semiconductor industry in China. According to the Frost & Sullivan Report, we ranked the third in China’s pan-semiconductor IMSS market in 2025, in terms of revenue generate",
+          "terms": [],
+          "tables": [],
+          "explanations": []
+        },
+        "financials": {
+          "tables": [
+            {
+              "title": "综合损益表摘要",
+              "unit": "人民币千元",
+              "columns": [
+                "期间",
+                "营业收入",
+                "毛利",
+                "毛利率",
+                "研发开支",
+                "净利润",
+                "经调整净利"
+              ],
+              "rows": [
+                [
+                  "2023年",
+                  "1118165,494",
+                  "11185,704",
+                  "1.0%",
+                  "(66,420)",
+                  "(127,191)",
+                  "—"
+                ],
+                [
+                  "2024年",
+                  "248,891",
+                  "32,750",
+                  "13.2%",
+                  "(59,020)",
+                  "(103,123)",
+                  "—"
+                ],
+                [
+                  "2025年",
+                  "300,341",
+                  "42,640",
+                  "14.2%",
+                  "(66,249)",
+                  "(104,438)",
+                  "—"
+                ]
+              ]
+            }
+          ],
+          "explanations": []
+        },
+        "shareholders_valuation": {
+          "controlling_shareholder": "见官方文件「历史、发展及公司架构」章节",
+          "key_investors": "见官方文件「首次公开发售前投资」章节",
+          "offering_price": "尚未进入招股定价",
+          "history_milestones": [],
+          "financing_rounds": []
+        }
+      }
+    },
+    {
+      "id": "hkex:108706",
+      "company": "Joint Stock Company National Company Kazakhstan Temir Zholy",
+      "exchange": "港交所",
+      "board": "主板",
+      "rule": "主板",
+      "status": "聆讯后 PHIP",
+      "latest_date": "2026-11-11",
+      "sponsor": "",
+      "plan_raise": "",
+      "business": "The Group is Kazakhstan’s national transport and logistics operator. It provides a principal overland transport link connecting Kazakhstan’s production centres with China, Central Asia, Russia, the Caspian Sea region and Europe.",
+      "financials": "官方文件已归档（点击查看 PDF 详情）",
+      "links": [
+        {
+          "label": "港交所 PHIP 中文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108706/documents/sehk26111101191_c.pdf"
+        },
+        {
+          "label": "港交所 PHIP 英文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108706/documents/sehk26111101192.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-11-11",
+          "status": "聆讯后 PHIP",
+          "detail": "来源于历史飞书日报追踪并核对港交所官方索引（AP: 2026-06-30，PHIP: 2026-11-11）",
+          "report_date": "2026-11-11",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108706/documents/sehk26111101191_c.pdf"
+        }
+      ],
+      "tldr": "聆讯后 PHIP（最新日期 2026-11-11）；The Group is Kazakhstan’s national transport and logistics operator. It provides a principal overland transport link connecting Kazakhstan’s production centres with China, Central Asia, Russia, the Caspian Sea region and Europe.",
+      "chapters": {
+        "deal": {
+          "sponsors": "见官方披露文件封面",
+          "offering": "当前处于聆讯后 PHIP阶段（递表 AP：2026-06-30，聆讯后 PHIP：2026-11-11）。",
+          "use_of_proceeds": "待进入招股阶段后公布最终募资额及具体分配比例。",
+          "ap_date": "2026-06-30",
+          "phip_date": "2026-11-11",
+          "offer_period": "",
+          "listing_date": "",
+          "stock_code": ""
+        },
+        "business": {
+          "summary": "The Group is Kazakhstan’s national transport and logistics operator. It provides a principal overland transport link connecting Kazakhstan’s production centres with China, Central Asia, Russia, the Caspian Sea region and Europe.",
+          "terms": [],
+          "tables": [],
+          "explanations": []
+        },
+        "financials": {
+          "tables": [],
+          "explanations": []
+        },
+        "shareholders_valuation": {
+          "controlling_shareholder": "见官方文件「历史、发展及公司架构」章节",
+          "key_investors": "见官方文件「首次公开发售前投资」章节",
+          "offering_price": "尚未进入招股定价",
+          "history_milestones": [],
+          "financing_rounds": []
+        }
+      }
+    },
+    {
+      "id": "hkex:108622",
+      "company": "贛州和美藥業股份有限公司 - B",
+      "exchange": "港交所",
+      "board": "主板",
+      "rule": "18A",
+      "status": "聆讯后 PHIP",
+      "latest_date": "2026-10-20",
+      "sponsor": "瑞银、浦银国际",
+      "plan_raise": "",
+      "business": "Established in 2002, we are a biopharmaceutical company dedicated to the discovery and development of self-discovered and self-developed small-molecule drugs for autoimmune diseases and oncology. As of the Latest Practicable Date, we have one Core Product, Muf",
+      "financials": "官方文件已归档（点击查看 PDF 详情）",
+      "links": [
+        {
+          "label": "港交所 PHIP 中文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108622/documents/sehk26102001467_c.pdf"
+        },
+        {
+          "label": "港交所 PHIP 英文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108622/documents/sehk26102001468.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-10-20",
+          "status": "聆讯后 PHIP",
+          "detail": "来源于历史飞书日报追踪并核对港交所官方索引（AP: 2026-06-08，PHIP: 2026-10-20）",
+          "report_date": "2026-10-20",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108622/documents/sehk26102001467_c.pdf"
+        }
+      ],
+      "tldr": "聆讯后 PHIP（最新日期 2026-10-20）；Established in 2002, we are a biopharmaceutical company dedicated to the discovery and development of self-discovered and self-developed small-molecule drugs for autoimmune diseases and oncology. As of the Latest Practicable Date, we have one Core Product, Muf",
+      "chapters": {
+        "deal": {
+          "sponsors": "瑞银、浦银国际",
+          "offering": "当前处于聆讯后 PHIP阶段（递表 AP：2026-06-08，聆讯后 PHIP：2026-10-20）。",
+          "use_of_proceeds": "待进入招股阶段后公布最终募资额及具体分配比例。",
+          "ap_date": "2026-06-08",
+          "phip_date": "2026-10-20",
+          "offer_period": "",
+          "listing_date": "",
+          "stock_code": ""
+        },
+        "business": {
+          "summary": "Established in 2002, we are a biopharmaceutical company dedicated to the discovery and development of self-discovered and self-developed small-molecule drugs for autoimmune diseases and oncology. As of the Latest Practicable Date, we have one Core Product, Muf",
+          "terms": [],
+          "tables": [],
+          "explanations": []
+        },
+        "financials": {
+          "tables": [],
+          "explanations": []
+        },
+        "shareholders_valuation": {
+          "controlling_shareholder": "见官方文件「历史、发展及公司架构」章节",
+          "key_investors": "见官方文件「首次公开发售前投资」章节",
+          "offering_price": "尚未进入招股定价",
+          "history_milestones": [],
+          "financing_rounds": []
+        }
+      }
+    },
+    {
+      "id": "hkex:108473",
+      "company": "深圳創智芯聯科技股份有限公司",
+      "exchange": "港交所",
+      "board": "主板",
+      "rule": "主板",
+      "status": "聆讯后 PHIP",
+      "latest_date": "2026-10-19",
+      "sponsor": "瑞银、海通国际、建银国际",
+      "plan_raise": "",
+      "business": "We are a manufacturer of plating chemicals 1 and a provider of plating services in China, primarily serving customers in the semiconductor and printed circuit board (“ PCB”) industries. We are positioned in the upstream segment of the electronic packaging 2 in",
+      "financials": "见 人民币千元 综合损益表",
+      "links": [
+        {
+          "label": "港交所 PHIP 中文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108473/documents/sehk26101900081_c.pdf"
+        },
+        {
+          "label": "港交所 PHIP 英文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108473/documents/sehk26101900082.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-10-19",
+          "status": "聆讯后 PHIP",
+          "detail": "来源于历史飞书日报追踪并核对港交所官方索引（AP: 2026-04-28，PHIP: 2026-10-19）",
+          "report_date": "2026-10-19",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108473/documents/sehk26101900081_c.pdf"
+        }
+      ],
+      "tldr": "聆讯后 PHIP（最新日期 2026-10-19）；We are a manufacturer of plating chemicals 1 and a provider of plating services in China, primarily serving customers in the semiconductor and printed circuit board (“ PCB”) industries. We are positioned in the upstream segment of the electronic packaging 2 in",
+      "chapters": {
+        "deal": {
+          "sponsors": "瑞银、海通国际、建银国际",
+          "offering": "当前处于聆讯后 PHIP阶段（递表 AP：2026-04-28，聆讯后 PHIP：2026-10-19）。",
+          "use_of_proceeds": "待进入招股阶段后公布最终募资额及具体分配比例。",
+          "ap_date": "2026-04-28",
+          "phip_date": "2026-10-19",
+          "offer_period": "",
+          "listing_date": "",
+          "stock_code": ""
+        },
+        "business": {
+          "summary": "We are a manufacturer of plating chemicals 1 and a provider of plating services in China, primarily serving customers in the semiconductor and printed circuit board (“ PCB”) industries. We are positioned in the upstream segment of the electronic packaging 2 in",
+          "terms": [],
+          "tables": [],
+          "explanations": []
+        },
+        "financials": {
+          "tables": [
+            {
+              "title": "综合损益表摘要",
+              "unit": "人民币千元",
+              "columns": [
+                "期间",
+                "营业收入",
+                "毛利",
+                "毛利率",
+                "研发开支",
+                "净利润",
+                "经调整净利"
+              ],
+              "rows": [
+                [
+                  "2023年",
+                  "1118311,651",
+                  "1118109,974",
+                  "100.0%",
+                  "—",
+                  "111819,421",
+                  "—"
+                ],
+                [
+                  "2024年",
+                  "409,924",
+                  "175,255",
+                  "42.8%",
+                  "—",
+                  "52,706",
+                  "—"
+                ],
+                [
+                  "2025年",
+                  "635,850",
+                  "245,675",
+                  "38.6%",
+                  "—",
+                  "73,210",
+                  "—"
+                ],
+                [
+                  "2025H1",
+                  "164,168",
+                  "72,051",
+                  "43.9%",
+                  "—",
+                  "20,270",
+                  "—"
+                ],
+                [
+                  "2026H1",
+                  "301,020",
+                  "84,122",
+                  "27.9%",
+                  "—",
+                  "31,267",
+                  "—"
+                ]
+              ]
+            }
+          ],
+          "explanations": []
+        },
+        "shareholders_valuation": {
+          "controlling_shareholder": "见官方文件「历史、发展及公司架构」章节",
+          "key_investors": "见官方文件「首次公开发售前投资」章节",
+          "offering_price": "尚未进入招股定价",
+          "history_milestones": [],
+          "financing_rounds": []
+        }
+      }
+    },
+    {
+      "id": "hkex:108908",
+      "company": "北京九章雲極科技股份有限公司",
+      "exchange": "港交所",
+      "board": "主板",
+      "rule": "主板",
+      "status": "在审 AP",
+      "latest_date": "2026-10-12",
+      "sponsor": "瑞银",
+      "plan_raise": "",
+      "business": "We are a leading AI computing service provider in China, purpose-built to support compute- intensive AI workloads spanning large-scale model training and inference. We build, operate and monetize AI computing capacity.",
+      "financials": "见 人民币千元 综合损益表",
+      "links": [
+        {
+          "label": "港交所 AP 中文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108908/documents/sehk26092900993.pdf"
+        },
+        {
+          "label": "港交所 AP 英文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108908/documents/sehk26092900994.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-10-12",
+          "status": "在审 AP",
+          "detail": "来源于历史飞书日报追踪并核对港交所官方索引（AP: 2026-09-29，PHIP: -）",
+          "report_date": "2026-10-12",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108908/documents/sehk26092900993.pdf"
+        }
+      ],
+      "tldr": "在审 AP（最新日期 2026-10-12）；保荐：瑞银；We are a leading AI computing service provider in China, purpose-built to support compute- intensive AI workloads spanning large-scale model training and inference. We build, operate and monetize AI computing capacity.",
+      "chapters": {
+        "deal": {
+          "sponsors": "瑞银",
+          "offering": "当前处于在审 AP阶段（递表 AP：2026-09-29）。",
+          "use_of_proceeds": "待进入招股阶段后公布最终募资额及具体分配比例。",
+          "ap_date": "2026-09-29",
+          "phip_date": "",
+          "offer_period": "",
+          "listing_date": "",
+          "stock_code": ""
+        },
+        "business": {
+          "summary": "We are a leading AI computing service provider in China, purpose-built to support compute- intensive AI workloads spanning large-scale model training and inference. We build, operate and monetize AI computing capacity.",
+          "terms": [],
+          "tables": [],
+          "explanations": []
+        },
+        "financials": {
+          "tables": [
+            {
+              "title": "综合损益表摘要",
+              "unit": "人民币千元",
+              "columns": [
+                "期间",
+                "营业收入",
+                "毛利",
+                "毛利率",
+                "研发开支",
+                "净利润",
+                "经调整净利"
+              ],
+              "rows": [
+                [
+                  "2023年",
+                  "106,232",
+                  "43,151",
+                  "40.6%",
+                  "(111,551)",
+                  "(394,208)",
+                  "—"
+                ],
+                [
+                  "2024年",
+                  "395,505",
+                  "46,259",
+                  "11.7%",
+                  "(103,435)",
+                  "(458,410)",
+                  "—"
+                ],
+                [
+                  "2025年",
+                  "1,098,155",
+                  "191,375",
+                  "17.4%",
+                  "(121,636)",
+                  "(335,597)",
+                  "—"
+                ],
+                [
+                  "2025H1",
+                  "306,417",
+                  "56,293",
+                  "18.4%",
+                  "(53,121)",
+                  "(238,173)",
+                  "—"
+                ],
+                [
+                  "2026H1",
+                  "588,383",
+                  "182,392",
+                  "31.0%",
+                  "(66,785)",
+                  "(1,094,878)",
+                  "—"
+                ]
+              ]
+            }
+          ],
+          "explanations": []
+        },
+        "shareholders_valuation": {
+          "controlling_shareholder": "见官方文件「历史、发展及公司架构」章节",
+          "key_investors": "Pre-[REDACTED] Investments.” AIC AGREEMENT AND OUR SINGLE LARGEST GROUP OF SHAREHOLDERS Dr. Fang and Mr. Shang entered into the AIC Agreement to ensure the continued stability of our Company’s control structure. Pursuant to the AIC Agreemen",
+          "offering_price": "尚未进入招股定价",
+          "history_milestones": [
+            "Pre-[REDACTED] Investments.” AIC AGREEMENT AND OUR SINGLE LARGEST GROUP OF SHAREHOLDERS Dr. Fang and Mr. Shang entered into the AIC Agreement to ensure the continued stability of our Company’s control structure. Pursuant to the AIC Agreemen"
+          ],
+          "financing_rounds": []
+        }
+      }
+    },
+    {
+      "id": "hkex:108906",
+      "company": "上海寅家電子科技股份有限公司",
+      "exchange": "港交所",
+      "board": "主板",
+      "rule": "主板",
+      "status": "在审 AP",
+      "latest_date": "2026-10-12",
+      "sponsor": "瑞银、国泰君安国际、招银国际",
+      "plan_raise": "",
+      "business": "Who We Are We are an intelligent solutions provider focusi ng on the R&D and sales of intelligent driving, intelligent cockpit and general ro botics solutions and products, leveraging our integrated and cross-domain technologies of visual perception, multi-sen",
+      "financials": "见 人民币千元 综合损益表",
+      "links": [
+        {
+          "label": "港交所 AP 中文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108906/documents/sehk26092700111.pdf"
+        },
+        {
+          "label": "港交所 AP 英文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108906/documents/sehk26092700112.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-10-12",
+          "status": "在审 AP",
+          "detail": "来源于历史飞书日报追踪并核对港交所官方索引（AP: 2026-09-27，PHIP: -）",
+          "report_date": "2026-10-12",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108906/documents/sehk26092700111.pdf"
+        }
+      ],
+      "tldr": "在审 AP（最新日期 2026-10-12）；Who We Are We are an intelligent solutions provider focusi ng on the R&D and sales of intelligent driving, intelligent cockpit and general ro botics solutions and products, leveraging our integrated and cross-domain technologies of visual perception, multi-sen",
+      "chapters": {
+        "deal": {
+          "sponsors": "瑞银、国泰君安国际、招银国际",
+          "offering": "当前处于在审 AP阶段（递表 AP：2026-09-27）。",
+          "use_of_proceeds": "待进入招股阶段后公布最终募资额及具体分配比例。",
+          "ap_date": "2026-09-27",
+          "phip_date": "",
+          "offer_period": "",
+          "listing_date": "",
+          "stock_code": ""
+        },
+        "business": {
+          "summary": "Who We Are We are an intelligent solutions provider focusi ng on the R&D and sales of intelligent driving, intelligent cockpit and general ro botics solutions and products, leveraging our integrated and cross-domain technologies of visual perception, multi-sen",
+          "terms": [],
+          "tables": [],
+          "explanations": []
+        },
+        "financials": {
+          "tables": [
+            {
+              "title": "综合损益表摘要",
+              "unit": "人民币千元",
+              "columns": [
+                "期间",
+                "营业收入",
+                "毛利",
+                "毛利率",
+                "研发开支",
+                "净利润",
+                "经调整净利"
+              ],
+              "rows": [
+                [
+                  "2023年",
+                  "110,633",
+                  "22,432",
+                  "20.3%",
+                  "—",
+                  "(46,760)",
+                  "—"
+                ],
+                [
+                  "2024年",
+                  "229,224",
+                  "22,839",
+                  "10.0%",
+                  "—",
+                  "(107,585)",
+                  "—"
+                ],
+                [
+                  "2025年",
+                  "480,638",
+                  "59,264",
+                  "12.3%",
+                  "—",
+                  "(95,758)",
+                  "—"
+                ],
+                [
+                  "2025H1",
+                  "127,346",
+                  "25,221",
+                  "19.8%",
+                  "—",
+                  "(47,734)",
+                  "—"
+                ],
+                [
+                  "2026H1",
+                  "336,264",
+                  "59,989",
+                  "17.8%",
+                  "—",
+                  "(35,086)",
+                  "—"
+                ]
+              ]
+            }
+          ],
+          "explanations": []
+        },
+        "shareholders_valuation": {
+          "controlling_shareholder": "见官方文件「历史、发展及公司架构」章节",
+          "key_investors": "见官方文件「首次公开发售前投资」章节",
+          "offering_price": "尚未进入招股定价",
+          "history_milestones": [],
+          "financing_rounds": []
+        }
+      }
+    },
+    {
+      "id": "hkex:108373",
+      "company": "江苏瘦西湖文化旅游股份有限公司",
+      "exchange": "港交所",
+      "board": "主板",
+      "rule": "主板",
+      "status": "聆讯后 PHIP",
+      "latest_date": "2026-10-07",
+      "sponsor": "瑞银",
+      "plan_raise": "",
+      "business": "We are a state-owned water-based tourism service provider headquartered in Yangzhou, Jiangsu Province with three principal business segments: (i) provision of water sightseeing boat service including value-added ‘‘Boat+ ’’ services and chartered boat services ",
+      "financials": "官方文件已归档（点击查看 PDF 详情）",
+      "links": [
+        {
+          "label": "港交所 PHIP 中文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108373/documents/sehk26100700089.pdf"
+        },
+        {
+          "label": "港交所 PHIP 英文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108373/documents/sehk26100700090.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-10-07",
+          "status": "聆讯后 PHIP",
+          "detail": "来源于历史飞书日报追踪并核对港交所官方索引（AP: 2026-03-30，PHIP: 2026-10-07）",
+          "report_date": "2026-10-07",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108373/documents/sehk26100700089.pdf"
+        }
+      ],
+      "tldr": "聆讯后 PHIP（最新日期 2026-10-07）；We are a state-owned water-based tourism service provider headquartered in Yangzhou, Jiangsu Province with three principal business segments: (i) provision of water sightseeing boat service including value-added ‘‘Boat+ ’’ services and chartered boat services ",
+      "chapters": {
+        "deal": {
+          "sponsors": "瑞银",
+          "offering": "当前处于聆讯后 PHIP阶段（递表 AP：2026-03-30，聆讯后 PHIP：2026-10-07）。",
+          "use_of_proceeds": "待进入招股阶段后公布最终募资额及具体分配比例。",
+          "ap_date": "2026-03-30",
+          "phip_date": "2026-10-07",
+          "offer_period": "",
+          "listing_date": "",
+          "stock_code": ""
+        },
+        "business": {
+          "summary": "We are a state-owned water-based tourism service provider headquartered in Yangzhou, Jiangsu Province with three principal business segments: (i) provision of water sightseeing boat service including value-added ‘‘Boat+ ’’ services and chartered boat services ",
+          "terms": [],
+          "tables": [],
+          "explanations": []
+        },
+        "financials": {
+          "tables": [],
+          "explanations": []
+        },
+        "shareholders_valuation": {
+          "controlling_shareholder": "见官方文件「历史、发展及公司架构」章节",
+          "key_investors": "见官方文件「首次公开发售前投资」章节",
+          "offering_price": "尚未进入招股定价",
+          "history_milestones": [],
+          "financing_rounds": []
+        }
+      }
+    },
+    {
+      "id": "hkex:108340",
+      "company": "廣州天賜高新材料股份有限公司",
+      "exchange": "港交所",
+      "board": "主板",
+      "rule": "主板",
+      "status": "聆讯后 PHIP",
+      "latest_date": "2026-10-05",
+      "sponsor": "中信证券、广发证券（香港）、摩根大通、瑞银",
+      "plan_raise": "",
+      "business": "We are a global leading material company specialized in new energy materials and advanced materials driven by innovative technology. We primarily engage in providing comprehensive lithium-ion battery materials as well as daily chemicals and specialty chemicals",
+      "financials": "见 人民币百万元 综合损益表",
+      "links": [
+        {
+          "label": "港交所 PHIP 中文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108340/documents/sehk26100500007_c.pdf"
+        },
+        {
+          "label": "港交所 PHIP 英文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108340/documents/sehk26100500008.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-10-05",
+          "status": "聆讯后 PHIP",
+          "detail": "来源于历史飞书日报追踪并核对港交所官方索引（AP: 2026-03-27，PHIP: 2026-10-05）",
+          "report_date": "2026-10-05",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108340/documents/sehk26100500007_c.pdf"
+        }
+      ],
+      "tldr": "聆讯后 PHIP（最新日期 2026-10-05）；We are a global leading material company specialized in new energy materials and advanced materials driven by innovative technology. We primarily engage in providing comprehensive lithium-ion battery materials as well as daily chemicals and specialty chemicals",
+      "chapters": {
+        "deal": {
+          "sponsors": "中信证券、广发证券（香港）、摩根大通、瑞银",
+          "offering": "当前处于聆讯后 PHIP阶段（递表 AP：2026-03-27，聆讯后 PHIP：2026-10-05）。",
+          "use_of_proceeds": "待进入招股阶段后公布最终募资额及具体分配比例。",
+          "ap_date": "2026-03-27",
+          "phip_date": "2026-10-05",
+          "offer_period": "",
+          "listing_date": "",
+          "stock_code": ""
+        },
+        "business": {
+          "summary": "We are a global leading material company specialized in new energy materials and advanced materials driven by innovative technology. We primarily engage in providing comprehensive lithium-ion battery materials as well as daily chemicals and specialty chemicals",
+          "terms": [],
+          "tables": [],
+          "explanations": []
+        },
+        "financials": {
+          "tables": [
+            {
+              "title": "综合损益表摘要",
+              "unit": "人民币百万元",
+              "columns": [
+                "期间",
+                "营业收入",
+                "毛利",
+                "毛利率",
+                "研发开支",
+                "净利润",
+                "经调整净利"
+              ],
+              "rows": [
+                [
+                  "2023年",
+                  "111815,404,640",
+                  "11183,993,041",
+                  "10.0%",
+                  "—",
+                  "11181,842,222",
+                  "—"
+                ],
+                [
+                  "2024年",
+                  "12,518,297",
+                  "2,364,161",
+                  "18.9%",
+                  "—",
+                  "478,433",
+                  "—"
+                ],
+                [
+                  "2025年",
+                  "16,649,893",
+                  "3,703,157",
+                  "22.2%",
+                  "—",
+                  "1,344,179",
+                  "—"
+                ],
+                [
+                  "2025H1",
+                  "7,028,730",
+                  "1,313,674",
+                  "18.7%",
+                  "—",
+                  "264,962",
+                  "—"
+                ],
+                [
+                  "2026H1",
+                  "14,709,501",
+                  "4,934,997",
+                  "33.5%",
+                  "—",
+                  "2,846,747",
+                  "—"
+                ]
+              ]
+            }
+          ],
+          "explanations": []
+        },
+        "shareholders_valuation": {
+          "controlling_shareholder": "见官方文件「历史、发展及公司架构」章节",
+          "key_investors": "见官方文件「首次公开发售前投资」章节",
+          "offering_price": "尚未进入招股定价",
+          "history_milestones": [],
+          "financing_rounds": []
+        }
+      }
+    },
+    {
+      "id": "hkex:108912",
+      "company": "基滙資本房地產私募債務開放式基金型公司",
+      "exchange": "港交所",
+      "board": "主板",
+      "rule": "主板",
+      "status": "在审 AP",
+      "latest_date": "2026-10-02",
+      "sponsor": "瑞银",
+      "plan_raise": "",
+      "business": "港交所主板拟上市公司（官方索引编号 108912）。",
+      "financials": "官方文件已归档（点击查看 PDF 详情）",
+      "links": [
+        {
+          "label": "港交所 AP 中文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108912/documents/sehk26100203577.pdf"
+        },
+        {
+          "label": "港交所 AP 英文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108912/documents/sehk26100203578.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-10-02",
+          "status": "在审 AP",
+          "detail": "来源于历史飞书日报追踪并核对港交所官方索引（AP: 2026-10-02，PHIP: -）",
+          "report_date": "2026-10-02",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108912/documents/sehk26100203577.pdf"
+        }
+      ],
+      "tldr": "在审 AP（最新日期 2026-10-02）；保荐：瑞银",
+      "chapters": {
+        "deal": {
+          "sponsors": "瑞银",
+          "offering": "当前处于在审 AP阶段（递表 AP：2026-10-02）。",
+          "use_of_proceeds": "待进入招股阶段后公布最终募资额及具体分配比例。",
+          "ap_date": "2026-10-02",
+          "phip_date": "",
+          "offer_period": "",
+          "listing_date": "",
+          "stock_code": ""
+        },
+        "business": {
+          "summary": "",
+          "terms": [],
+          "tables": [],
+          "explanations": []
+        },
+        "financials": {
+          "tables": [],
+          "explanations": []
+        },
+        "shareholders_valuation": {
+          "controlling_shareholder": "见官方文件「历史、发展及公司架构」章节",
+          "key_investors": "见官方文件「首次公开发售前投资」章节",
+          "offering_price": "尚未进入招股定价",
+          "history_milestones": [],
+          "financing_rounds": []
+        }
+      }
+    },
+    {
+      "id": "hkex:108910",
+      "company": "北京百普賽斯生物科技股份有限公司",
+      "exchange": "港交所",
+      "board": "主板",
+      "rule": "主板",
+      "status": "在审 AP",
+      "latest_date": "2026-09-30",
+      "sponsor": "瑞银",
+      "plan_raise": "",
+      "business": "We are principally engaged in the R&D, production and sales of recombinant proteins, antibodies and analytical assay kits. According to Frost & Sullivan, we are well-positioned in the biological reagents industry, especially in the recombinant protein segment.",
+      "financials": "官方文件已归档（点击查看 PDF 详情）",
+      "links": [
+        {
+          "label": "港交所 AP 中文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108910/documents/sehk26093002651_c.pdf"
+        },
+        {
+          "label": "港交所 AP 英文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108910/documents/sehk26093002652.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-09-30",
+          "status": "在审 AP",
+          "detail": "来源于历史飞书日报追踪并核对港交所官方索引（AP: 2026-09-30，PHIP: -）",
+          "report_date": "2026-09-30",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108910/documents/sehk26093002651_c.pdf"
+        }
+      ],
+      "tldr": "在审 AP（最新日期 2026-09-30）；保荐：瑞银；We are principally engaged in the R&D, production and sales of recombinant proteins, antibodies and analytical assay kits. According to Frost & Sullivan, we are well-positioned in the biological reagents industry, especially in the recombinant protein segment.",
+      "chapters": {
+        "deal": {
+          "sponsors": "瑞银",
+          "offering": "当前处于在审 AP阶段（递表 AP：2026-09-30）。",
+          "use_of_proceeds": "待进入招股阶段后公布最终募资额及具体分配比例。",
+          "ap_date": "2026-09-30",
+          "phip_date": "",
+          "offer_period": "",
+          "listing_date": "",
+          "stock_code": ""
+        },
+        "business": {
+          "summary": "We are principally engaged in the R&D, production and sales of recombinant proteins, antibodies and analytical assay kits. According to Frost & Sullivan, we are well-positioned in the biological reagents industry, especially in the recombinant protein segment.",
+          "terms": [],
+          "tables": [],
+          "explanations": []
+        },
+        "financials": {
+          "tables": [],
+          "explanations": []
+        },
+        "shareholders_valuation": {
+          "controlling_shareholder": "见官方文件「历史、发展及公司架构」章节",
+          "key_investors": "见官方文件「首次公开发售前投资」章节",
+          "offering_price": "尚未进入招股定价",
+          "history_milestones": [],
+          "financing_rounds": []
+        }
+      }
+    },
+    {
+      "id": "hkex:108909",
+      "company": "柳道實業控股有限公司",
+      "exchange": "港交所",
+      "board": "主板",
+      "rule": "主板",
+      "status": "在审 AP",
+      "latest_date": "2026-09-29",
+      "sponsor": "瑞银",
+      "plan_raise": "",
+      "business": "We are a global precision thermal management technology company and the world’s largest provider of HRS, in terms of revenue, accounting for approximately 12. 5% of the global HRS market in 2025, according to F&S.",
+      "financials": "见 美元百万元 综合损益表",
+      "links": [
+        {
+          "label": "港交所 AP 中文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108909/documents/sehk26092902077_c.pdf"
+        },
+        {
+          "label": "港交所 AP 英文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108909/documents/sehk26092902078.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-09-29",
+          "status": "在审 AP",
+          "detail": "来源于历史飞书日报追踪并核对港交所官方索引（AP: 2026-09-29，PHIP: -）",
+          "report_date": "2026-09-29",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108909/documents/sehk26092902077_c.pdf"
+        }
+      ],
+      "tldr": "在审 AP（最新日期 2026-09-29）；保荐：瑞银；We are a global precision thermal management technology company and the world’s largest provider of HRS, in terms of revenue, accounting for approximately 12. 5% of the global HRS market in 2025, according to F&S.",
+      "chapters": {
+        "deal": {
+          "sponsors": "瑞银",
+          "offering": "当前处于在审 AP阶段（递表 AP：2026-09-29）。",
+          "use_of_proceeds": "待进入招股阶段后公布最终募资额及具体分配比例。",
+          "ap_date": "2026-09-29",
+          "phip_date": "",
+          "offer_period": "",
+          "listing_date": "",
+          "stock_code": ""
+        },
+        "business": {
+          "summary": "We are a global precision thermal management technology company and the world’s largest provider of HRS, in terms of revenue, accounting for approximately 12. 5% of the global HRS market in 2025, according to F&S.",
+          "terms": [],
+          "tables": [],
+          "explanations": []
+        },
+        "financials": {
+          "tables": [
+            {
+              "title": "综合损益表摘要",
+              "unit": "美元百万元",
+              "columns": [
+                "期间",
+                "营业收入",
+                "毛利",
+                "毛利率",
+                "研发开支",
+                "净利润",
+                "经调整净利"
+              ],
+              "rows": [
+                [
+                  "2023年",
+                  "367,263",
+                  "198,589",
+                  "54.1%",
+                  "(11,051)",
+                  "82,177",
+                  "—"
+                ],
+                [
+                  "2024年",
+                  "373,008",
+                  "203,091",
+                  "54.4%",
+                  "(10,387)",
+                  "44,617",
+                  "—"
+                ],
+                [
+                  "2025年",
+                  "380,816",
+                  "207,152",
+                  "54.4%",
+                  "(11,532)",
+                  "(57,711)",
+                  "—"
+                ],
+                [
+                  "2025H1",
+                  "187,909",
+                  "101,490",
+                  "54.0%",
+                  "(5,462)",
+                  "36,108",
+                  "—"
+                ],
+                [
+                  "2026H1",
+                  "181,564",
+                  "100,425",
+                  "55.3%",
+                  "(5,683)",
+                  "33,358",
+                  "—"
+                ]
+              ]
+            }
+          ],
+          "explanations": []
+        },
+        "shareholders_valuation": {
+          "controlling_shareholder": "见官方文件「历史、发展及公司架构」章节",
+          "key_investors": "PRE-[REDACTED] INVESTMENTS Since the commencement of our business, our Company has undertaken one Pre- [REDACTED] Investment activity, namely, the share subscription and entry of Match Jersey in 2018. See “History, Development and Corporate",
+          "offering_price": "尚未进入招股定价",
+          "history_milestones": [
+            "PRE-[REDACTED] INVESTMENTS Since the commencement of our business, our Company has undertaken one Pre- [REDACTED] Investment activity, namely, the share subscription and entry of Match Jersey in 2018. See “History, Development and Corporate"
+          ],
+          "financing_rounds": []
+        }
+      }
+    },
+    {
+      "id": "hkex:108907",
+      "company": "山東力諾醫藥包裝股份有限公司",
+      "exchange": "港交所",
+      "board": "主板",
+      "rule": "主板",
+      "status": "在审 AP",
+      "latest_date": "2026-09-28",
+      "sponsor": "瑞银",
+      "plan_raise": "",
+      "business": "We are an established borosilicate technical glass provider in China. Borosilicate technical glass is characterized by outstanding chemical stability, a low coefficient of thermal expansion and favorable thermal shock resistance.",
+      "financials": "见 人民币千元 综合损益表",
+      "links": [
+        {
+          "label": "港交所 AP 中文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108907/documents/sehk26092800295_c.pdf"
+        },
+        {
+          "label": "港交所 AP 英文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108907/documents/sehk26092800296.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-09-28",
+          "status": "在审 AP",
+          "detail": "来源于历史飞书日报追踪并核对港交所官方索引（AP: 2026-09-28，PHIP: -）",
+          "report_date": "2026-09-28",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108907/documents/sehk26092800295_c.pdf"
+        }
+      ],
+      "tldr": "在审 AP（最新日期 2026-09-28）；We are an established borosilicate technical glass provider in China. Borosilicate technical glass is characterized by outstanding chemical stability, a low coefficient of thermal expansion and favorable thermal shock resistance.",
+      "chapters": {
+        "deal": {
+          "sponsors": "瑞银",
+          "offering": "当前处于在审 AP阶段（递表 AP：2026-09-28）。",
+          "use_of_proceeds": "待进入招股阶段后公布最终募资额及具体分配比例。",
+          "ap_date": "2026-09-28",
+          "phip_date": "",
+          "offer_period": "",
+          "listing_date": "",
+          "stock_code": ""
+        },
+        "business": {
+          "summary": "We are an established borosilicate technical glass provider in China. Borosilicate technical glass is characterized by outstanding chemical stability, a low coefficient of thermal expansion and favorable thermal shock resistance.",
+          "terms": [],
+          "tables": [],
+          "explanations": []
+        },
+        "financials": {
+          "tables": [
+            {
+              "title": "综合损益表摘要",
+              "unit": "人民币千元",
+              "columns": [
+                "期间",
+                "营业收入",
+                "毛利",
+                "毛利率",
+                "研发开支",
+                "净利润",
+                "经调整净利"
+              ],
+              "rows": [
+                [
+                  "2023年",
+                  "947,368",
+                  "20.1",
+                  "0.0%",
+                  "(30,132)",
+                  "65,918",
+                  "65,918"
+                ],
+                [
+                  "2024年",
+                  "1,080,842",
+                  "102,782",
+                  "9.5%",
+                  "(33,797)",
+                  "66,068",
+                  "66,068"
+                ],
+                [
+                  "2025年",
+                  "981,472",
+                  "20.6",
+                  "0.0%",
+                  "(34,366)",
+                  "39,660",
+                  "39,660"
+                ],
+                [
+                  "2025H1",
+                  "498,727",
+                  "144,133",
+                  "28.9%",
+                  "(16,031)",
+                  "40,967",
+                  "40,967"
+                ],
+                [
+                  "2026H1",
+                  "672,929",
+                  "21.4",
+                  "0.0%",
+                  "(19,435)",
+                  "31,157",
+                  "45,837"
+                ]
+              ]
+            }
+          ],
+          "explanations": []
+        },
+        "shareholders_valuation": {
+          "controlling_shareholder": "见官方文件「历史、发展及公司架构」章节",
+          "key_investors": "见官方文件「首次公开发售前投资」章节",
+          "offering_price": "尚未进入招股定价",
+          "history_milestones": [],
+          "financing_rounds": []
+        }
+      }
+    },
+    {
+      "id": "hkex:108258",
+      "company": "安徽希磁科技股份有限公司",
+      "exchange": "港交所",
+      "board": "主板",
+      "rule": "主板",
+      "status": "聆讯后 PHIP",
+      "latest_date": "2026-09-28",
+      "sponsor": "",
+      "plan_raise": "",
+      "business": "Who We Are We are an integrated device manufacturer (“ IDM”) company in the magnetic sensor industry. We maintain a broad magnetic sensing technology portfolio with vertical integration across the industry value chain, from chip design and wafer manufacturing ",
+      "financials": "见 人民币千元 综合损益表",
+      "links": [
+        {
+          "label": "港交所 PHIP 中文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108258/documents/sehk26092802069_c.pdf"
+        },
+        {
+          "label": "港交所 PHIP 英文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108258/documents/sehk26092802070.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-09-28",
+          "status": "聆讯后 PHIP",
+          "detail": "来源于历史飞书日报追踪并核对港交所官方索引（AP: 2026-02-27，PHIP: 2026-09-28）",
+          "report_date": "2026-09-28",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108258/documents/sehk26092802069_c.pdf"
+        }
+      ],
+      "tldr": "聆讯后 PHIP（最新日期 2026-09-28）；Who We Are We are an integrated device manufacturer (“ IDM”) company in the magnetic sensor industry. We maintain a broad magnetic sensing technology portfolio with vertical integration across the industry value chain, from chip design and wafer manufacturing ",
+      "chapters": {
+        "deal": {
+          "sponsors": "见官方披露文件封面",
+          "offering": "当前处于聆讯后 PHIP阶段（递表 AP：2026-02-27，聆讯后 PHIP：2026-09-28）。",
+          "use_of_proceeds": "待进入招股阶段后公布最终募资额及具体分配比例。",
+          "ap_date": "2026-02-27",
+          "phip_date": "2026-09-28",
+          "offer_period": "",
+          "listing_date": "",
+          "stock_code": ""
+        },
+        "business": {
+          "summary": "Who We Are We are an integrated device manufacturer (“ IDM”) company in the magnetic sensor industry. We maintain a broad magnetic sensing technology portfolio with vertical integration across the industry value chain, from chip design and wafer manufacturing ",
+          "terms": [],
+          "tables": [],
+          "explanations": []
+        },
+        "financials": {
+          "tables": [
+            {
+              "title": "综合损益表摘要",
+              "unit": "人民币千元",
+              "columns": [
+                "期间",
+                "营业收入",
+                "毛利",
+                "毛利率",
+                "研发开支",
+                "净利润",
+                "经调整净利"
+              ],
+              "rows": [
+                [
+                  "2023年",
+                  "703,414",
+                  "120,927",
+                  "17.2%",
+                  "(53,654)",
+                  "9,852",
+                  "—"
+                ],
+                [
+                  "2024年",
+                  "845,262",
+                  "198,951",
+                  "23.5%",
+                  "(56,951)",
+                  "52,584",
+                  "—"
+                ],
+                [
+                  "2025年",
+                  "352,415",
+                  "78,786",
+                  "22.4%",
+                  "(21,907)",
+                  "17,814",
+                  "—"
+                ],
+                [
+                  "2026H1",
+                  "418,684",
+                  "117,113",
+                  "28.0%",
+                  "(26,403)",
+                  "47,932",
+                  "—"
+                ]
+              ]
+            }
+          ],
+          "explanations": []
+        },
+        "shareholders_valuation": {
+          "controlling_shareholder": "见官方文件「历史、发展及公司架构」章节",
+          "key_investors": "见官方文件「首次公开发售前投资」章节",
+          "offering_price": "尚未进入招股定价",
+          "history_milestones": [],
+          "financing_rounds": []
+        }
+      }
+    },
+    {
+      "id": "hkex:108867",
+      "company": "廣東微電新能源股份有限公司",
+      "exchange": "港交所",
+      "board": "主板",
+      "rule": "主板",
+      "status": "在审 AP",
+      "latest_date": "2026-09-24",
+      "sponsor": "瑞银、国泰君安国际",
+      "plan_raise": "",
+      "business": "We are a leading provider of integrated, high-performance, safety-enhanced mini-size lithium-ion batteries, dedicated to tackling the core challenges in mini-size battery materials and battery design and addressing the limitations of other currently available ",
+      "financials": "见 人民币千元 综合损益表",
+      "links": [
+        {
+          "label": "港交所 AP 中文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108867/documents/sehk26091001725_c.pdf"
+        },
+        {
+          "label": "港交所 AP 英文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108867/documents/sehk26091001726.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-09-24",
+          "status": "在审 AP",
+          "detail": "来源于历史飞书日报追踪并核对港交所官方索引（AP: 2026-09-10，PHIP: -）",
+          "report_date": "2026-09-24",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108867/documents/sehk26091001725_c.pdf"
+        }
+      ],
+      "tldr": "在审 AP（最新日期 2026-09-24）；We are a leading provider of integrated, high-performance, safety-enhanced mini-size lithium-ion batteries, dedicated to tackling the core challenges in mini-size battery materials and battery design and addressing the limitations of other currently available ",
+      "chapters": {
+        "deal": {
+          "sponsors": "瑞银、国泰君安国际",
+          "offering": "当前处于在审 AP阶段（递表 AP：2026-09-10）。",
+          "use_of_proceeds": "待进入招股阶段后公布最终募资额及具体分配比例。",
+          "ap_date": "2026-09-10",
+          "phip_date": "",
+          "offer_period": "",
+          "listing_date": "",
+          "stock_code": ""
+        },
+        "business": {
+          "summary": "We are a leading provider of integrated, high-performance, safety-enhanced mini-size lithium-ion batteries, dedicated to tackling the core challenges in mini-size battery materials and battery design and addressing the limitations of other currently available ",
+          "terms": [],
+          "tables": [],
+          "explanations": []
+        },
+        "financials": {
+          "tables": [
+            {
+              "title": "综合损益表摘要",
+              "unit": "人民币千元",
+              "columns": [
+                "期间",
+                "营业收入",
+                "毛利",
+                "毛利率",
+                "研发开支",
+                "净利润",
+                "经调整净利"
+              ],
+              "rows": [
+                [
+                  "2023年",
+                  "351,162",
+                  "101,754",
+                  "29.0%",
+                  "—",
+                  "6,795",
+                  "—"
+                ],
+                [
+                  "2024年",
+                  "532,859",
+                  "186,253",
+                  "35.0%",
+                  "—",
+                  "58,096",
+                  "—"
+                ],
+                [
+                  "2025年",
+                  "565,349",
+                  "181,165",
+                  "32.0%",
+                  "—",
+                  "31,456",
+                  "—"
+                ],
+                [
+                  "2025H1",
+                  "285,852",
+                  "93,578",
+                  "32.7%",
+                  "—",
+                  "23,493",
+                  "—"
+                ],
+                [
+                  "2026H1",
+                  "337,163",
+                  "110,356",
+                  "32.7%",
+                  "—",
+                  "26,345",
+                  "—"
+                ]
+              ]
+            }
+          ],
+          "explanations": []
+        },
+        "shareholders_valuation": {
+          "controlling_shareholder": "见官方文件「历史、发展及公司架构」章节",
+          "key_investors": "见官方文件「首次公开发售前投资」章节",
+          "offering_price": "尚未进入招股定价",
+          "history_milestones": [],
+          "financing_rounds": []
+        }
+      }
+    },
+    {
+      "id": "hkex:108890",
+      "company": "奧比中光科技集團股份有限公司 - W",
+      "exchange": "港交所",
+      "board": "主板",
+      "rule": "主板",
+      "status": "在审 AP",
+      "latest_date": "2026-09-24",
+      "sponsor": "",
+      "plan_raise": "",
+      "business": "港交所主板拟上市公司（官方索引编号 108890）。",
+      "financials": "官方文件已归档（点击查看 PDF 详情）",
+      "links": [
+        {
+          "label": "港交所 AP 中文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108890/documents/sehk26092401220.pdf"
+        },
+        {
+          "label": "港交所 AP 英文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108890/documents/sehk26092401221.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-09-24",
+          "status": "在审 AP",
+          "detail": "来源于历史飞书日报追踪并核对港交所官方索引（AP: 2026-09-24，PHIP: -）",
+          "report_date": "2026-09-24",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108890/documents/sehk26092401220.pdf"
+        }
+      ],
+      "tldr": "在审 AP（最新日期 2026-09-24）",
+      "chapters": {
+        "deal": {
+          "sponsors": "见官方披露文件封面",
+          "offering": "当前处于在审 AP阶段（递表 AP：2026-09-24）。",
+          "use_of_proceeds": "待进入招股阶段后公布最终募资额及具体分配比例。",
+          "ap_date": "2026-09-24",
+          "phip_date": "",
+          "offer_period": "",
+          "listing_date": "",
+          "stock_code": ""
+        },
+        "business": {
+          "summary": "",
+          "terms": [],
+          "tables": [],
+          "explanations": []
+        },
+        "financials": {
+          "tables": [],
+          "explanations": []
+        },
+        "shareholders_valuation": {
+          "controlling_shareholder": "见官方文件「历史、发展及公司架构」章节",
+          "key_investors": "见官方文件「首次公开发售前投资」章节",
+          "offering_price": "尚未进入招股定价",
+          "history_milestones": [],
+          "financing_rounds": []
+        }
+      }
+    },
+    {
+      "id": "hkex:108889",
+      "company": "廣州文石信息科技股份有限公司",
+      "exchange": "港交所",
+      "board": "主板",
+      "rule": "主板",
+      "status": "在审 AP",
+      "latest_date": "2026-09-23",
+      "sponsor": "中信建投国际、瑞银",
+      "plan_raise": "",
+      "business": "港交所主板拟上市公司（官方索引编号 108889）。",
+      "financials": "官方文件已归档（点击查看 PDF 详情）",
+      "links": [
+        {
+          "label": "港交所 AP 中文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108889/documents/sehk26092301863_c.pdf"
+        },
+        {
+          "label": "港交所 AP 英文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108889/documents/sehk26092301864.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-09-23",
+          "status": "在审 AP",
+          "detail": "来源于历史飞书日报追踪并核对港交所官方索引（AP: 2026-09-23，PHIP: -）",
+          "report_date": "2026-09-23",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108889/documents/sehk26092301863_c.pdf"
+        }
+      ],
+      "tldr": "在审 AP（最新日期 2026-09-23）",
+      "chapters": {
+        "deal": {
+          "sponsors": "中信建投国际、瑞银",
+          "offering": "当前处于在审 AP阶段（递表 AP：2026-09-23）。",
+          "use_of_proceeds": "待进入招股阶段后公布最终募资额及具体分配比例。",
+          "ap_date": "2026-09-23",
+          "phip_date": "",
+          "offer_period": "",
+          "listing_date": "",
+          "stock_code": ""
+        },
+        "business": {
+          "summary": "",
+          "terms": [],
+          "tables": [],
+          "explanations": []
+        },
+        "financials": {
+          "tables": [],
+          "explanations": []
+        },
+        "shareholders_valuation": {
+          "controlling_shareholder": "见官方文件「历史、发展及公司架构」章节",
+          "key_investors": "见官方文件「首次公开发售前投资」章节",
+          "offering_price": "尚未进入招股定价",
+          "history_milestones": [],
+          "financing_rounds": []
+        }
+      }
+    },
+    {
+      "id": "hkex:108440",
+      "company": "晶晨半導體（上海）股份有限公司",
+      "exchange": "港交所",
+      "board": "主板",
+      "rule": "主板",
+      "status": "在审 AP",
+      "latest_date": "2026-09-22",
+      "sponsor": "中金公司、中信证券、瑞银、海通国际",
+      "plan_raise": "",
+      "business": "We are a leading system-level semiconductor design company.",
+      "financials": "见 人民币百万元 综合损益表",
+      "links": [
+        {
+          "label": "港交所 AP 中文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108440/documents/sehk26041200323_c.pdf"
+        },
+        {
+          "label": "港交所 AP 英文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108440/documents/sehk26041200324.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-09-22",
+          "status": "在审 AP",
+          "detail": "来源于历史飞书日报追踪并核对港交所官方索引（AP: 2026-04-12，PHIP: -）",
+          "report_date": "2026-09-22",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108440/documents/sehk26041200323_c.pdf"
+        }
+      ],
+      "tldr": "在审 AP（最新日期 2026-09-22）；We are a leading system-level semiconductor design company.",
+      "chapters": {
+        "deal": {
+          "sponsors": "中金公司、中信证券、瑞银、海通国际",
+          "offering": "当前处于在审 AP阶段（递表 AP：2026-04-12）。",
+          "use_of_proceeds": "待进入招股阶段后公布最终募资额及具体分配比例。",
+          "ap_date": "2026-04-12",
+          "phip_date": "",
+          "offer_period": "",
+          "listing_date": "",
+          "stock_code": ""
+        },
+        "business": {
+          "summary": "We are a leading system-level semiconductor design company.",
+          "terms": [],
+          "tables": [],
+          "explanations": []
+        },
+        "financials": {
+          "tables": [
+            {
+              "title": "综合损益表摘要",
+              "unit": "人民币百万元",
+              "columns": [
+                "期间",
+                "营业收入",
+                "毛利",
+                "毛利率",
+                "研发开支",
+                "净利润",
+                "经调整净利"
+              ],
+              "rows": [
+                [
+                  "2023年",
+                  "100.0",
+                  "37.1",
+                  "37.1%",
+                  "(22.8)",
+                  "13.8",
+                  "—"
+                ],
+                [
+                  "2024年",
+                  "6,790,582",
+                  "2,566,360",
+                  "37.8%",
+                  "(1,551,795)",
+                  "870,467",
+                  "—"
+                ],
+                [
+                  "2025年",
+                  "100.0",
+                  "37.8",
+                  "37.8%",
+                  "(22.9)",
+                  "12.8",
+                  "—"
+                ]
+              ]
+            }
+          ],
+          "explanations": []
+        },
+        "shareholders_valuation": {
+          "controlling_shareholder": "见官方文件「历史、发展及公司架构」章节",
+          "key_investors": "见官方文件「首次公开发售前投资」章节",
+          "offering_price": "尚未进入招股定价",
+          "history_milestones": [],
+          "financing_rounds": []
+        }
+      }
+    },
+    {
+      "id": "hkex:108888",
+      "company": "廣東省廣晟大寶山銅業股份有限公司",
+      "exchange": "港交所",
+      "board": "主板",
+      "rule": "主板",
+      "status": "在审 AP",
+      "latest_date": "2026-09-22",
+      "sponsor": "瑞银",
+      "plan_raise": "",
+      "business": "港交所主板拟上市公司（官方索引编号 108888）。",
+      "financials": "官方文件已归档（点击查看 PDF 详情）",
+      "links": [
+        {
+          "label": "港交所 AP 中文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108888/documents/sehk26092201539.pdf"
+        },
+        {
+          "label": "港交所 AP 英文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108888/documents/sehk26092201540.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-09-22",
+          "status": "在审 AP",
+          "detail": "来源于历史飞书日报追踪并核对港交所官方索引（AP: 2026-09-22，PHIP: -）",
+          "report_date": "2026-09-22",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108888/documents/sehk26092201539.pdf"
+        }
+      ],
+      "tldr": "在审 AP（最新日期 2026-09-22）",
+      "chapters": {
+        "deal": {
+          "sponsors": "瑞银",
+          "offering": "当前处于在审 AP阶段（递表 AP：2026-09-22）。",
+          "use_of_proceeds": "待进入招股阶段后公布最终募资额及具体分配比例。",
+          "ap_date": "2026-09-22",
+          "phip_date": "",
+          "offer_period": "",
+          "listing_date": "",
+          "stock_code": ""
+        },
+        "business": {
+          "summary": "",
+          "terms": [],
+          "tables": [],
+          "explanations": []
+        },
+        "financials": {
+          "tables": [],
+          "explanations": []
+        },
+        "shareholders_valuation": {
+          "controlling_shareholder": "见官方文件「历史、发展及公司架构」章节",
+          "key_investors": "见官方文件「首次公开发售前投资」章节",
+          "offering_price": "尚未进入招股定价",
+          "history_milestones": [],
+          "financing_rounds": []
+        }
+      }
+    },
+    {
+      "id": "hkex:108887",
+      "company": "超穎電子電路股份有限公司",
+      "exchange": "港交所",
+      "board": "主板",
+      "rule": "主板",
+      "status": "在审 AP",
+      "latest_date": "2026-09-21",
+      "sponsor": "瑞银、国联证券国际",
+      "plan_raise": "",
+      "business": "We are a globally established manufacturer of high-end printed circuit boards, or PCBs, and one of the world’s leading automotive PCB suppliers. Founded in 2015, with our PCB business tracing its origins back to 1988, we research, d evelop, manufacture and com",
+      "financials": "见 人民币千元 综合损益表",
+      "links": [
+        {
+          "label": "港交所 AP 中文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108887/documents/sehk26092101145_c.pdf"
+        },
+        {
+          "label": "港交所 AP 英文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108887/documents/sehk26092101146.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-09-21",
+          "status": "在审 AP",
+          "detail": "来源于历史飞书日报追踪并核对港交所官方索引（AP: 2026-09-21，PHIP: -）",
+          "report_date": "2026-09-21",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108887/documents/sehk26092101145_c.pdf"
+        }
+      ],
+      "tldr": "在审 AP（最新日期 2026-09-21）；We are a globally established manufacturer of high-end printed circuit boards, or PCBs, and one of the world’s leading automotive PCB suppliers. Founded in 2015, with our PCB business tracing its origins back to 1988, we research, d evelop, manufacture and com",
+      "chapters": {
+        "deal": {
+          "sponsors": "瑞银、国联证券国际",
+          "offering": "当前处于在审 AP阶段（递表 AP：2026-09-21）。",
+          "use_of_proceeds": "待进入招股阶段后公布最终募资额及具体分配比例。",
+          "ap_date": "2026-09-21",
+          "phip_date": "",
+          "offer_period": "",
+          "listing_date": "",
+          "stock_code": ""
+        },
+        "business": {
+          "summary": "We are a globally established manufacturer of high-end printed circuit boards, or PCBs, and one of the world’s leading automotive PCB suppliers. Founded in 2015, with our PCB business tracing its origins back to 1988, we research, d evelop, manufacture and com",
+          "terms": [],
+          "tables": [],
+          "explanations": []
+        },
+        "financials": {
+          "tables": [
+            {
+              "title": "综合损益表摘要",
+              "unit": "人民币千元",
+              "columns": [
+                "期间",
+                "营业收入",
+                "毛利",
+                "毛利率",
+                "研发开支",
+                "净利润",
+                "经调整净利"
+              ],
+              "rows": [
+                [
+                  "2025年",
+                  "2,912,044",
+                  "442,852",
+                  "15.2%",
+                  "(108,229)",
+                  "(191,206)",
+                  "—"
+                ],
+                [
+                  "2026年",
+                  "100.0",
+                  "15.2",
+                  "15.2%",
+                  "(3.7)",
+                  "(6.6)",
+                  "—"
+                ]
+              ]
+            }
+          ],
+          "explanations": []
+        },
+        "shareholders_valuation": {
+          "controlling_shareholder": "见官方文件「历史、发展及公司架构」章节",
+          "key_investors": "见官方文件「首次公开发售前投资」章节",
+          "offering_price": "尚未进入招股定价",
+          "history_milestones": [],
+          "financing_rounds": []
+        }
+      }
+    },
+    {
+      "id": "hkex:108870",
+      "company": "深圳市海柔創新智能科技集團股份有限公司 - W",
+      "exchange": "港交所",
+      "board": "主板",
+      "rule": "主板",
+      "status": "在审 AP",
+      "latest_date": "2026-09-21",
+      "sponsor": "中信证券、高盛、瑞银",
+      "plan_raise": "",
+      "business": "Who We Are We are a global leader in warehouse automation, focused on automation solutions for picking — the most labor-intensive and time-consuming activity within a warehouse. According to CIC, we were the world’s largest ACR solution provider in 2025, with ",
+      "financials": "官方文件已归档（点击查看 PDF 详情）",
+      "links": [
+        {
+          "label": "港交所 AP 中文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108870/documents/sehk26091300123_c.pdf"
+        },
+        {
+          "label": "港交所 AP 英文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108870/documents/sehk26091300124.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-09-21",
+          "status": "在审 AP",
+          "detail": "来源于历史飞书日报追踪并核对港交所官方索引（AP: 2026-09-13，PHIP: -）",
+          "report_date": "2026-09-21",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108870/documents/sehk26091300123_c.pdf"
+        }
+      ],
+      "tldr": "在审 AP（最新日期 2026-09-21）；Who We Are We are a global leader in warehouse automation, focused on automation solutions for picking — the most labor-intensive and time-consuming activity within a warehouse. According to CIC, we were the world’s largest ACR solution provider in 2025, with ",
+      "chapters": {
+        "deal": {
+          "sponsors": "中信证券、高盛、瑞银",
+          "offering": "当前处于在审 AP阶段（递表 AP：2026-09-13）。",
+          "use_of_proceeds": "待进入招股阶段后公布最终募资额及具体分配比例。",
+          "ap_date": "2026-09-13",
+          "phip_date": "",
+          "offer_period": "",
+          "listing_date": "",
+          "stock_code": ""
+        },
+        "business": {
+          "summary": "Who We Are We are a global leader in warehouse automation, focused on automation solutions for picking — the most labor-intensive and time-consuming activity within a warehouse. According to CIC, we were the world’s largest ACR solution provider in 2025, with ",
+          "terms": [],
+          "tables": [],
+          "explanations": []
+        },
+        "financials": {
+          "tables": [],
+          "explanations": []
+        },
+        "shareholders_valuation": {
+          "controlling_shareholder": "见官方文件「历史、发展及公司架构」章节",
+          "key_investors": "见官方文件「首次公开发售前投资」章节",
+          "offering_price": "尚未进入招股定价",
+          "history_milestones": [],
+          "financing_rounds": []
+        }
+      }
+    },
+    {
+      "id": "hkex:108886",
+      "company": "浙江京新藥業股份有限公司",
+      "exchange": "港交所",
+      "board": "主板",
+      "rule": "主板",
+      "status": "在审 AP",
+      "latest_date": "2026-09-18",
+      "sponsor": "",
+      "plan_raise": "",
+      "business": "We are a pharmaceutical group strategically focu sed on two core therapeu tic areas: (i) central nervous system ( ‘‘CNS’’) disorders, and (ii) cardiovascular an d cerebrovascular diseases. As of the Latest Practicable Date, Dimdazenil (Junoenil ®), was our sol",
+      "financials": "见 人民币千元 综合损益表",
+      "links": [
+        {
+          "label": "港交所 AP 中文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108886/documents/sehk26091801842.pdf"
+        },
+        {
+          "label": "港交所 AP 英文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108886/documents/sehk26091801843.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-09-18",
+          "status": "在审 AP",
+          "detail": "来源于历史飞书日报追踪并核对港交所官方索引（AP: 2026-09-18，PHIP: -）",
+          "report_date": "2026-09-18",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108886/documents/sehk26091801842.pdf"
+        }
+      ],
+      "tldr": "在审 AP（最新日期 2026-09-18）；We are a pharmaceutical group strategically focu sed on two core therapeu tic areas: (i) central nervous system ( ‘‘CNS’’) disorders, and (ii) cardiovascular an d cerebrovascular diseases. As of the Latest Practicable Date, Dimdazenil (Junoenil ®), was our sol",
+      "chapters": {
+        "deal": {
+          "sponsors": "见官方披露文件封面",
+          "offering": "当前处于在审 AP阶段（递表 AP：2026-09-18）。",
+          "use_of_proceeds": "待进入招股阶段后公布最终募资额及具体分配比例。",
+          "ap_date": "2026-09-18",
+          "phip_date": "",
+          "offer_period": "",
+          "listing_date": "",
+          "stock_code": ""
+        },
+        "business": {
+          "summary": "We are a pharmaceutical group strategically focu sed on two core therapeu tic areas: (i) central nervous system ( ‘‘CNS’’) disorders, and (ii) cardiovascular an d cerebrovascular diseases. As of the Latest Practicable Date, Dimdazenil (Junoenil ®), was our sol",
+          "terms": [],
+          "tables": [],
+          "explanations": []
+        },
+        "financials": {
+          "tables": [
+            {
+              "title": "综合损益表摘要",
+              "unit": "人民币千元",
+              "columns": [
+                "期间",
+                "营业收入",
+                "毛利",
+                "毛利率",
+                "研发开支",
+                "净利润",
+                "经调整净利"
+              ],
+              "rows": [
+                [
+                  "2023年",
+                  "4,158,551",
+                  "2,015,5",
+                  "0.5%",
+                  "(400,935)",
+                  "623,418",
+                  "—"
+                ],
+                [
+                  "2024年",
+                  "4,",
+                  "20",
+                  "500.0%",
+                  "(383,485)",
+                  "719,129",
+                  "—"
+                ],
+                [
+                  "2025年",
+                  "069,361",
+                  "1,962,157",
+                  "2828.9%",
+                  "(367,983)",
+                  "771,731",
+                  "—"
+                ],
+                [
+                  "2025H1",
+                  "2,016,543",
+                  "989,805",
+                  "49.1%",
+                  "(184,913)",
+                  "397,705",
+                  "—"
+                ],
+                [
+                  "2026H1",
+                  "1,987,184",
+                  "953,429",
+                  "48.0%",
+                  "(164,773)",
+                  "357,978",
+                  "—"
+                ]
+              ]
+            }
+          ],
+          "explanations": []
+        },
+        "shareholders_valuation": {
+          "controlling_shareholder": "见官方文件「历史、发展及公司架构」章节",
+          "key_investors": "见官方文件「首次公开发售前投资」章节",
+          "offering_price": "尚未进入招股定价",
+          "history_milestones": [],
+          "financing_rounds": []
+        }
+      }
+    },
+    {
+      "id": "hkex:108794",
+      "company": "湖南軍信環保股份有限公司",
+      "exchange": "港交所",
+      "board": "主板",
+      "rule": "主板",
+      "status": "聆讯后 PHIP",
+      "latest_date": "2026-09-13",
+      "sponsor": "中金公司、中信证券、瑞银",
+      "plan_raise": "",
+      "business": "We are a company that provides specialized solutions in integrated waste treatment and resource utilization, including the investment, management, and operation of green energy and environmental services projects. According to F&S, our Changsha Environmental P",
+      "financials": "见 人民币百万元 综合损益表",
+      "links": [
+        {
+          "label": "港交所 PHIP 中文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108794/documents/sehk26091300039_c.pdf"
+        },
+        {
+          "label": "港交所 PHIP 英文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108794/documents/sehk26091300040.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-09-13",
+          "status": "聆讯后 PHIP",
+          "detail": "来源于历史飞书日报追踪并核对港交所官方索引（AP: 2026-08-13，PHIP: 2026-09-13）",
+          "report_date": "2026-09-13",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108794/documents/sehk26091300039_c.pdf"
+        }
+      ],
+      "tldr": "聆讯后 PHIP（最新日期 2026-09-13）；We are a company that provides specialized solutions in integrated waste treatment and resource utilization, including the investment, management, and operation of green energy and environmental services projects. According to F&S, our Changsha Environmental P",
+      "chapters": {
+        "deal": {
+          "sponsors": "中金公司、中信证券、瑞银",
+          "offering": "当前处于聆讯后 PHIP阶段（递表 AP：2026-08-13，聆讯后 PHIP：2026-09-13）。",
+          "use_of_proceeds": "待进入招股阶段后公布最终募资额及具体分配比例。",
+          "ap_date": "2026-08-13",
+          "phip_date": "2026-09-13",
+          "offer_period": "",
+          "listing_date": "",
+          "stock_code": ""
+        },
+        "business": {
+          "summary": "We are a company that provides specialized solutions in integrated waste treatment and resource utilization, including the investment, management, and operation of green energy and environmental services projects. According to F&S, our Changsha Environmental P",
+          "terms": [],
+          "tables": [],
+          "explanations": []
+        },
+        "financials": {
+          "tables": [
+            {
+              "title": "综合损益表摘要",
+              "unit": "人民币百万元",
+              "columns": [
+                "期间",
+                "营业收入",
+                "毛利",
+                "毛利率",
+                "研发开支",
+                "净利润",
+                "经调整净利"
+              ],
+              "rows": [
+                [
+                  "2023年",
+                  "697,360",
+                  "375,766",
+                  "53.9%",
+                  "(14,667)",
+                  "235,958",
+                  "—"
+                ],
+                [
+                  "2024年",
+                  "100.0",
+                  "53.9",
+                  "53.9%",
+                  "(2.1)",
+                  "33.8",
+                  "—"
+                ],
+                [
+                  "2025年",
+                  "736,353",
+                  "416,751",
+                  "56.6%",
+                  "(16,904)",
+                  "304,875",
+                  "—"
+                ],
+                [
+                  "2026H1",
+                  "100.0",
+                  "56.6",
+                  "56.6%",
+                  "(2.3)",
+                  "41.4",
+                  "—"
+                ]
+              ]
+            }
+          ],
+          "explanations": []
+        },
+        "shareholders_valuation": {
+          "controlling_shareholder": "见官方文件「历史、发展及公司架构」章节",
+          "key_investors": "见官方文件「首次公开发售前投资」章节",
+          "offering_price": "尚未进入招股定价",
+          "history_milestones": [],
+          "financing_rounds": []
+        }
+      }
+    },
+    {
+      "id": "hkex:108868",
+      "company": "翱捷科技股份有限公司",
+      "exchange": "港交所",
+      "board": "主板",
+      "rule": "主板",
+      "status": "在审 AP",
+      "latest_date": "2026-09-11",
+      "sponsor": "摩根士丹利、瑞银、海通国际",
+      "plan_raise": "",
+      "business": "Who We Are We are a fabless semiconductor platform company positioned to power a wide array of AI-enabled applications across devices, ed ge and cloud. We have built an integrated technology platform underpinned by multi-mode cellular baseband technologies, AI",
+      "financials": "官方文件已归档（点击查看 PDF 详情）",
+      "links": [
+        {
+          "label": "港交所 AP 中文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108868/documents/sehk26091101555_c.pdf"
+        },
+        {
+          "label": "港交所 AP 英文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108868/documents/sehk26091101556.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-09-11",
+          "status": "在审 AP",
+          "detail": "来源于历史飞书日报追踪并核对港交所官方索引（AP: 2026-09-11，PHIP: -）",
+          "report_date": "2026-09-11",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108868/documents/sehk26091101555_c.pdf"
+        }
+      ],
+      "tldr": "在审 AP（最新日期 2026-09-11）；Who We Are We are a fabless semiconductor platform company positioned to power a wide array of AI-enabled applications across devices, ed ge and cloud. We have built an integrated technology platform underpinned by multi-mode cellular baseband technologies, AI",
+      "chapters": {
+        "deal": {
+          "sponsors": "摩根士丹利、瑞银、海通国际",
+          "offering": "当前处于在审 AP阶段（递表 AP：2026-09-11）。",
+          "use_of_proceeds": "待进入招股阶段后公布最终募资额及具体分配比例。",
+          "ap_date": "2026-09-11",
+          "phip_date": "",
+          "offer_period": "",
+          "listing_date": "",
+          "stock_code": ""
+        },
+        "business": {
+          "summary": "Who We Are We are a fabless semiconductor platform company positioned to power a wide array of AI-enabled applications across devices, ed ge and cloud. We have built an integrated technology platform underpinned by multi-mode cellular baseband technologies, AI",
+          "terms": [],
+          "tables": [],
+          "explanations": []
+        },
+        "financials": {
+          "tables": [],
+          "explanations": []
+        },
+        "shareholders_valuation": {
+          "controlling_shareholder": "见官方文件「历史、发展及公司架构」章节",
+          "key_investors": "见官方文件「首次公开发售前投资」章节",
+          "offering_price": "尚未进入招股定价",
+          "history_milestones": [],
+          "financing_rounds": []
+        }
+      }
+    },
+    {
+      "id": "hkex:108575",
+      "company": "浙江濤濤車業股份有限公司",
+      "exchange": "港交所",
+      "board": "主板",
+      "rule": "主板",
+      "status": "聆讯后 PHIP",
+      "latest_date": "2026-09-07",
+      "sponsor": "中信证券、瑞银",
+      "plan_raise": "",
+      "business": "Who We Are We are dedicated to designing, manufacturing and distributing outdoor leisure and electrified mobility products, with a leading position in the low-speed electric vehicle (“ LSEV”) market. According to Frost & Sullivan, we ranked first by revenue in",
+      "financials": "见 人民币百万元 综合损益表",
+      "links": [
+        {
+          "label": "港交所 PHIP 中文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108575/documents/sehk26090701489_c.pdf"
+        },
+        {
+          "label": "港交所 PHIP 英文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108575/documents/sehk26090701490.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-09-07",
+          "status": "聆讯后 PHIP",
+          "detail": "来源于历史飞书日报追踪并核对港交所官方索引（AP: 2026-06-16，PHIP: 2026-09-07）",
+          "report_date": "2026-09-07",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108575/documents/sehk26090701489_c.pdf"
+        }
+      ],
+      "tldr": "聆讯后 PHIP（最新日期 2026-09-07）；Who We Are We are dedicated to designing, manufacturing and distributing outdoor leisure and electrified mobility products, with a leading position in the low-speed electric vehicle (“ LSEV”) market. According to Frost & Sullivan, we ranked first by revenue in",
+      "chapters": {
+        "deal": {
+          "sponsors": "中信证券、瑞银",
+          "offering": "当前处于聆讯后 PHIP阶段（递表 AP：2026-06-16，聆讯后 PHIP：2026-09-07）。",
+          "use_of_proceeds": "待进入招股阶段后公布最终募资额及具体分配比例。",
+          "ap_date": "2026-06-16",
+          "phip_date": "2026-09-07",
+          "offer_period": "",
+          "listing_date": "",
+          "stock_code": ""
+        },
+        "business": {
+          "summary": "Who We Are We are dedicated to designing, manufacturing and distributing outdoor leisure and electrified mobility products, with a leading position in the low-speed electric vehicle (“ LSEV”) market. According to Frost & Sullivan, we ranked first by revenue in",
+          "terms": [],
+          "tables": [],
+          "explanations": []
+        },
+        "financials": {
+          "tables": [
+            {
+              "title": "综合损益表摘要",
+              "unit": "人民币百万元",
+              "columns": [
+                "期间",
+                "营业收入",
+                "毛利",
+                "毛利率",
+                "研发开支",
+                "净利润",
+                "经调整净利"
+              ],
+              "rows": [
+                [
+                  "2023年",
+                  "958,845",
+                  "366,442",
+                  "38.2%",
+                  "—",
+                  "188,808",
+                  "—"
+                ],
+                [
+                  "2024年",
+                  "100.0",
+                  "38.2",
+                  "38.2%",
+                  "—",
+                  "19.7",
+                  "—"
+                ],
+                [
+                  "2025年",
+                  "1,591,423",
+                  "658,922",
+                  "41.4%",
+                  "—",
+                  "292,071",
+                  "—"
+                ],
+                [
+                  "2026H1",
+                  "100.0",
+                  "41.4",
+                  "41.4%",
+                  "—",
+                  "18.4",
+                  "—"
+                ]
+              ]
+            }
+          ],
+          "explanations": []
+        },
+        "shareholders_valuation": {
+          "controlling_shareholder": "见官方文件「历史、发展及公司架构」章节",
+          "key_investors": "见官方文件「首次公开发售前投资」章节",
+          "offering_price": "尚未进入招股定价",
+          "history_milestones": [],
+          "financing_rounds": []
+        }
+      }
+    },
+    {
+      "id": "hkex:108727",
+      "company": "深圳四方精創資訊股份有限公司",
+      "exchange": "港交所",
+      "board": "主板",
+      "rule": "主板",
+      "status": "聆讯后 PHIP",
+      "latest_date": "2026-09-06",
+      "sponsor": "瑞银、招银国际",
+      "plan_raise": "",
+      "business": "We are an established fintech service provider in the banking industry based in the Greater Bay Area, delivering fintech software development services, consulting services, and system integration services to banks, regulatory authorities and other financial in",
+      "financials": "见 人民币百万元 综合损益表",
+      "links": [
+        {
+          "label": "港交所 PHIP 中文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108727/documents/sehk26090600083_c.pdf"
+        },
+        {
+          "label": "港交所 PHIP 英文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108727/documents/sehk26090600084.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-09-06",
+          "status": "聆讯后 PHIP",
+          "detail": "来源于历史飞书日报追踪并核对港交所官方索引（AP: 2026-07-05，PHIP: 2026-09-06）",
+          "report_date": "2026-09-06",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108727/documents/sehk26090600083_c.pdf"
+        }
+      ],
+      "tldr": "聆讯后 PHIP（最新日期 2026-09-06）；We are an established fintech service provider in the banking industry based in the Greater Bay Area, delivering fintech software development services, consulting services, and system integration services to banks, regulatory authorities and other financial in",
+      "chapters": {
+        "deal": {
+          "sponsors": "瑞银、招银国际",
+          "offering": "当前处于聆讯后 PHIP阶段（递表 AP：2026-07-05，聆讯后 PHIP：2026-09-06）。",
+          "use_of_proceeds": "待进入招股阶段后公布最终募资额及具体分配比例。",
+          "ap_date": "2026-07-05",
+          "phip_date": "2026-09-06",
+          "offer_period": "",
+          "listing_date": "",
+          "stock_code": ""
+        },
+        "business": {
+          "summary": "We are an established fintech service provider in the banking industry based in the Greater Bay Area, delivering fintech software development services, consulting services, and system integration services to banks, regulatory authorities and other financial in",
+          "terms": [],
+          "tables": [],
+          "explanations": []
+        },
+        "financials": {
+          "tables": [
+            {
+              "title": "综合损益表摘要",
+              "unit": "人民币百万元",
+              "columns": [
+                "期间",
+                "营业收入",
+                "毛利",
+                "毛利率",
+                "研发开支",
+                "净利润",
+                "经调整净利"
+              ],
+              "rows": [
+                [
+                  "2023年",
+                  "100.0",
+                  "41.3",
+                  "41.3%",
+                  "(13.2)",
+                  "9.8",
+                  "—"
+                ],
+                [
+                  "2024年",
+                  "156,332",
+                  "47,396",
+                  "30.3%",
+                  "(15,165)",
+                  "10,611",
+                  "—"
+                ],
+                [
+                  "2025年",
+                  "100.0",
+                  "30.3",
+                  "30.3%",
+                  "(9.7)",
+                  "6.8",
+                  "—"
+                ]
+              ]
+            }
+          ],
+          "explanations": []
+        },
+        "shareholders_valuation": {
+          "controlling_shareholder": "见官方文件「历史、发展及公司架构」章节",
+          "key_investors": "见官方文件「首次公开发售前投资」章节",
+          "offering_price": "尚未进入招股定价",
+          "history_milestones": [],
+          "financing_rounds": []
+        }
+      }
+    },
+    {
+      "id": "hkex:108812",
+      "company": "珠海金智維人工智能股份有限公司",
+      "exchange": "港交所",
+      "board": "主板",
+      "rule": "18C",
+      "status": "在审 AP",
+      "latest_date": "2026-09-04",
+      "sponsor": "瑞银、国泰君安国际、中银国际",
+      "plan_raise": "",
+      "business": "Who We Are We are an artificial intelligence (“ AI”) company focused on providing AI digital worker solution and enterprise-grade agent solution. Leveraging our self-developed AI solutions, we empower enterprises to accelerate their intelligent digital transfo",
+      "financials": "官方文件已归档（点击查看 PDF 详情）",
+      "links": [
+        {
+          "label": "港交所 AP 中文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108812/documents/sehk26082102363_c.pdf"
+        },
+        {
+          "label": "港交所 AP 英文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108812/documents/sehk26082102364.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-09-04",
+          "status": "在审 AP",
+          "detail": "来源于历史飞书日报追踪并核对港交所官方索引（AP: 2026-08-21，PHIP: -）",
+          "report_date": "2026-09-04",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108812/documents/sehk26082102363_c.pdf"
+        }
+      ],
+      "tldr": "在审 AP（最新日期 2026-09-04）；Who We Are We are an artificial intelligence (“ AI”) company focused on providing AI digital worker solution and enterprise-grade agent solution. Leveraging our self-developed AI solutions, we empower enterprises to accelerate their intelligent digital transfo",
+      "chapters": {
+        "deal": {
+          "sponsors": "瑞银、国泰君安国际、中银国际",
+          "offering": "当前处于在审 AP阶段（递表 AP：2026-08-21）。",
+          "use_of_proceeds": "待进入招股阶段后公布最终募资额及具体分配比例。",
+          "ap_date": "2026-08-21",
+          "phip_date": "",
+          "offer_period": "",
+          "listing_date": "",
+          "stock_code": ""
+        },
+        "business": {
+          "summary": "Who We Are We are an artificial intelligence (“ AI”) company focused on providing AI digital worker solution and enterprise-grade agent solution. Leveraging our self-developed AI solutions, we empower enterprises to accelerate their intelligent digital transfo",
+          "terms": [],
+          "tables": [],
+          "explanations": []
+        },
+        "financials": {
+          "tables": [],
+          "explanations": []
+        },
+        "shareholders_valuation": {
+          "controlling_shareholder": "见官方文件「历史、发展及公司架构」章节",
+          "key_investors": "见官方文件「首次公开发售前投资」章节",
+          "offering_price": "尚未进入招股定价",
+          "history_milestones": [],
+          "financing_rounds": []
+        }
+      }
+    },
+    {
+      "id": "hkex:108857",
+      "company": "深圳歐稅通控股股份有限公司",
+      "exchange": "港交所",
+      "board": "主板",
+      "rule": "主板",
+      "status": "在审 AP",
+      "latest_date": "2026-09-03",
+      "sponsor": "中金公司、瑞银、申万宏源香港",
+      "plan_raise": "",
+      "business": "Who We Are We are an AI-empowered global platform for cross-border e-commerce compliance services. According to CIC, we were the largest cross-border e-commerce compliance service provider both globally and in China in terms of sales value in 2025, with our sa",
+      "financials": "官方文件已归档（点击查看 PDF 详情）",
+      "links": [
+        {
+          "label": "港交所 AP 中文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108857/documents/sehk26090300175_c.pdf"
+        },
+        {
+          "label": "港交所 AP 英文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108857/documents/sehk26090300176.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-09-03",
+          "status": "在审 AP",
+          "detail": "来源于历史飞书日报追踪并核对港交所官方索引（AP: 2026-09-03，PHIP: -）",
+          "report_date": "2026-09-03",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108857/documents/sehk26090300175_c.pdf"
+        }
+      ],
+      "tldr": "在审 AP（最新日期 2026-09-03）；Who We Are We are an AI-empowered global platform for cross-border e-commerce compliance services. According to CIC, we were the largest cross-border e-commerce compliance service provider both globally and in China in terms of sales value in 2025, with our sa",
+      "chapters": {
+        "deal": {
+          "sponsors": "中金公司、瑞银、申万宏源香港",
+          "offering": "当前处于在审 AP阶段（递表 AP：2026-09-03）。",
+          "use_of_proceeds": "待进入招股阶段后公布最终募资额及具体分配比例。",
+          "ap_date": "2026-09-03",
+          "phip_date": "",
+          "offer_period": "",
+          "listing_date": "",
+          "stock_code": ""
+        },
+        "business": {
+          "summary": "Who We Are We are an AI-empowered global platform for cross-border e-commerce compliance services. According to CIC, we were the largest cross-border e-commerce compliance service provider both globally and in China in terms of sales value in 2025, with our sa",
+          "terms": [],
+          "tables": [],
+          "explanations": []
+        },
+        "financials": {
+          "tables": [],
+          "explanations": []
+        },
+        "shareholders_valuation": {
+          "controlling_shareholder": "见官方文件「历史、发展及公司架构」章节",
+          "key_investors": "见官方文件「首次公开发售前投资」章节",
+          "offering_price": "尚未进入招股定价",
+          "history_milestones": [],
+          "financing_rounds": []
+        }
+      }
+    },
+    {
+      "id": "hkex:108858",
+      "company": "深圳信立泰药业股份有限公司",
+      "exchange": "港交所",
+      "board": "主板",
+      "rule": "主板",
+      "status": "在审 AP",
+      "latest_date": "2026-09-03",
+      "sponsor": "中信证券、高盛、瑞银、花旗",
+      "plan_raise": "",
+      "business": "We are a leading pharmaceutical company focused on the Cardiovascular-Kidney-Metabolic (“CKM”) sector in China. We are primarily engaged in the research, development, production, and sales of pharmaceuticals and medical devices.",
+      "financials": "见 人民币千元 综合损益表",
+      "links": [
+        {
+          "label": "港交所 AP 中文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108858/documents/sehk26090301639_c.pdf"
+        },
+        {
+          "label": "港交所 AP 英文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108858/documents/sehk26090301640.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-09-03",
+          "status": "在审 AP",
+          "detail": "来源于历史飞书日报追踪并核对港交所官方索引（AP: 2026-09-03，PHIP: -）",
+          "report_date": "2026-09-03",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108858/documents/sehk26090301639_c.pdf"
+        }
+      ],
+      "tldr": "在审 AP（最新日期 2026-09-03）；We are a leading pharmaceutical company focused on the Cardiovascular-Kidney-Metabolic (“CKM”) sector in China. We are primarily engaged in the research, development, production, and sales of pharmaceuticals and medical devices.",
+      "chapters": {
+        "deal": {
+          "sponsors": "中信证券、高盛、瑞银、花旗",
+          "offering": "当前处于在审 AP阶段（递表 AP：2026-09-03）。",
+          "use_of_proceeds": "待进入招股阶段后公布最终募资额及具体分配比例。",
+          "ap_date": "2026-09-03",
+          "phip_date": "",
+          "offer_period": "",
+          "listing_date": "",
+          "stock_code": ""
+        },
+        "business": {
+          "summary": "We are a leading pharmaceutical company focused on the Cardiovascular-Kidney-Metabolic (“CKM”) sector in China. We are primarily engaged in the research, development, production, and sales of pharmaceuticals and medical devices.",
+          "terms": [],
+          "tables": [],
+          "explanations": []
+        },
+        "financials": {
+          "tables": [
+            {
+              "title": "综合损益表摘要",
+              "unit": "人民币千元",
+              "columns": [
+                "期间",
+                "营业收入",
+                "毛利",
+                "毛利率",
+                "研发开支",
+                "净利润",
+                "经调整净利"
+              ],
+              "rows": [
+                [
+                  "2023年",
+                  "100.0",
+                  "74.6",
+                  "74.6%",
+                  "—",
+                  "15.0",
+                  "—"
+                ],
+                [
+                  "2024年",
+                  "2,130,968",
+                  "1,608,065",
+                  "75.5%",
+                  "—",
+                  "375,370",
+                  "—"
+                ],
+                [
+                  "2025年",
+                  "100.0",
+                  "75.5",
+                  "75.5%",
+                  "—",
+                  "17.6",
+                  "—"
+                ],
+                [
+                  "2025H1",
+                  "2,479,136",
+                  "1,848,275",
+                  "74.6%",
+                  "—",
+                  "390,477",
+                  "—"
+                ],
+                [
+                  "2026H1",
+                  "100.0",
+                  "74.6",
+                  "74.6%",
+                  "—",
+                  "15.8",
+                  "—"
+                ]
+              ]
+            }
+          ],
+          "explanations": []
+        },
+        "shareholders_valuation": {
+          "controlling_shareholder": "见官方文件「历史、发展及公司架构」章节",
+          "key_investors": "见官方文件「首次公开发售前投资」章节",
+          "offering_price": "尚未进入招股定价",
+          "history_milestones": [],
+          "financing_rounds": []
+        }
+      }
+    },
+    {
+      "id": "hkex:108797",
+      "company": "湖南裕能新能源電池材料股份有限公司",
+      "exchange": "港交所",
+      "board": "主板",
+      "rule": "主板",
+      "status": "在审 AP",
+      "latest_date": "2026-09-01",
+      "sponsor": "中信建投国际、高盛、瑞银",
+      "plan_raise": "",
+      "business": "We are a globally leading new energy materials company with technological innovation and advanced manufacturing capabilities. We focus on the research and development, manufacturing and sales of phosphate-based cathode materials, primarily LFP cathode material",
+      "financials": "官方文件已归档（点击查看 PDF 详情）",
+      "links": [
+        {
+          "label": "港交所 AP 中文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108797/documents/sehk26081700009_c.pdf"
+        },
+        {
+          "label": "港交所 AP 英文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108797/documents/sehk26081700010.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-09-01",
+          "status": "在审 AP",
+          "detail": "来源于历史飞书日报追踪并核对港交所官方索引（AP: 2026-08-17，PHIP: -）",
+          "report_date": "2026-09-01",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108797/documents/sehk26081700009_c.pdf"
+        }
+      ],
+      "tldr": "在审 AP（最新日期 2026-09-01）；We are a globally leading new energy materials company with technological innovation and advanced manufacturing capabilities. We focus on the research and development, manufacturing and sales of phosphate-based cathode materials, primarily LFP cathode material",
+      "chapters": {
+        "deal": {
+          "sponsors": "中信建投国际、高盛、瑞银",
+          "offering": "当前处于在审 AP阶段（递表 AP：2026-08-17）。",
+          "use_of_proceeds": "待进入招股阶段后公布最终募资额及具体分配比例。",
+          "ap_date": "2026-08-17",
+          "phip_date": "",
+          "offer_period": "",
+          "listing_date": "",
+          "stock_code": ""
+        },
+        "business": {
+          "summary": "We are a globally leading new energy materials company with technological innovation and advanced manufacturing capabilities. We focus on the research and development, manufacturing and sales of phosphate-based cathode materials, primarily LFP cathode material",
+          "terms": [],
+          "tables": [],
+          "explanations": []
+        },
+        "financials": {
+          "tables": [],
+          "explanations": []
+        },
+        "shareholders_valuation": {
+          "controlling_shareholder": "见官方文件「历史、发展及公司架构」章节",
+          "key_investors": "见官方文件「首次公开发售前投资」章节",
+          "offering_price": "尚未进入招股定价",
+          "history_milestones": [],
+          "financing_rounds": []
+        }
+      }
+    },
+    {
+      "id": "hkex:108798",
+      "company": "深圳易慕峰生物科技股份有限公司 - B",
+      "exchange": "港交所",
+      "board": "主板",
+      "rule": "18A",
+      "status": "在审 AP",
+      "latest_date": "2026-08-27",
+      "sponsor": "华泰国际、瑞银、工银国际",
+      "plan_raise": "",
+      "business": "港交所18A拟上市公司（官方索引编号 108798）。",
+      "financials": "官方文件已归档（点击查看 PDF 详情）",
+      "links": [
+        {
+          "label": "港交所 AP 中文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108798/documents/sehk26081800035_c.pdf"
+        },
+        {
+          "label": "港交所 AP 英文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108798/documents/sehk26081800036.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-08-27",
+          "status": "在审 AP",
+          "detail": "来源于历史飞书日报追踪并核对港交所官方索引（AP: 2026-08-18，PHIP: -）",
+          "report_date": "2026-08-27",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108798/documents/sehk26081800035_c.pdf"
+        }
+      ],
+      "tldr": "在审 AP（最新日期 2026-08-27）",
+      "chapters": {
+        "deal": {
+          "sponsors": "华泰国际、瑞银、工银国际",
+          "offering": "当前处于在审 AP阶段（递表 AP：2026-08-18）。",
+          "use_of_proceeds": "待进入招股阶段后公布最终募资额及具体分配比例。",
+          "ap_date": "2026-08-18",
+          "phip_date": "",
+          "offer_period": "",
+          "listing_date": "",
+          "stock_code": ""
+        },
+        "business": {
+          "summary": "",
+          "terms": [],
+          "tables": [],
+          "explanations": []
+        },
+        "financials": {
+          "tables": [],
+          "explanations": []
+        },
+        "shareholders_valuation": {
+          "controlling_shareholder": "见官方文件「历史、发展及公司架构」章节",
+          "key_investors": "见官方文件「首次公开发售前投资」章节",
+          "offering_price": "尚未进入招股定价",
+          "history_milestones": [],
+          "financing_rounds": []
+        }
+      }
+    },
+    {
+      "id": "hkex:108804",
+      "company": "錢大媽國際控股有限公司",
+      "exchange": "港交所",
+      "board": "主板",
+      "rule": "主板",
+      "status": "在审 AP",
+      "latest_date": "2026-08-21",
+      "sponsor": "瑞银、平安证券（香港）",
+      "plan_raise": "",
+      "business": "W e are the largest community-based fresh product chain company in China, with the household brand Qdama (“ ፺ɽ෸ ”). “Community-based” refers to store locations that are strategically located within residential neighborhoods to serve the daily needs of local re",
+      "financials": "官方文件已归档（点击查看 PDF 详情）",
+      "links": [
+        {
+          "label": "港交所 AP 中文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108804/documents/sehk26082101861.pdf"
+        },
+        {
+          "label": "港交所 AP 英文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108804/documents/sehk26082101862.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-08-21",
+          "status": "在审 AP",
+          "detail": "来源于历史飞书日报追踪并核对港交所官方索引（AP: 2026-08-21，PHIP: -）",
+          "report_date": "2026-08-21",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108804/documents/sehk26082101861.pdf"
+        }
+      ],
+      "tldr": "在审 AP（最新日期 2026-08-21）；W e are the largest community-based fresh product chain company in China, with the household brand Qdama (“ ፺ɽ෸ ”). “Community-based” refers to store locations that are strategically located within residential neighborhoods to serve the daily needs of local re",
+      "chapters": {
+        "deal": {
+          "sponsors": "瑞银、平安证券（香港）",
+          "offering": "当前处于在审 AP阶段（递表 AP：2026-08-21）。",
+          "use_of_proceeds": "待进入招股阶段后公布最终募资额及具体分配比例。",
+          "ap_date": "2026-08-21",
+          "phip_date": "",
+          "offer_period": "",
+          "listing_date": "",
+          "stock_code": ""
+        },
+        "business": {
+          "summary": "W e are the largest community-based fresh product chain company in China, with the household brand Qdama (“ ፺ɽ෸ ”). “Community-based” refers to store locations that are strategically located within residential neighborhoods to serve the daily needs of local re",
+          "terms": [],
+          "tables": [],
+          "explanations": []
+        },
+        "financials": {
+          "tables": [],
+          "explanations": []
+        },
+        "shareholders_valuation": {
+          "controlling_shareholder": "见官方文件「历史、发展及公司架构」章节",
+          "key_investors": "Pre-[REDACTED] Investments and the identity and background of our principal Pre-[REDACTED] Investors, see “History, Reorganization and Corporate Structure — Pre-[REDACTED] Investments.” USE OF [REDACTED] Assuming that the [ REDACTED] is not",
+          "offering_price": "尚未进入招股定价",
+          "history_milestones": [
+            "Pre-[REDACTED] Investments and the identity and background of our principal Pre-[REDACTED] Investors, see “History, Reorganization and Corporate Structure — Pre-[REDACTED] Investments.” USE OF [REDACTED] Assuming that the [ REDACTED] is not"
+          ],
+          "financing_rounds": []
+        }
+      }
+    },
+    {
+      "id": "hkex:108806",
+      "company": "益方生物科技（上海）股份有限公司 - B",
+      "exchange": "港交所",
+      "board": "主板",
+      "rule": "18A",
+      "status": "在审 AP",
+      "latest_date": "2026-08-21",
+      "sponsor": "中信证券、华泰国际、瑞银、国金证券（香港）",
+      "plan_raise": "",
+      "business": "Founded in 2013, we are a biopharmaceutical company focused on oncology, autoimmune diseases and metabolic disorders. We have eight product candidates, including two self-developed Core Products D-2570 and taragarestrant (D-0502).",
+      "financials": "见 人民币百万元 综合损益表",
+      "links": [
+        {
+          "label": "港交所 AP 中文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108806/documents/sehk26082101887_c.pdf"
+        },
+        {
+          "label": "港交所 AP 英文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108806/documents/sehk26082101888.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-08-21",
+          "status": "在审 AP",
+          "detail": "来源于历史飞书日报追踪并核对港交所官方索引（AP: 2026-08-21，PHIP: -）",
+          "report_date": "2026-08-21",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108806/documents/sehk26082101887_c.pdf"
+        }
+      ],
+      "tldr": "在审 AP（最新日期 2026-08-21）；Founded in 2013, we are a biopharmaceutical company focused on oncology, autoimmune diseases and metabolic disorders. We have eight product candidates, including two self-developed Core Products D-2570 and taragarestrant (D-0502).",
+      "chapters": {
+        "deal": {
+          "sponsors": "中信证券、华泰国际、瑞银、国金证券（香港）",
+          "offering": "当前处于在审 AP阶段（递表 AP：2026-08-21）。",
+          "use_of_proceeds": "待进入招股阶段后公布最终募资额及具体分配比例。",
+          "ap_date": "2026-08-21",
+          "phip_date": "",
+          "offer_period": "",
+          "listing_date": "",
+          "stock_code": ""
+        },
+        "business": {
+          "summary": "Founded in 2013, we are a biopharmaceutical company focused on oncology, autoimmune diseases and metabolic disorders. We have eight product candidates, including two self-developed Core Products D-2570 and taragarestrant (D-0502).",
+          "terms": [],
+          "tables": [],
+          "explanations": []
+        },
+        "financials": {
+          "tables": [
+            {
+              "title": "综合损益表摘要",
+              "unit": "人民币百万元",
+              "columns": [
+                "期间",
+                "营业收入",
+                "毛利",
+                "毛利率",
+                "研发开支",
+                "净利润",
+                "经调整净利"
+              ],
+              "rows": [
+                [
+                  "2024年",
+                  "1100168,790",
+                  "1100164,774",
+                  "100.0%",
+                  "(384,347)",
+                  "(240,204)",
+                  "—"
+                ],
+                [
+                  "2025年",
+                  "37,290",
+                  "32,158",
+                  "86.2%",
+                  "(325,792)",
+                  "(316,865)",
+                  "—"
+                ],
+                [
+                  "2025年",
+                  "19,164",
+                  "16,618",
+                  "86.7%",
+                  "(116,518)",
+                  "(121,535)",
+                  "—"
+                ],
+                [
+                  "2026H1",
+                  "53,319",
+                  "50,296",
+                  "94.3%",
+                  "(184,716)",
+                  "(137,081)",
+                  "—"
+                ]
+              ]
+            }
+          ],
+          "explanations": []
+        },
+        "shareholders_valuation": {
+          "controlling_shareholder": "见官方文件「历史、发展及公司架构」章节",
+          "key_investors": "见官方文件「首次公开发售前投资」章节",
+          "offering_price": "尚未进入招股定价",
+          "history_milestones": [],
+          "financing_rounds": []
+        }
+      }
+    },
+    {
+      "id": "hkex:108813",
+      "company": "伊戈爾電氣股份有限公司",
+      "exchange": "港交所",
+      "board": "主板",
+      "rule": "主板",
+      "status": "在审 AP",
+      "latest_date": "2026-08-21",
+      "sponsor": "",
+      "plan_raise": "",
+      "business": "We are a global supplier of power equipment and solutions. Driven by market demands, we leverage our proprietary core technologies an d R&D capabilities to offer a product portfolio and solutions covering multiple application fields.",
+      "financials": "见 人民币千元 综合损益表",
+      "links": [
+        {
+          "label": "港交所 AP 中文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108813/documents/sehk26082102533_c.pdf"
+        },
+        {
+          "label": "港交所 AP 英文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108813/documents/sehk26082102534.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-08-21",
+          "status": "在审 AP",
+          "detail": "来源于历史飞书日报追踪并核对港交所官方索引（AP: 2026-08-21，PHIP: -）",
+          "report_date": "2026-08-21",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108813/documents/sehk26082102533_c.pdf"
+        }
+      ],
+      "tldr": "在审 AP（最新日期 2026-08-21）；We are a global supplier of power equipment and solutions. Driven by market demands, we leverage our proprietary core technologies an d R&D capabilities to offer a product portfolio and solutions covering multiple application fields.",
+      "chapters": {
+        "deal": {
+          "sponsors": "见官方披露文件封面",
+          "offering": "当前处于在审 AP阶段（递表 AP：2026-08-21）。",
+          "use_of_proceeds": "待进入招股阶段后公布最终募资额及具体分配比例。",
+          "ap_date": "2026-08-21",
+          "phip_date": "",
+          "offer_period": "",
+          "listing_date": "",
+          "stock_code": ""
+        },
+        "business": {
+          "summary": "We are a global supplier of power equipment and solutions. Driven by market demands, we leverage our proprietary core technologies an d R&D capabilities to offer a product portfolio and solutions covering multiple application fields.",
+          "terms": [],
+          "tables": [],
+          "explanations": []
+        },
+        "financials": {
+          "tables": [
+            {
+              "title": "综合损益表摘要",
+              "unit": "人民币千元",
+              "columns": [
+                "期间",
+                "营业收入",
+                "毛利",
+                "毛利率",
+                "研发开支",
+                "净利润",
+                "经调整净利"
+              ],
+              "rows": [
+                [
+                  "2023年",
+                  "3,616,308",
+                  "783,221",
+                  "21.7%",
+                  "(185,800)",
+                  "216,843",
+                  "—"
+                ],
+                [
+                  "2024年",
+                  "4,602,694",
+                  "925,047",
+                  "20.1%",
+                  "(191,177)",
+                  "300,162",
+                  "—"
+                ],
+                [
+                  "2025年",
+                  "5,214,012",
+                  "916,844",
+                  "17.6%",
+                  "(239,090)",
+                  "214,962",
+                  "—"
+                ],
+                [
+                  "2025H1",
+                  "2,440,939",
+                  "411,154",
+                  "16.8%",
+                  "(116,346)",
+                  "109,844",
+                  "—"
+                ],
+                [
+                  "2026H1",
+                  "2,662,073",
+                  "502,082",
+                  "18.9%",
+                  "(102,258)",
+                  "115,709",
+                  "—"
+                ]
+              ]
+            }
+          ],
+          "explanations": []
+        },
+        "shareholders_valuation": {
+          "controlling_shareholder": "见官方文件「历史、发展及公司架构」章节",
+          "key_investors": "见官方文件「首次公开发售前投资」章节",
+          "offering_price": "尚未进入招股定价",
+          "history_milestones": [],
+          "financing_rounds": []
+        }
+      }
+    },
+    {
+      "id": "hkex:108809",
+      "company": "Tyligand Bioscience Ltd. - B",
+      "exchange": "港交所",
+      "board": "主板",
+      "rule": "18A",
+      "status": "在审 AP",
+      "latest_date": "2026-08-21",
+      "sponsor": "中信证券、瑞银",
+      "plan_raise": "",
+      "business": "Founded in 2017, we are a clinical-stage biopharmaceutical company focusing on the discovery and development of cancer therapeutics. As of the Latest Practicable Date, our drug portfolio consisted of four drug candidates, including one phase 2 stage Core Produ",
+      "financials": "见 人民币百万元 综合损益表",
+      "links": [
+        {
+          "label": "港交所 AP 中文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108809/documents/sehk26082102081_c.pdf"
+        },
+        {
+          "label": "港交所 AP 英文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108809/documents/sehk26082102082.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-08-21",
+          "status": "在审 AP",
+          "detail": "来源于历史飞书日报追踪并核对港交所官方索引（AP: 2026-08-21，PHIP: -）",
+          "report_date": "2026-08-21",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108809/documents/sehk26082102081_c.pdf"
+        }
+      ],
+      "tldr": "在审 AP（最新日期 2026-08-21）；Founded in 2017, we are a clinical-stage biopharmaceutical company focusing on the discovery and development of cancer therapeutics. As of the Latest Practicable Date, our drug portfolio consisted of four drug candidates, including one phase 2 stage Core Produ",
+      "chapters": {
+        "deal": {
+          "sponsors": "中信证券、瑞银",
+          "offering": "当前处于在审 AP阶段（递表 AP：2026-08-21）。",
+          "use_of_proceeds": "待进入招股阶段后公布最终募资额及具体分配比例。",
+          "ap_date": "2026-08-21",
+          "phip_date": "",
+          "offer_period": "",
+          "listing_date": "",
+          "stock_code": ""
+        },
+        "business": {
+          "summary": "Founded in 2017, we are a clinical-stage biopharmaceutical company focusing on the discovery and development of cancer therapeutics. As of the Latest Practicable Date, our drug portfolio consisted of four drug candidates, including one phase 2 stage Core Produ",
+          "terms": [],
+          "tables": [],
+          "explanations": []
+        },
+        "financials": {
+          "tables": [
+            {
+              "title": "综合损益表摘要",
+              "unit": "人民币百万元",
+              "columns": [
+                "期间",
+                "营业收入",
+                "毛利",
+                "毛利率",
+                "研发开支",
+                "净利润",
+                "经调整净利"
+              ],
+              "rows": [
+                [
+                  "2024年",
+                  "11007,856",
+                  "11007,121",
+                  "100.0%",
+                  "36.5",
+                  "(70,461)",
+                  "—"
+                ],
+                [
+                  "2025年",
+                  "26,320",
+                  "22,626",
+                  "86.0%",
+                  "47.0",
+                  "(183,723)",
+                  "—"
+                ],
+                [
+                  "2025年",
+                  "9,216",
+                  "7,623",
+                  "82.7%",
+                  "48.4",
+                  "(77,565)",
+                  "—"
+                ],
+                [
+                  "2026H1",
+                  "4,058",
+                  "1,390",
+                  "34.3%",
+                  "48.2",
+                  "(116,559)",
+                  "—"
+                ]
+              ]
+            }
+          ],
+          "explanations": []
+        },
+        "shareholders_valuation": {
+          "controlling_shareholder": "见官方文件「历史、发展及公司架构」章节",
+          "key_investors": "见官方文件「首次公开发售前投资」章节",
+          "offering_price": "尚未进入招股定价",
+          "history_milestones": [],
+          "financing_rounds": []
+        }
+      }
+    },
+    {
+      "id": "hkex:108787",
+      "company": "四川百利天恒藥業股份有限公司 - B",
+      "exchange": "港交所",
+      "board": "主板",
+      "rule": "18A",
+      "status": "在审 AP",
+      "latest_date": "2026-08-20",
+      "sponsor": "中金公司、中信证券、瑞银、富瑞金融、德意志银行",
+      "plan_raise": "",
+      "business": "Founded in 1996, we are an integrated biopharmaceutical group committed to advancing breakthrough innovation to develop oncology therapeutics with breakthrough efficacy and bring them to patients worldwide. In 2014, we established SystImmune, Inc.",
+      "financials": "官方文件已归档（点击查看 PDF 详情）",
+      "links": [
+        {
+          "label": "港交所 AP 中文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108787/documents/sehk26080601693_c.pdf"
+        },
+        {
+          "label": "港交所 AP 英文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108787/documents/sehk26080601694.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-08-20",
+          "status": "在审 AP",
+          "detail": "来源于历史飞书日报追踪并核对港交所官方索引（AP: 2026-08-06，PHIP: -）",
+          "report_date": "2026-08-20",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108787/documents/sehk26080601693_c.pdf"
+        }
+      ],
+      "tldr": "在审 AP（最新日期 2026-08-20）；Founded in 1996, we are an integrated biopharmaceutical group committed to advancing breakthrough innovation to develop oncology therapeutics with breakthrough efficacy and bring them to patients worldwide. In 2014, we established SystImmune, Inc.",
+      "chapters": {
+        "deal": {
+          "sponsors": "中金公司、中信证券、瑞银、富瑞金融、德意志银行",
+          "offering": "当前处于在审 AP阶段（递表 AP：2026-08-06）。",
+          "use_of_proceeds": "待进入招股阶段后公布最终募资额及具体分配比例。",
+          "ap_date": "2026-08-06",
+          "phip_date": "",
+          "offer_period": "",
+          "listing_date": "",
+          "stock_code": ""
+        },
+        "business": {
+          "summary": "Founded in 1996, we are an integrated biopharmaceutical group committed to advancing breakthrough innovation to develop oncology therapeutics with breakthrough efficacy and bring them to patients worldwide. In 2014, we established SystImmune, Inc.",
+          "terms": [],
+          "tables": [],
+          "explanations": []
+        },
+        "financials": {
+          "tables": [],
+          "explanations": []
+        },
+        "shareholders_valuation": {
+          "controlling_shareholder": "见官方文件「历史、发展及公司架构」章节",
+          "key_investors": "见官方文件「首次公开发售前投资」章节",
+          "offering_price": "尚未进入招股定价",
+          "history_milestones": [],
+          "financing_rounds": []
+        }
+      }
+    },
+    {
+      "id": "hkex:108802",
+      "company": "君樂寶乳業集團股份有限公司",
+      "exchange": "港交所",
+      "board": "主板",
+      "rule": "主板",
+      "status": "在审 AP",
+      "latest_date": "2026-08-20",
+      "sponsor": "中金公司、中信证券、摩根士丹利、瑞银",
+      "plan_raise": "",
+      "business": "港交所主板拟上市公司（官方索引编号 108802）。",
+      "financials": "官方文件已归档（点击查看 PDF 详情）",
+      "links": [
+        {
+          "label": "港交所 AP 中文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108802/documents/sehk26082000219_c.pdf"
+        },
+        {
+          "label": "港交所 AP 英文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108802/documents/sehk26082000220.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-08-20",
+          "status": "在审 AP",
+          "detail": "来源于历史飞书日报追踪并核对港交所官方索引（AP: 2026-08-20，PHIP: -）",
+          "report_date": "2026-08-20",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108802/documents/sehk26082000219_c.pdf"
+        }
+      ],
+      "tldr": "在审 AP（最新日期 2026-08-20）",
+      "chapters": {
+        "deal": {
+          "sponsors": "中金公司、中信证券、摩根士丹利、瑞银",
+          "offering": "当前处于在审 AP阶段（递表 AP：2026-08-20）。",
+          "use_of_proceeds": "待进入招股阶段后公布最终募资额及具体分配比例。",
+          "ap_date": "2026-08-20",
+          "phip_date": "",
+          "offer_period": "",
+          "listing_date": "",
+          "stock_code": ""
+        },
+        "business": {
+          "summary": "",
+          "terms": [],
+          "tables": [],
+          "explanations": []
+        },
+        "financials": {
+          "tables": [],
+          "explanations": []
+        },
+        "shareholders_valuation": {
+          "controlling_shareholder": "见官方文件「历史、发展及公司架构」章节",
+          "key_investors": "见官方文件「首次公开发售前投资」章节",
+          "offering_price": "尚未进入招股定价",
+          "history_milestones": [],
+          "financing_rounds": []
+        }
+      }
+    },
+    {
+      "id": "hkex:108803",
+      "company": "博納西亞（杭州）醫藥科技股份有限公司",
+      "exchange": "港交所",
+      "board": "主板",
+      "rule": "主板",
+      "status": "在审 AP",
+      "latest_date": "2026-08-20",
+      "sponsor": "瑞银、工银国际",
+      "plan_raise": "",
+      "business": "We are a clinical Contract Research Organization (“CRO”) based in Hangzhou, China, dedicated to advancing clinical research through digital transformation. Clinical CROs are organizations commissioned to conduct medical studies on behalf of pharmaceutical comp",
+      "financials": "官方文件已归档（点击查看 PDF 详情）",
+      "links": [
+        {
+          "label": "港交所 AP 中文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108803/documents/sehk26082001767_c.pdf"
+        },
+        {
+          "label": "港交所 AP 英文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108803/documents/sehk26082001768.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-08-20",
+          "status": "在审 AP",
+          "detail": "来源于历史飞书日报追踪并核对港交所官方索引（AP: 2026-08-20，PHIP: -）",
+          "report_date": "2026-08-20",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108803/documents/sehk26082001767_c.pdf"
+        }
+      ],
+      "tldr": "在审 AP（最新日期 2026-08-20）；We are a clinical Contract Research Organization (“CRO”) based in Hangzhou, China, dedicated to advancing clinical research through digital transformation. Clinical CROs are organizations commissioned to conduct medical studies on behalf of pharmaceutical comp",
+      "chapters": {
+        "deal": {
+          "sponsors": "瑞银、工银国际",
+          "offering": "当前处于在审 AP阶段（递表 AP：2026-08-20）。",
+          "use_of_proceeds": "待进入招股阶段后公布最终募资额及具体分配比例。",
+          "ap_date": "2026-08-20",
+          "phip_date": "",
+          "offer_period": "",
+          "listing_date": "",
+          "stock_code": ""
+        },
+        "business": {
+          "summary": "We are a clinical Contract Research Organization (“CRO”) based in Hangzhou, China, dedicated to advancing clinical research through digital transformation. Clinical CROs are organizations commissioned to conduct medical studies on behalf of pharmaceutical comp",
+          "terms": [],
+          "tables": [],
+          "explanations": []
+        },
+        "financials": {
+          "tables": [],
+          "explanations": []
+        },
+        "shareholders_valuation": {
+          "controlling_shareholder": "见官方文件「历史、发展及公司架构」章节",
+          "key_investors": "见官方文件「首次公开发售前投资」章节",
+          "offering_price": "尚未进入招股定价",
+          "history_milestones": [],
+          "financing_rounds": []
+        }
+      }
+    },
+    {
+      "id": "hkex:108799",
+      "company": "天津辰星技術股份有限公司 (前稱為天津阿童木機器人股份有限公司)",
+      "exchange": "港交所",
+      "board": "主板",
+      "rule": "18C",
+      "status": "在审 AP",
+      "latest_date": "2026-08-18",
+      "sponsor": "华泰国际、广发证券（香港）、瑞银",
+      "plan_raise": "",
+      "business": "Who We Are We are a high-speed industrial robotics enterprise dedicated to the research and development (“R&D”), production, sales and service of high-speed and highly reliable robots. Our product portfolio consists of parallel robots, high-speed selective com",
+      "financials": "见 人民币百万元 综合损益表",
+      "links": [
+        {
+          "label": "港交所 AP 中文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108799/documents/sehk26081801657_c.pdf"
+        },
+        {
+          "label": "港交所 AP 英文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108799/documents/sehk26081801658.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-08-18",
+          "status": "在审 AP",
+          "detail": "来源于历史飞书日报追踪并核对港交所官方索引（AP: 2026-08-18，PHIP: -）",
+          "report_date": "2026-08-18",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108799/documents/sehk26081801657_c.pdf"
+        }
+      ],
+      "tldr": "在审 AP（最新日期 2026-08-18）；Who We Are We are a high-speed industrial robotics enterprise dedicated to the research and development (“R&D”), production, sales and service of high-speed and highly reliable robots. Our product portfolio consists of parallel robots, high-speed selective com",
+      "chapters": {
+        "deal": {
+          "sponsors": "华泰国际、广发证券（香港）、瑞银",
+          "offering": "当前处于在审 AP阶段（递表 AP：2026-08-18）。",
+          "use_of_proceeds": "待进入招股阶段后公布最终募资额及具体分配比例。",
+          "ap_date": "2026-08-18",
+          "phip_date": "",
+          "offer_period": "",
+          "listing_date": "",
+          "stock_code": ""
+        },
+        "business": {
+          "summary": "Who We Are We are a high-speed industrial robotics enterprise dedicated to the research and development (“R&D”), production, sales and service of high-speed and highly reliable robots. Our product portfolio consists of parallel robots, high-speed selective com",
+          "terms": [],
+          "tables": [],
+          "explanations": []
+        },
+        "financials": {
+          "tables": [
+            {
+              "title": "综合损益表摘要",
+              "unit": "人民币百万元",
+              "columns": [
+                "期间",
+                "营业收入",
+                "毛利",
+                "毛利率",
+                "研发开支",
+                "净利润",
+                "经调整净利"
+              ],
+              "rows": [
+                [
+                  "2023年",
+                  "94,607",
+                  "23,553",
+                  "24.9%",
+                  "—",
+                  "39.3",
+                  "—"
+                ],
+                [
+                  "2024年",
+                  "100.0",
+                  "24.9",
+                  "24.9%",
+                  "—",
+                  "2023",
+                  "—"
+                ],
+                [
+                  "2025年",
+                  "135,086",
+                  "36,656",
+                  "27.1%",
+                  "—",
+                  "47.1",
+                  "—"
+                ],
+                [
+                  "2026H1",
+                  "100.0",
+                  "27.1",
+                  "27.1%",
+                  "—",
+                  "2024,",
+                  "—"
+                ]
+              ]
+            }
+          ],
+          "explanations": []
+        },
+        "shareholders_valuation": {
+          "controlling_shareholder": "见官方文件「历史、发展及公司架构」章节",
+          "key_investors": "见官方文件「首次公开发售前投资」章节",
+          "offering_price": "尚未进入招股定价",
+          "history_milestones": [],
+          "financing_rounds": []
+        }
+      }
+    },
+    {
+      "id": "hkex:108795",
+      "company": "深圳市沃客非凡科技股份有限公司",
+      "exchange": "港交所",
+      "board": "主板",
+      "rule": "主板",
+      "status": "在审 AP",
+      "latest_date": "2026-08-14",
+      "sponsor": "华泰国际、瑞银",
+      "plan_raise": "",
+      "business": "We are a Southeast Asia-focused cross-border brand owner enterprise primarily engaged in the sale of 3C accessories, small appliances and home furnishings & building materials, with Indonesia as our core market and supported by our integrated operating systems",
+      "financials": "见 人民币百万元 综合损益表",
+      "links": [
+        {
+          "label": "港交所 AP 中文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108795/documents/sehk26081402023_c.pdf"
+        },
+        {
+          "label": "港交所 AP 英文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108795/documents/sehk26081402024.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-08-14",
+          "status": "在审 AP",
+          "detail": "来源于历史飞书日报追踪并核对港交所官方索引（AP: 2026-08-14，PHIP: -）",
+          "report_date": "2026-08-14",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108795/documents/sehk26081402023_c.pdf"
+        }
+      ],
+      "tldr": "在审 AP（最新日期 2026-08-14）；We are a Southeast Asia-focused cross-border brand owner enterprise primarily engaged in the sale of 3C accessories, small appliances and home furnishings & building materials, with Indonesia as our core market and supported by our integrated operating systems",
+      "chapters": {
+        "deal": {
+          "sponsors": "华泰国际、瑞银",
+          "offering": "当前处于在审 AP阶段（递表 AP：2026-08-14）。",
+          "use_of_proceeds": "待进入招股阶段后公布最终募资额及具体分配比例。",
+          "ap_date": "2026-08-14",
+          "phip_date": "",
+          "offer_period": "",
+          "listing_date": "",
+          "stock_code": ""
+        },
+        "business": {
+          "summary": "We are a Southeast Asia-focused cross-border brand owner enterprise primarily engaged in the sale of 3C accessories, small appliances and home furnishings & building materials, with Indonesia as our core market and supported by our integrated operating systems",
+          "terms": [],
+          "tables": [],
+          "explanations": []
+        },
+        "financials": {
+          "tables": [
+            {
+              "title": "综合损益表摘要",
+              "unit": "人民币百万元",
+              "columns": [
+                "期间",
+                "营业收入",
+                "毛利",
+                "毛利率",
+                "研发开支",
+                "净利润",
+                "经调整净利"
+              ],
+              "rows": [
+                [
+                  "2024年",
+                  "699,357",
+                  "270,953",
+                  "38.7%",
+                  "(7,623)",
+                  "24,796",
+                  "—"
+                ],
+                [
+                  "2025年",
+                  "100.0",
+                  "38.7",
+                  "38.7%",
+                  "(1.1)",
+                  "3.5",
+                  "—"
+                ]
+              ]
+            }
+          ],
+          "explanations": []
+        },
+        "shareholders_valuation": {
+          "controlling_shareholder": "见官方文件「历史、发展及公司架构」章节",
+          "key_investors": "见官方文件「首次公开发售前投资」章节",
+          "offering_price": "尚未进入招股定价",
+          "history_milestones": [],
+          "financing_rounds": []
+        }
+      }
+    },
+    {
+      "id": "hkex:108793",
+      "company": "蘇州澤璟生物製藥股份有限公司",
+      "exchange": "港交所",
+      "board": "主板",
+      "rule": "主板",
+      "status": "在审 AP",
+      "latest_date": "2026-08-12",
+      "sponsor": "中金公司、中信证券、瑞银、工银国际",
+      "plan_raise": "",
+      "business": "港交所主板拟上市公司（官方索引编号 108793）。",
+      "financials": "官方文件已归档（点击查看 PDF 详情）",
+      "links": [
+        {
+          "label": "港交所 AP 中文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108793/documents/sehk26081201415_c.pdf"
+        },
+        {
+          "label": "港交所 AP 英文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108793/documents/sehk26081201416.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-08-12",
+          "status": "在审 AP",
+          "detail": "来源于历史飞书日报追踪并核对港交所官方索引（AP: 2026-08-12，PHIP: -）",
+          "report_date": "2026-08-12",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108793/documents/sehk26081201415_c.pdf"
+        }
+      ],
+      "tldr": "在审 AP（最新日期 2026-08-12）",
+      "chapters": {
+        "deal": {
+          "sponsors": "中金公司、中信证券、瑞银、工银国际",
+          "offering": "当前处于在审 AP阶段（递表 AP：2026-08-12）。",
+          "use_of_proceeds": "待进入招股阶段后公布最终募资额及具体分配比例。",
+          "ap_date": "2026-08-12",
+          "phip_date": "",
+          "offer_period": "",
+          "listing_date": "",
+          "stock_code": ""
+        },
+        "business": {
+          "summary": "",
+          "terms": [],
+          "tables": [],
+          "explanations": []
+        },
+        "financials": {
+          "tables": [],
+          "explanations": []
+        },
+        "shareholders_valuation": {
+          "controlling_shareholder": "见官方文件「历史、发展及公司架构」章节",
+          "key_investors": "见官方文件「首次公开发售前投资」章节",
+          "offering_price": "尚未进入招股定价",
+          "history_milestones": [],
+          "financing_rounds": []
+        }
+      }
+    },
+    {
+      "id": "hkex:108792",
+      "company": "杭州熱聯集團股份有限公司",
+      "exchange": "港交所",
+      "board": "主板",
+      "rule": "主板",
+      "status": "在审 AP",
+      "latest_date": "2026-08-11",
+      "sponsor": "中金公司、瑞银",
+      "plan_raise": "",
+      "business": "We are a commodity trading service provider and trader in China. We source and distribute over 294 physical commodities, spanning ferrous metals and steelmaking raw materials, chemicals, non-ferrous metals and other commodities.",
+      "financials": "官方文件已归档（点击查看 PDF 详情）",
+      "links": [
+        {
+          "label": "港交所 AP 中文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108792/documents/sehk26081100441_c.pdf"
+        },
+        {
+          "label": "港交所 AP 英文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108792/documents/sehk26081100442.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-08-11",
+          "status": "在审 AP",
+          "detail": "来源于历史飞书日报追踪并核对港交所官方索引（AP: 2026-08-11，PHIP: -）",
+          "report_date": "2026-08-11",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108792/documents/sehk26081100441_c.pdf"
+        }
+      ],
+      "tldr": "在审 AP（最新日期 2026-08-11）；We are a commodity trading service provider and trader in China. We source and distribute over 294 physical commodities, spanning ferrous metals and steelmaking raw materials, chemicals, non-ferrous metals and other commodities.",
+      "chapters": {
+        "deal": {
+          "sponsors": "中金公司、瑞银",
+          "offering": "当前处于在审 AP阶段（递表 AP：2026-08-11）。",
+          "use_of_proceeds": "待进入招股阶段后公布最终募资额及具体分配比例。",
+          "ap_date": "2026-08-11",
+          "phip_date": "",
+          "offer_period": "",
+          "listing_date": "",
+          "stock_code": ""
+        },
+        "business": {
+          "summary": "We are a commodity trading service provider and trader in China. We source and distribute over 294 physical commodities, spanning ferrous metals and steelmaking raw materials, chemicals, non-ferrous metals and other commodities.",
+          "terms": [],
+          "tables": [],
+          "explanations": []
+        },
+        "financials": {
+          "tables": [],
+          "explanations": []
+        },
+        "shareholders_valuation": {
+          "controlling_shareholder": "见官方文件「历史、发展及公司架构」章节",
+          "key_investors": "见官方文件「首次公开发售前投资」章节",
+          "offering_price": "尚未进入招股定价",
+          "history_milestones": [],
+          "financing_rounds": []
+        }
+      }
+    },
+    {
+      "id": "hkex:108771",
+      "company": "深圳粵十控股股份有限公司 (前稱為深圳粵十數智股份有限公司)",
+      "exchange": "港交所",
+      "board": "主板",
+      "rule": "主板",
+      "status": "在审 AP",
+      "latest_date": "2026-08-10",
+      "sponsor": "瑞银、申万宏源香港、交银国际",
+      "plan_raise": "",
+      "business": "About Us We are a technology-driven enterprise principa lly engaged in the sale of cold chain agricultural products and the provision of digital and intelligen t cold chain integrated solutions. According to Frost & Sullivan, in terms of revenue from the sale ",
+      "financials": "官方文件已归档（点击查看 PDF 详情）",
+      "links": [
+        {
+          "label": "港交所 AP 中文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108771/documents/sehk26072900704_c.pdf"
+        },
+        {
+          "label": "港交所 AP 英文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108771/documents/sehk26072900705.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-08-10",
+          "status": "在审 AP",
+          "detail": "来源于历史飞书日报追踪并核对港交所官方索引（AP: 2026-07-29，PHIP: -）",
+          "report_date": "2026-08-10",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108771/documents/sehk26072900704_c.pdf"
+        }
+      ],
+      "tldr": "在审 AP（最新日期 2026-08-10）；About Us We are a technology-driven enterprise principa lly engaged in the sale of cold chain agricultural products and the provision of digital and intelligen t cold chain integrated solutions. According to Frost & Sullivan, in terms of revenue from the sale ",
+      "chapters": {
+        "deal": {
+          "sponsors": "瑞银、申万宏源香港、交银国际",
+          "offering": "当前处于在审 AP阶段（递表 AP：2026-07-29）。",
+          "use_of_proceeds": "待进入招股阶段后公布最终募资额及具体分配比例。",
+          "ap_date": "2026-07-29",
+          "phip_date": "",
+          "offer_period": "",
+          "listing_date": "",
+          "stock_code": ""
+        },
+        "business": {
+          "summary": "About Us We are a technology-driven enterprise principa lly engaged in the sale of cold chain agricultural products and the provision of digital and intelligen t cold chain integrated solutions. According to Frost & Sullivan, in terms of revenue from the sale ",
+          "terms": [],
+          "tables": [],
+          "explanations": []
+        },
+        "financials": {
+          "tables": [],
+          "explanations": []
+        },
+        "shareholders_valuation": {
+          "controlling_shareholder": "见官方文件「历史、发展及公司架构」章节",
+          "key_investors": "见官方文件「首次公开发售前投资」章节",
+          "offering_price": "尚未进入招股定价",
+          "history_milestones": [],
+          "financing_rounds": []
+        }
+      }
+    },
+    {
+      "id": "hkex:108791",
+      "company": "Ever Glory United Holdings Limited",
+      "exchange": "港交所",
+      "board": "主板",
+      "rule": "主板",
+      "status": "在审 AP",
+      "latest_date": "2026-08-10",
+      "sponsor": "瑞银、工银国际",
+      "plan_raise": "",
+      "business": "Who We Are We are a leading integrated M&E engineerin g service provider in Singapore. We offer a comprehensive suite of M&E engineering services for infrastructure and buildings, encompassing electrical engineering (ELECT), a ir-conditioning and mechanical ve",
+      "financials": "见 人民币千元 综合损益表",
+      "links": [
+        {
+          "label": "港交所 AP 中文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108791/documents/sehk26081001282_c.pdf"
+        },
+        {
+          "label": "港交所 AP 英文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108791/documents/sehk26081001283.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-08-10",
+          "status": "在审 AP",
+          "detail": "来源于历史飞书日报追踪并核对港交所官方索引（AP: 2026-08-10，PHIP: -）",
+          "report_date": "2026-08-10",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108791/documents/sehk26081001282_c.pdf"
+        }
+      ],
+      "tldr": "在审 AP（最新日期 2026-08-10）；Who We Are We are a leading integrated M&E engineerin g service provider in Singapore. We offer a comprehensive suite of M&E engineering services for infrastructure and buildings, encompassing electrical engineering (ELECT), a ir-conditioning and mechanical ve",
+      "chapters": {
+        "deal": {
+          "sponsors": "瑞银、工银国际",
+          "offering": "当前处于在审 AP阶段（递表 AP：2026-08-10）。",
+          "use_of_proceeds": "待进入招股阶段后公布最终募资额及具体分配比例。",
+          "ap_date": "2026-08-10",
+          "phip_date": "",
+          "offer_period": "",
+          "listing_date": "",
+          "stock_code": ""
+        },
+        "business": {
+          "summary": "Who We Are We are a leading integrated M&E engineerin g service provider in Singapore. We offer a comprehensive suite of M&E engineering services for infrastructure and buildings, encompassing electrical engineering (ELECT), a ir-conditioning and mechanical ve",
+          "terms": [],
+          "tables": [],
+          "explanations": []
+        },
+        "financials": {
+          "tables": [
+            {
+              "title": "综合损益表摘要",
+              "unit": "人民币千元",
+              "columns": [
+                "期间",
+                "营业收入",
+                "毛利",
+                "毛利率",
+                "研发开支",
+                "净利润",
+                "经调整净利"
+              ],
+              "rows": [
+                [
+                  "2023年",
+                  "47,478",
+                  "10,954",
+                  "23.1%",
+                  "—",
+                  "6,831",
+                  "—"
+                ],
+                [
+                  "2024年",
+                  "79,875",
+                  "12,544",
+                  "15.7%",
+                  "—",
+                  "8,955",
+                  "—"
+                ],
+                [
+                  "2025年",
+                  "121,566",
+                  "23,346",
+                  "19.2%",
+                  "—",
+                  "20,122",
+                  "—"
+                ],
+                [
+                  "2025H1",
+                  "34,395",
+                  "7,538",
+                  "21.9%",
+                  "—",
+                  "4,565",
+                  "—"
+                ],
+                [
+                  "2026H1",
+                  "103,230",
+                  "21,458",
+                  "20.8%",
+                  "—",
+                  "12,668",
+                  "—"
+                ]
+              ]
+            }
+          ],
+          "explanations": []
+        },
+        "shareholders_valuation": {
+          "controlling_shareholder": "见官方文件「历史、发展及公司架构」章节",
+          "key_investors": "见官方文件「首次公开发售前投资」章节",
+          "offering_price": "尚未进入招股定价",
+          "history_milestones": [],
+          "financing_rounds": []
+        }
+      }
+    },
+    {
+      "id": "hkex:108788",
+      "company": "浙江浙能邁領綠航科技股份有限公司",
+      "exchange": "港交所",
+      "board": "主板",
+      "rule": "主板",
+      "status": "在审 AP",
+      "latest_date": "2026-08-07",
+      "sponsor": "中信证券、瑞银、招银国际、平安证券（香港）",
+      "plan_raise": "",
+      "business": "Who We Are Founded in 2018, we are a leading global green shipping equipment and systems provider. Green shipping equipment and systems refer to shipping equipment and systems that reduce greenhouse gas emissions, limit pollutant discharge, improve resource ef",
+      "financials": "官方文件已归档（点击查看 PDF 详情）",
+      "links": [
+        {
+          "label": "港交所 AP 中文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108788/documents/sehk26080701053_c.pdf"
+        },
+        {
+          "label": "港交所 AP 英文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108788/documents/sehk26080701054.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-08-07",
+          "status": "在审 AP",
+          "detail": "来源于历史飞书日报追踪并核对港交所官方索引（AP: 2026-08-07，PHIP: -）",
+          "report_date": "2026-08-07",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108788/documents/sehk26080701053_c.pdf"
+        }
+      ],
+      "tldr": "在审 AP（最新日期 2026-08-07）；Who We Are Founded in 2018, we are a leading global green shipping equipment and systems provider. Green shipping equipment and systems refer to shipping equipment and systems that reduce greenhouse gas emissions, limit pollutant discharge, improve resource ef",
+      "chapters": {
+        "deal": {
+          "sponsors": "中信证券、瑞银、招银国际、平安证券（香港）",
+          "offering": "当前处于在审 AP阶段（递表 AP：2026-08-07）。",
+          "use_of_proceeds": "待进入招股阶段后公布最终募资额及具体分配比例。",
+          "ap_date": "2026-08-07",
+          "phip_date": "",
+          "offer_period": "",
+          "listing_date": "",
+          "stock_code": ""
+        },
+        "business": {
+          "summary": "Who We Are Founded in 2018, we are a leading global green shipping equipment and systems provider. Green shipping equipment and systems refer to shipping equipment and systems that reduce greenhouse gas emissions, limit pollutant discharge, improve resource ef",
+          "terms": [],
+          "tables": [],
+          "explanations": []
+        },
+        "financials": {
+          "tables": [],
+          "explanations": []
+        },
+        "shareholders_valuation": {
+          "controlling_shareholder": "见官方文件「历史、发展及公司架构」章节",
+          "key_investors": "见官方文件「首次公开发售前投资」章节",
+          "offering_price": "尚未进入招股定价",
+          "history_milestones": [],
+          "financing_rounds": []
+        }
+      }
+    },
+    {
+      "id": "hkex:108789",
+      "company": "勤浩醫藥（蘇州）股份有限公司 - B",
+      "exchange": "港交所",
+      "board": "主板",
+      "rule": "18A",
+      "status": "在审 AP",
+      "latest_date": "2026-08-07",
+      "sponsor": "瑞银",
+      "plan_raise": "",
+      "business": "Incepted in May 2014, we are a biopharmaceutical company with a pipeline of proprietarily-developed innovative drug candidates centred around the RAS signalling pathways and synthetic lethality mechanism, including (i) one Core Product GH21, an allosteric SHP2",
+      "financials": "官方文件已归档（点击查看 PDF 详情）",
+      "links": [
+        {
+          "label": "港交所 AP 中文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108789/documents/sehk26080701537_c.pdf"
+        },
+        {
+          "label": "港交所 AP 英文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108789/documents/sehk26080701538.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-08-07",
+          "status": "在审 AP",
+          "detail": "来源于历史飞书日报追踪并核对港交所官方索引（AP: 2026-08-07，PHIP: -）",
+          "report_date": "2026-08-07",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108789/documents/sehk26080701537_c.pdf"
+        }
+      ],
+      "tldr": "在审 AP（最新日期 2026-08-07）；保荐：瑞银；Incepted in May 2014, we are a biopharmaceutical company with a pipeline of proprietarily-developed innovative drug candidates centred around the RAS signalling pathways and synthetic lethality mechanism, including (i) one Core Product GH21, an allosteric SHP2",
+      "chapters": {
+        "deal": {
+          "sponsors": "瑞银",
+          "offering": "当前处于在审 AP阶段（递表 AP：2026-08-07）。",
+          "use_of_proceeds": "待进入招股阶段后公布最终募资额及具体分配比例。",
+          "ap_date": "2026-08-07",
+          "phip_date": "",
+          "offer_period": "",
+          "listing_date": "",
+          "stock_code": ""
+        },
+        "business": {
+          "summary": "Incepted in May 2014, we are a biopharmaceutical company with a pipeline of proprietarily-developed innovative drug candidates centred around the RAS signalling pathways and synthetic lethality mechanism, including (i) one Core Product GH21, an allosteric SHP2",
+          "terms": [],
+          "tables": [],
+          "explanations": []
+        },
+        "financials": {
+          "tables": [],
+          "explanations": []
+        },
+        "shareholders_valuation": {
+          "controlling_shareholder": "见官方文件「历史、发展及公司架构」章节",
+          "key_investors": "见官方文件「首次公开发售前投资」章节",
+          "offering_price": "尚未进入招股定价",
+          "history_milestones": [],
+          "financing_rounds": []
+        }
+      }
+    },
+    {
+      "id": "hkex:108786",
+      "company": "杭州雲動智能汽車技術股份有限公司",
+      "exchange": "港交所",
+      "board": "主板",
+      "rule": "主板",
+      "status": "在审 AP",
+      "latest_date": "2026-08-04",
+      "sponsor": "中金公司、瑞银",
+      "plan_raise": "",
+      "business": "We are a leading domestic provider of the in-vehicle intelligent connectivity solutions industry in China, according to the F&S Report. Intelligent connected vehicles (“ ICVs ”), are vehicles equipped with technologies that enable communication between the veh",
+      "financials": "官方文件已归档（点击查看 PDF 详情）",
+      "links": [
+        {
+          "label": "港交所 AP 中文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108786/documents/sehk26080402103_c.pdf"
+        },
+        {
+          "label": "港交所 AP 英文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108786/documents/sehk26080402104.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-08-04",
+          "status": "在审 AP",
+          "detail": "来源于历史飞书日报追踪并核对港交所官方索引（AP: 2026-08-04，PHIP: -）",
+          "report_date": "2026-08-04",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108786/documents/sehk26080402103_c.pdf"
+        }
+      ],
+      "tldr": "在审 AP（最新日期 2026-08-04）；We are a leading domestic provider of the in-vehicle intelligent connectivity solutions industry in China, according to the F&S Report. Intelligent connected vehicles (“ ICVs ”), are vehicles equipped with technologies that enable communication between the veh",
+      "chapters": {
+        "deal": {
+          "sponsors": "中金公司、瑞银",
+          "offering": "当前处于在审 AP阶段（递表 AP：2026-08-04）。",
+          "use_of_proceeds": "待进入招股阶段后公布最终募资额及具体分配比例。",
+          "ap_date": "2026-08-04",
+          "phip_date": "",
+          "offer_period": "",
+          "listing_date": "",
+          "stock_code": ""
+        },
+        "business": {
+          "summary": "We are a leading domestic provider of the in-vehicle intelligent connectivity solutions industry in China, according to the F&S Report. Intelligent connected vehicles (“ ICVs ”), are vehicles equipped with technologies that enable communication between the veh",
+          "terms": [],
+          "tables": [],
+          "explanations": []
+        },
+        "financials": {
+          "tables": [],
+          "explanations": []
+        },
+        "shareholders_valuation": {
+          "controlling_shareholder": "见官方文件「历史、发展及公司架构」章节",
+          "key_investors": "见官方文件「首次公开发售前投资」章节",
+          "offering_price": "尚未进入招股定价",
+          "history_milestones": [],
+          "financing_rounds": []
+        }
+      }
+    },
+    {
+      "id": "hkex:108747",
+      "company": "廣東拓斯達科技股份有限公司",
+      "exchange": "港交所",
+      "board": "主板",
+      "rule": "主板",
+      "status": "在审 AP",
+      "latest_date": "2026-08-02",
+      "sponsor": "华泰国际、瑞银",
+      "plan_raise": "",
+      "business": "W h oW eA r e W e are a renowned industrial robotics company in Chinese Mainland and have developed the first embodied AI deployed in injection molding scenarios in Chinese Mainland, according to Frost & Sullivan. W e operate an integrated and self-developed b",
+      "financials": "见 人民币千元 综合损益表",
+      "links": [
+        {
+          "label": "港交所 AP 中文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108747/documents/sehk26072000041_c.pdf"
+        },
+        {
+          "label": "港交所 AP 英文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108747/documents/sehk26072000042.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-08-02",
+          "status": "在审 AP",
+          "detail": "来源于历史飞书日报追踪并核对港交所官方索引（AP: 2026-07-20，PHIP: -）",
+          "report_date": "2026-08-02",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108747/documents/sehk26072000041_c.pdf"
+        }
+      ],
+      "tldr": "在审 AP（最新日期 2026-08-02）；W h oW eA r e W e are a renowned industrial robotics company in Chinese Mainland and have developed the first embodied AI deployed in injection molding scenarios in Chinese Mainland, according to Frost & Sullivan. W e operate an integrated and self-developed b",
+      "chapters": {
+        "deal": {
+          "sponsors": "华泰国际、瑞银",
+          "offering": "当前处于在审 AP阶段（递表 AP：2026-07-20）。",
+          "use_of_proceeds": "待进入招股阶段后公布最终募资额及具体分配比例。",
+          "ap_date": "2026-07-20",
+          "phip_date": "",
+          "offer_period": "",
+          "listing_date": "",
+          "stock_code": ""
+        },
+        "business": {
+          "summary": "W h oW eA r e W e are a renowned industrial robotics company in Chinese Mainland and have developed the first embodied AI deployed in injection molding scenarios in Chinese Mainland, according to Frost & Sullivan. W e operate an integrated and self-developed b",
+          "terms": [],
+          "tables": [],
+          "explanations": []
+        },
+        "financials": {
+          "tables": [
+            {
+              "title": "综合损益表摘要",
+              "unit": "人民币千元",
+              "columns": [
+                "期间",
+                "营业收入",
+                "毛利",
+                "毛利率",
+                "研发开支",
+                "净利润",
+                "经调整净利"
+              ],
+              "rows": [
+                [
+                  "2023年",
+                  "4,552,706",
+                  "803,159",
+                  "17.6%",
+                  "(137,997)",
+                  "105,992",
+                  "—"
+                ],
+                [
+                  "2024年",
+                  "2,871,636",
+                  "419,106",
+                  "14.6%",
+                  "(109,170)",
+                  "(238,952)",
+                  "—"
+                ],
+                [
+                  "2025年",
+                  "2,510,081",
+                  "709,221",
+                  "28.3%",
+                  "(130,352)",
+                  "73,141",
+                  "—"
+                ],
+                [
+                  "2025H1",
+                  "362,014",
+                  "116,260",
+                  "32.1%",
+                  "(24,436)",
+                  "(798)",
+                  "—"
+                ],
+                [
+                  "2026H1",
+                  "537,683",
+                  "174,709",
+                  "32.5%",
+                  "(30,912)",
+                  "42,845",
+                  "—"
+                ]
+              ]
+            }
+          ],
+          "explanations": []
+        },
+        "shareholders_valuation": {
+          "controlling_shareholder": "见官方文件「历史、发展及公司架构」章节",
+          "key_investors": "见官方文件「首次公开发售前投资」章节",
+          "offering_price": "尚未进入招股定价",
+          "history_milestones": [],
+          "financing_rounds": []
+        }
+      }
+    },
+    {
+      "id": "hkex:108767",
+      "company": "斯坦德機器人（無錫）股份有限公司",
+      "exchange": "港交所",
+      "board": "主板",
+      "rule": "18C",
+      "status": "在审 AP",
+      "latest_date": "2026-07-27",
+      "sponsor": "瑞银",
+      "plan_raise": "",
+      "business": "We are a leader in industrial intelligent mobile robotic solutions, dedicated to empowering smart factories across a wide range of industrial scenarios. We are also an early mover in industrial embodied intelligence robotic solutions.",
+      "financials": "见 人民币千元 综合损益表",
+      "links": [
+        {
+          "label": "港交所 AP 中文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108767/documents/sehk26072701067_c.pdf"
+        },
+        {
+          "label": "港交所 AP 英文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108767/documents/sehk26072701068.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-07-27",
+          "status": "在审 AP",
+          "detail": "来源于历史飞书日报追踪并核对港交所官方索引（AP: 2026-07-27，PHIP: -）",
+          "report_date": "2026-07-27",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108767/documents/sehk26072701067_c.pdf"
+        }
+      ],
+      "tldr": "在审 AP（最新日期 2026-07-27）；保荐：瑞银；We are a leader in industrial intelligent mobile robotic solutions, dedicated to empowering smart factories across a wide range of industrial scenarios. We are also an early mover in industrial embodied intelligence robotic solutions.",
+      "chapters": {
+        "deal": {
+          "sponsors": "瑞银",
+          "offering": "当前处于在审 AP阶段（递表 AP：2026-07-27）。",
+          "use_of_proceeds": "待进入招股阶段后公布最终募资额及具体分配比例。",
+          "ap_date": "2026-07-27",
+          "phip_date": "",
+          "offer_period": "",
+          "listing_date": "",
+          "stock_code": ""
+        },
+        "business": {
+          "summary": "We are a leader in industrial intelligent mobile robotic solutions, dedicated to empowering smart factories across a wide range of industrial scenarios. We are also an early mover in industrial embodied intelligence robotic solutions.",
+          "terms": [],
+          "tables": [],
+          "explanations": []
+        },
+        "financials": {
+          "tables": [
+            {
+              "title": "综合损益表摘要",
+              "unit": "人民币千元",
+              "columns": [
+                "期间",
+                "营业收入",
+                "毛利",
+                "毛利率",
+                "研发开支",
+                "净利润",
+                "经调整净利"
+              ],
+              "rows": [
+                [
+                  "2023年",
+                  "162,166",
+                  "51,169",
+                  "31.6%",
+                  "—",
+                  "(100,348)",
+                  "—"
+                ],
+                [
+                  "2024年",
+                  "250,522",
+                  "97,158",
+                  "38.8%",
+                  "—",
+                  "(45,144)",
+                  "—"
+                ],
+                [
+                  "2025年",
+                  "301,493",
+                  "122,243",
+                  "40.5%",
+                  "—",
+                  "(202,021)",
+                  "—"
+                ],
+                [
+                  "2025H1",
+                  "44,747",
+                  "19,996",
+                  "44.7%",
+                  "—",
+                  "(56,086)",
+                  "—"
+                ],
+                [
+                  "2026H1",
+                  "106,940",
+                  "47,556",
+                  "44.5%",
+                  "—",
+                  "(61,835)",
+                  "—"
+                ]
+              ]
+            }
+          ],
+          "explanations": []
+        },
+        "shareholders_valuation": {
+          "controlling_shareholder": "见官方文件「历史、发展及公司架构」章节",
+          "key_investors": "PRE-[REDACTED] INVESTMENTS To fund our strategic growth and broaden our shareholder base, we have conducted several rounds of pre- [REDACTED] Investments since the incorporation of our Company. See “History and Corporate Structure — Pre- [R",
+          "offering_price": "尚未进入招股定价",
+          "history_milestones": [
+            "PRE-[REDACTED] INVESTMENTS To fund our strategic growth and broaden our shareholder base, we have conducted several rounds of pre- [REDACTED] Investments since the incorporation of our Company. See “History and Corporate Structure — Pre- [R"
+          ],
+          "financing_rounds": []
+        }
+      }
+    },
+    {
+      "id": "hkex:108390",
+      "company": "永康控股有限公司",
+      "exchange": "港交所",
+      "board": "主板",
+      "rule": "主板",
+      "status": "聆讯后 PHIP",
+      "latest_date": "2026-06-26",
+      "sponsor": "瑞银",
+      "plan_raise": "",
+      "business": "Container depots are holding facilities where empty containers are temporarily stored after goods have been unloaded and are waiting to be used again for other shipments. We are the leading container depot operator in Singapore and the second largest i n South",
+      "financials": "见 人民币千元 综合损益表",
+      "links": [
+        {
+          "label": "港交所 PHIP 中文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108390/documents/sehk26062603257_c.pdf"
+        },
+        {
+          "label": "港交所 PHIP 英文版",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108390/documents/sehk26062603258.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-06-26",
+          "status": "聆讯后 PHIP",
+          "detail": "来源于历史飞书日报追踪并核对港交所官方索引（AP: 2026-04-01，PHIP: 2026-06-26）",
+          "report_date": "2026-06-26",
+          "url": "https://www1.hkexnews.hk/app/sehk/2026/108390/documents/sehk26062603257_c.pdf"
+        }
+      ],
+      "tldr": "聆讯后 PHIP（最新日期 2026-06-26）；Container depots are holding facilities where empty containers are temporarily stored after goods have been unloaded and are waiting to be used again for other shipments. We are the leading container depot operator in Singapore and the second largest i n South",
+      "chapters": {
+        "deal": {
+          "sponsors": "瑞银",
+          "offering": "当前处于聆讯后 PHIP阶段（递表 AP：2026-04-01，聆讯后 PHIP：2026-06-26）。",
+          "use_of_proceeds": "待进入招股阶段后公布最终募资额及具体分配比例。",
+          "ap_date": "2026-04-01",
+          "phip_date": "2026-06-26",
+          "offer_period": "",
+          "listing_date": "",
+          "stock_code": ""
+        },
+        "business": {
+          "summary": "Container depots are holding facilities where empty containers are temporarily stored after goods have been unloaded and are waiting to be used again for other shipments. We are the leading container depot operator in Singapore and the second largest i n South",
+          "terms": [],
+          "tables": [],
+          "explanations": []
+        },
+        "financials": {
+          "tables": [
+            {
+              "title": "综合损益表摘要",
+              "unit": "人民币千元",
+              "columns": [
+                "期间",
+                "营业收入",
+                "毛利",
+                "毛利率",
+                "研发开支",
+                "净利润",
+                "经调整净利"
+              ],
+              "rows": [
+                [
+                  "2023年",
+                  "155,523",
+                  "46,946",
+                  "30.2%",
+                  "—",
+                  "8,370",
+                  "—"
+                ],
+                [
+                  "2024年",
+                  "165,022",
+                  "43,198",
+                  "26.2%",
+                  "—",
+                  "11,618",
+                  "—"
+                ],
+                [
+                  "2025年",
+                  "149,170",
+                  "43,968",
+                  "29.5%",
+                  "—",
+                  "13,266",
+                  "—"
+                ]
+              ]
+            }
+          ],
+          "explanations": []
+        },
+        "shareholders_valuation": {
+          "controlling_shareholder": "见官方文件「历史、发展及公司架构」章节",
+          "key_investors": "PRE-[REDACTED] INVESTMENTS In December 2025, we entered into convertible note subscription agreements with the Pre- [REDACTED] Investors, pursuant to which we ag reed to issue, and each of the Pre-[REDACTED] Investors agreed to subscribe fo",
+          "offering_price": "尚未进入招股定价",
+          "history_milestones": [
+            "PRE-[REDACTED] INVESTMENTS In December 2025, we entered into convertible note subscription agreements with the Pre- [REDACTED] Investors, pursuant to which we ag reed to issue, and each of the Pre-[REDACTED] Investors agreed to subscribe fo"
+          ],
+          "financing_rounds": []
+        }
+      }
     },
     {
       "id": "sse:2171",
