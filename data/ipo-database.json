@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 17:39:37",
+  "updated_at": "2026-12-19 17:43:12",
   "snapshot_date": "2026-12-19",
   "snapshot": [
     "港交所主板：AP 303 家 / PHIP 17 家（数据截至 2026-12-18）；港交所 GEM：AP 10 家 / PHIP 0 家（数据截至 2026-11-10）。",
@@ -1108,7 +1108,7 @@
                 ],
                 [
                   "应收周转天数",
-                  "—",
+                  "159天",
                   "275天",
                   "176天",
                   "—",
@@ -1672,8 +1672,10 @@
           }
         ]
       },
-      "review_status": "polished",
-      "logo": "assets/logos/companies/108811.png"
+      "review_status": "verified",
+      "logo": "assets/logos/companies/108811.png",
+      "reviewed_by": "opencode",
+      "reviewed_at": "2026-12-19"
     }
   ]
 }
